@@ -1,170 +1,177 @@
 GDD
- 
- 
+
+
+
 Paws of Memories
- 
-Paws of Memories ist eine Neuinterpretation des Arcade-Spieleklassikers Boulder Dash und beschäftigt sich mit dem Thema „Erinnerungen“.
-Projektmitglieder:
+
+Paws of Memories is a reinterpretation of the classic arcade game Boulder Dash and deals with the theme of "memories".
+
+
+
+Project members:
 Diana Dell: Lead Art
 Konstantin Meyer: Lead Programming
 Tabea Lunze: Lead Game Design, Management & Art
 Nicole Schaffner: Programming & Art
 Szabolcs Szilagyi: Art
 Till Reske: Programming & Management
- 
+
 Vision Statement
- Ziel des Spiels ist es, den Spieler emotional zu berühren. Als Geisterkatze durchstreift der Spieler den vergesslichen Geist seines sterbenden Besitzers und versucht, ihm vor der Reise ins Jenseits noch einmal die wichtigsten Erinnerungen zu zeigen und ihm zu helfen, mit den schlechten Frieden zu schließen. Die Geisterkatze sammelt die wichtigsten Erinnerungen zusammen, während sie unrelevanten Erinnerungen ausweicht und erinnerungsfressende Parasiten bekämpft, um dem Sterbenden vor dem Abschied noch einmal alle Erinnerungen zugänglich zu machen. 
+The aim of the game is to touch the player emotionally. As a spirit cat, the player roams the forgetful mind of his dying owner, trying to show him the most important memories once again before his journey to the afterlife and help him make peace with the bad ones. The ghost cat gathers up the most important memories while avoiding irrelevant ones and fighting off memory-eating parasites to make all the memories accessible to the dying person once more before saying goodbye.
 
 
-Anvisierte Zielgruppen
-Da es sich bei unserem Spiel „Paws of Memories“ um ein Comfort Game handelt, welches einen eher ruhigen und langsamen Spielablauf besitzt, besitzt das Spiel keine Mindestanforderungen an Computerspiel Erfahrung. Unser Spiel fokussiert sich auf emotionale Unterstützung und die Wiederentdeckung von Glücksgefühlen, welches durch simple Spielmechaniken für jeden einfach zugänglich sein soll. Daher können theoretisch alle Personen, die Interesse an dem Spiel hegen, es ausprobieren. Unsere Hauptzielgruppen kann man jedoch auf die folgenden begrenzen: junge Erwachsene, Comfort Gamer und trauernde Menschen. 
-Heutzutage haben viele junge Erwachsene großen Stress durch Schule, Universität, Job, dem Selbstständig und weiterem, welcher gemischt mit anderen sozialen Erfahrungen für angespannte Nerven sorgen kann. Dabei soll unser Spiel helfen, sich zu entspannen und den Spielern helfen, sich an die erfreulichen Erfahrungen in ihrem Leben zu erinnern. 
-Bei Comfort Gamern ist die Begründung ähnlich. Es handelt sich bei unserem Spiel um ein Comfort Game, was natürlich Comfort Gamer anspricht. Dazu kommt, dass der Spielablauf eher langsam, und es keine Game-Over Bedingung gibt. Man besitzt 3 Leben, und bei Verlust dieser beginnt das Level von vorne, anstatt dass man alle Level wiederholen muss. Die Mechaniken des Spiels sind ebenfalls unkompliziert, welche den Aufwand für die Spieler geringhält.
-Bei trauernden Menschen steht die Atmosphäre wie auch die Story des Spiels im Vordergrund. Das Spiel handelt davon schöne Kernerinnerungen wiederzubekommen, was trauernde Menschen anspricht. Während das Setting eher dunkel und melancholisch ist, was übereinstimmend mit der momentanen Stimmung von trauernden Menschen ist, soll es auch symbolisch sein. Denn selbst in einem dunklen Verstand gibt es schöne Teile, die jeder in uns trägt. Wir wollen durch simple Spielmechaniken dafür sorgen, dass jeder diese Gefühle erfahren kann.
+Target groups
+As our game "Paws of Memories" is a comfort game with a rather calm and slow gameplay, the game has no minimum requirements for computer game experience. Our game focuses on emotional support and the rediscovery of feelings of happiness, which should be easily accessible to everyone through simple game mechanics. Therefore, theoretically, anyone who is interested in the game can try it out. However, our main target groups can be limited to the following: young adults, comfort gamers and grieving people.
+Nowadays, many young adults have a lot of stress due to school, university, job, being self-employed and more, which mixed with other social experiences can make for tense nerves. In this context, our game is meant to help people relax and help them remember the enjoyable experiences in their lives.
 
+For Comfort Gamers, the rationale is similar. Our game is a comfort game, which naturally appeals to comfort gamers. In addition, the gameplay is rather slow and there is no game-over condition. You have 3 lives, and if you lose them, the level starts over instead of you having to repeat all the levels. The mechanics of the game are also straightforward, which keeps the effort for players low.
 
+For grieving people, the focus is on the atmosphere as well as the story of the game. The game is about recovering beautiful core memories, which appeals to grieving people. While the setting is rather dark and melancholic, which is consistent with the current mood of grieving people, it is also meant to be symbolic. Because even in a dark mind, there are beautiful parts that everyone has inside of us. We want to use simple game mechanics to ensure that everyone can experience these feelings.
 
-Angestrebte Ziele und Ergebnisse/ Umfang
+Intended goals and results/scope
 
-Vom Design her:
--	Geplante vier Level
--	Ein Artwork als Hintergrund, abgeänderte Varianten von Farben her
--	Artwork für Charaktere und In-Game Elemente wie Diamanten, Boulder, Gegner
--	Nach Abschluss eines Levels einblenden einer Cutscene, was dem Spieler den Besitzer und die Vergangenheit der Katze näherbringt
--	Sound Design
--	Galerie 
--	Erfolgreiche Umsetzung der abgeänderten Mechaniken
+By design:
+- Planned four levels
+- One artwork as background, modified versions of colours
+- Artwork for characters and in-game elements like diamonds, boulder, enemies
+- After completion of a level, a cutscene will be shown, introducing the player to the owner and the cat's past.
+- Sound design
+- Gallery
+- Successful implementation of the modified mechanics
 
-Von der Player Experience her:
--	Comfort Game -> Das Spiel sollte ruhig verlaufen
--	Ruhiges Gefühlsvermittlung auch durch Art
--	Nicht besonders viel Vorwissen benötigt, daher möglichst breite Zielgruppe
--	Emotionales Ende 
--	Gelegenheitsspiel
+From the Player Experience:
+- Comfort Game -> The game should be calm
+- Calm feeling also conveyed by art
+- Not much prior knowledge required, therefore as broad a target group as possible
+- Emotional ending
+- Casual game
 
-
-
-
- 
-
-
-Grober Überblick: Setting, Story, Regeln, Mechaniken, Dynamiken, Pacing und Interaktionsrate
+Rough overview: Setting, story, rules, mechanics, dynamics, pacing and interaction rate.
 
 Setting:
-Das Spiel „Paws of Memories” spielt sich in einer mit Wolken verhangenen und behütenden Traumwelt ab, welche den Geist eines Menschen darstellen soll. Der Spieler steuert eine mystische Traumkatze, welche es sich zur Aufgabe gemacht hat, die schönsten Erinnerungen dieses Geistes zusammenzusammeln und ihm dabei zu helfen sich erneut an diese zu erinnern. Neben den dichten Wolken, durch welche sich der Spieler graben muss, um voranzukommen, trifft man in dieser Welt auf Bruchteile wichtiger Erinnerungen dieses Geistes, welche es gilt einzusammeln und erneut zusammenzufügen. Dabei sind jedoch auch Hindernisse zu beachten. So muss der Spieler nebensächliche, verwirrende Erinnerungen des Geistes umgehen, herumschieben und nicht von ihnen zerquetscht bzw. abgelenkt werden, wenn sie auf ihn fallen. Zudem lauern umherstreifende negative Erinnerungen und Traumata als zwei unterschiedliche Gegnertypen im Geist des Manschens darauf die Mission des Spielers zu vereiteln. Dabei sind jedoch die negativen Erinnerungen (Gegnertyp) durch die bewegbaren trivialen Erinnerungen (Äquivalent zu den Bouldern) zerstörbar und legen dadurch dahinter versteckte schöne Erinnerungen (Äquivalent zu den Diamanten) frei.  
+The game "Paws of Memories" takes place in a cloud-covered and sheltering dream world, which is supposed to represent the mind of a human. The player controls a mystical dream cat, which has made it its task to collect the most beautiful memories of this ghost and help him to remember them again. In addition to the dense clouds, through which the player must dig in order to progress, one encounters fragments of important memories of this spirit in this world, which must be collected and reassembled. However, there are also obstacles to be considered. For example, the player must avoid and push around incidental, confusing memories of the ghost and not be crushed or distracted by them when they fall on him. In addition, roving negative memories and traumas lurk as two different enemy types in the man's mind to thwart the player's mission. However, in doing so, the negative memorie
+(enemy type) are destructible by the movable trivial memories (equivalent to boulder), thereby exposing beautiful memories (equivalent to diamonds) hidden behind them.
 
 Story:
-Die Geschichte des Spiels „Paws of Memories“ handelt von der Beziehung und dem Leben einer mit sterben liegenden alten Frau und einer magischen Katze. So rette eines Tages eine gutherzige, gütige Frau eine hilflose, mysteriöse Katze aus einer misslichen Lage und nahm sie bei sich auf. Dabei handelte es sich bei der Katze jedoch keineswegs um eine normale Straßenkatze, sondern vielmehr um ein uraltes, magisches Geisterwesen, welches die Fähigkeit besitzt, die Geister von Menschen zu lenken und deren Erinnerungen zu beeinflussen. Voller Dankbarkeit blieb die Katze bei der Frau und begleitete sie in den letzten Jahren ihres schon fortgeschrittenen Lebens. Sie erlebten viele schöne Erinnerungen gemeinsam und schlossen einander in Herz. Doch wie es das Leben will, neigte sich die Zeit der alten Frau langsam dem Ende zu. Als diese nun nach einem erfüllten Leben im Sterben lag, entschloss sich die, nicht ganz so normale, Katze ihre alte Freundin auf den letzten Metern ins Paradis zu helfen und sie an all die schönen Dinge ihres langen Lebens zu erinnern. Nun in der Gegenwart des Spiels angekommen, nutzt die Katze ihre Fähigkeiten, um in den Geist der alten Frau einzudringen und lang vergessene, wunderschöne Erinnerungen freizulegen und zusammenzufügen. Dabei navigiert sie um triviale Erinnerungen herum und vermeidet tunlichst den Kontakt mit negativen und traumatischen Erinnerungen, um ihre alte Freundin nur an das Schöne ihres Lebens zu erinnern. Nach Erfüllung ihrer Mission und das Zusammensammeln aller schöner Erinnerungen verabschieden sich die beiden alten Freunde und die Frau begibt sich auf ihre Reise ins Jenseits.
+The story of the game "Paws of Memories" is about the relationship and life of a dying old woman and a magical cat. One day, a kind-hearted, benevolent woman rescued a helpless, mysterious cat from a predicament and took it in. However, the cat was by no means a normal street cat, but rather an ancient, magical spirit creature with the ability to guide people's spirits and influence their memories. Full of gratitude, the cat stayed with the woman and accompanied her in the last years of her already advanced life. They shared many wonderful memories and took each other to their hearts. But as life would have it, the old woman's time was slowly coming to an end. When she was dying after a fulfilled life, the not-so-normal cat decided to help her old friend on the last metres to paradise and to remind her of all the beautiful things of her long life. Now arrived in the present of the game, the cat uses her abilities to enter the old woman's mind and uncover and piece together long-forgotten, beautiful memories. She navigates around trivial memories and avoids contact with negative and traumatic memories to remind her old friend only of the beauty of her life. After completing her mission and gathering all the beautiful memories together, the two old friends say goodbye and the woman embarks on her journey to the afterlife.
 
-Regeln:
--	Um voranzuschreiten, müssen zunächst Wolken entfernt werden
--	Triviale Erinnerungen sind Objekte, welche geschoben werden können und fallen, wenn unter ihnen die Wolken entfernt werden
--	Man muss ein Level zunächst abschließen, um in das nächste Fortschreiten zu können
--	Man kann ich keine Level zurückkehren
--	Man kann nicht über den abgegrenzten Bereich hinaus
--	Wird man 3-mal von einem Gegner getroffen muss man am Anfang der Level wieder beginnen
--	Um ein Level abzuschließen, müssen alle Erinnerungsstücke gesammelt werden
+Rules:
+- In order to progress, clouds must first be removed
+- Trivial memories are objects that can be pushed and fall when clouds are removed from under them.
+- You must complete a level before you can progress to the next one.
+- You cannot return to any level
+- You cannot go beyond the demarcated area
+- If you are hit 3 times by an enemy you have to start again at the beginning of the level.
+- To complete a level, all mementos must be collected
 
-Mechaniken:
--	Um sich fortbewegen zu können, müssen Wolken abgebaut werden
--	Der Charakter kann sich durch die Pfeiltasten in 4 Richtungen bewegen
--	Triviale Erinnerungen können als Objekte verschoben werden und fallen, wenn unter ihnen die Wolken wegfallen
--	Fallen triviale Erinnerungen auf den Charakter so verkleinert sich das Sichtfeld
--	Schöne Erinnerungen sind Objekte, welche eingesammelt werden müssen
--	Der Charakter hat 3 Leben, welche durch Kontakt mit Gegnern (negative und traumatische Erinnerungen) verringert werden
--	Sind alle 3 Leben aufgebraucht so müssen alle Level erneut absolviert werden
--	Beide Gegnertypen bewegen sich gleich
--	Gegner des Typ 1 (negative Erinnerungen) sind durch triviale Erinnerungen zerstörbar und lassen eine Anzahl an schönen Erinnerungen zurück
--	Gegner des Typ 2 (traumatische Erinnerungen) lassen sich nicht zerstören
--	Nach einsammeln aller schönen Erinnerungen eines Levels können die fertigen Polaroid Bilder in einem Fotoalbum in einer Galerie erneut betrachtet und die Geschichte der alten Frau nachvollzogen werden
 
-Dynamiken:
-Die Motivation das Spiel weiterzuspielen, liegt in den Emotionen, welche das Spiel transportiert. Durch Musik, Farben und Hintergrundgeschichte wird eine Atmosphäre geschaffen, welche dem Spieler ein warmes, leicht melancholisches Gefühl gibt. Zudem geben die nach und nach zu findenden Erinnerungsstücke den Anreiz mehr über die Hintergrundgeschichte der Charaktere herauszufinden. 
+Mechanics:
+- Clouds must be mined to be able to move.
+- The character can move in 4 directions using the arrow keys
+- Trivial memories can be moved as objects and fall when the clouds below them disappear.
+- If trivial memories fall on the character, the field of vision decreases
+- Beautiful memories are objects that must be collected
+- The character has 3 lives, which are reduced by contact with enemies (negative and traumatic memories).
+- If all 3 lives are used up, all levels must be completed again.
+- Both enemy types move in the same way
+- Enemies of type 1 (negative memories) can be destroyed by trivial memories and leave a number of nice memories behind.
+- Type 2 enemies (traumatic memories) cannot be destroyed.
+- After collecting all the beautiful memories of a level, the finished Polaroid pictures can be viewed again in a photo album in a gallery and the story of the old woman can be retraced
+
+
+
+
+Dynamics:
+The motivation to continue playing the game lies in the emotions that the game conveys. The music, colours and background story create an atmosphere that gives the player a warm, slightly melancholic feeling. In addition, the mementos that are gradually found give the incentive to find out more about the background story of the characters.
 
 Pacing:
-Da es sich bei „Paws of Memories“ um ein Komfort Spiel handelt, ist die Geschwindigkeit des Spiels eher langsam. Es geht mehr um das Auseinandersetzten mit der Atmosphäre und Hintergrundgeschichte der Charaktere als um Nervenkitzel. Dennoch wird das Spiel in Phasen mit Gegnern etwas schneller und aufregender, womit eine Abwechslung zwischen langsam und schneller geschaffen wird. Eine begrenzende Zeit ist nicht gegeben.
+As Paws of Memories is a comfort game, the pace of the game is rather slow. It is more about engaging with the atmosphere and backstory of the characters than thrills. Nevertheless, the game does get a little faster and more exciting in phases with enemies, creating a change between slow and faster. There is no limiting time.
 
-Interaktionsrate:
-Der Spieler kann durch die Pfeiltasten sich in einem abgegrenzten Bereich bewegen. Dabei kann er Wolken vor sich verschwinden lassen, triviale Erinnerungen schieben und zum Fallen bringen und schöne Erinnerungen einsammeln. Ein Gegnertyp kann getötet werden und bei Kontakt mit Gegnern wird dem Spieler jeweils ein Leben abgezogen. Erinnerungen können im Nachhinein in einem Fotoalbum nachgeschlagen werden. 
+Interaction rate:
+The player can use the arrow keys to move around a delimited area. In doing so, he can make clouds disappear in front of him, push trivial memories and make them fall, and collect nice memories. One type of enemy can be killed and one life is deducted from the player each time they come into contact with an enemy. Memories can be looked up afterwards in a photo album.
 
-Notwendige Materialien, Medien, Vorkenntnisse etc.
-Die Programmierer benutzen CLion (für das Programmieren) und GitHub für den Datenaustausch und Zugänglichkeit. CLion wird benutzt, da wir im Unterricht bereits mit dem Programm und im Zusammenhand mit GitHub verwendet wurde. Konstantin hat bereits Erfahrung damit Spiele (Jump and Runs) zu programmieren, allerdings in Java. Allerdings sollten die Grundprinzipien des Programmierens weiterhin vorhanden sein, nur mit anderen Befehlen.
-Die Artists benutzen zum Erstellen von Konzepten das Zeichenprogramm Clip Studio Paint, da es eine Vielzahl von Tools und Pinseln anbietet, leichtes Überarbeiten ermöglicht und für Diana ein vertrautes Programm ist, wodurch der Arbeitsprozess verschnellert wird. Das Pixeln erfolgt über Aseprite. Da die Grafiken digital angefertigt werden, wird mit einem Laptop und einem digitalem Zeichentablett gearbeitet. Krita wird verwendet für schnelle Skizzen, da Nicole mit dem Programm vertraut ist und damit schnell arbeiten kann. Krita verfügt über zahlreiche Pinsel, darunter eine Pixel Brush.
-Für das Sound Design verwenden wir Cubase und Studio 1. Diese Programme sind digitale Audio-Workstation-Anwendung, welche für die Sounds in unserem Spiel verwendet werden. Diese sind optimal für das Erstellen von Soundtracks.
-Die Designer benutzen die Programme Affinity Designer, Photoshop und Aseprite. Affinity Designer ist ein Zeichenprogramm, welches leicht zu benutzen ist, ein gutes Interface so wie viele Tutorials besitzt. Dazu ist es nur eine Einmalzahlung. Photoshop ist noch nicht sicher, ob es benutzt wird, wegen Preis und ob es notwendig ist.
-Für das Management benutzen wir Timetree, Whatsapp, Discord, Good notes, Word, Trello & GitHub. Timetree ist ein gemeinsamer geteilter Kalender, welcher die Zeitplanung vereinfacht. Whatsapp und Discord werden für Kommunikation genutzt. Word wird für Protokolle und Verschriftlichung von anderen notwendigen Dokumenten verwendet. Trello wird für die Arbeitsaufteilung verwendet, und GitHub für den Datenaustausch und Zugänglichkeit.
-In Moodle erfolgt eine Abgabe einer Binärdistribution, inklusive Windows-Installer und Kurzanleitung. Weiterhin wird eine itch.io-Projektseite mit Text, Download-Option, Bildern und Game-Trailer, wie auch Art-Book(s) angelegt.
-Das Presse-Material wird voraussichtlich auf Instagram und eventuell TikTok veröffentlicht. Dies sind die bekanntesten Sozialen Media, besonders für unsere angestrebte Altersgruppe. Auch oft genutzt von Influencern, was für die Verbreitung von Informationen unseres Spieles von Vorteil ist. Diese Presse Materialien beinhalten: mind. 2 Social-Media Posts, einen Kurzbericht (ca. 2.500 Zeichen inklusive Leerzeichen), Bildmaterial und Trailer.
+Necessary materials, media, previous knowledge etc.
+The programmers use CLion (for programming) and GitHub for data exchange and accessibility. CLion is used because we have already used it in class and in connection with GitHub. Konstantin already has experience with programming games (jump and runs), but in Java. However, the basic principles of programming should still be there, just with different commands.
+
+The artists use the drawing programme Clip Studio Paint to create concepts, as it offers a variety of tools and brushes, allows easy revision and is a familiar programme for Diana, speeding up the work process. Pixelling is done via Aseprite. As the graphics are made digitally, a laptop and digital drawing tablet are used. Krita is used for quick sketches because Nicole is familiar with the programme and can work quickly with it. Krita has many brushes, including a Pixel Brush.
+
+For sound design we use Cubase and Studio 1, which are digital audio workstation applications used for the sounds in our game. They are optimal for creating soundtracks.
+The designers use the programmes Affinity Designer, Photoshop and Aseprite. Affinity Designer is a drawing programme that is easy to use, has a good interface as well as many tutorials. In addition, it is only a one-time payment.
+
+Photoshop is not sure yet if it will be used, because of price and if it is necessary.
+For management we use Timetree, Whatsapp, Discord, Good notes, Word, Trello & GitHub. Timetree is a common shared calendar which simplifies scheduling. Whatsapp and Discord are used for communication. Word is used for minutes and writing down other necessary documents. Trello is used for work sharing, and GitHub for data exchange and accessibility.
+Moodle is used to provide a binary distribution, including a Windows installer and quick start guide. Furthermore, an itch.io project page with text, download option, images and game trailer, as well as art book(s) will be created.
+
+The press material will probably be published on Instagram and possibly TikTok. These are the most popular social media, especially for our targeted age group. Also often used by influencers, which is beneficial for spreading information of our game. These press materials include: at least 2 social media posts, a short report (about 2,500 characters including spaces), visuals and trailer.
  
-Mögliche Schwierigkeiten
-Während des Arbeitsprozesses können einige Herausforderungen auftreten, die sich wie folgt einteilen lassen:
+Possible difficulties
+During the working process, some challenges may arise, which can be categorised as follows:
 
-1)	Zusammenarbeit im Team
-Da es sich bei der Entwicklung des Spiels um Teamarbeit handelt, ist eine gute Zusammenarbeit wichtig. Dazu gehören unter anderem gegenseitiges Verständnis und Respekt, Kompromissbereitschaft und transparente Kommunikation. Fehlende/falsche Kommunikation und Verlässlichkeit können zu Missverständnissen und Frustration im Team führen und eine positive Arbeitsatmosphäre behindern.
+1) Teamwork
+As the development of the game is a team effort, good cooperation is important. This includes mutual understanding and respect, willingness to compromise and transparent communication. Lack of/incorrect communication and reliability can lead to misunderstandings and frustration in the team and hinder a positive working atmosphere.
 
-2)	Management und Koordination
-Ein kompetentes Management koordiniert ein Team und sorgt für eine sinnvolle Arbeitsteilung. Dabei kann eine Fehleinschätzung der Teammitglieder zu einer als ungerecht empfundenen Arbeitsbelastung führen, während ein schlechtes Zeitmanagement vor allem in kritischen Phasen der Spielentwicklung einen Stressfaktor darstellen kann.
-
-3)	Technik 
-Natürlich können auch technische Komplikationen zu Schwierigkeiten führen, wie z.B. der Ausfall wichtiger Kommunikationsmittel und Versionierungstools und damit ein möglicher Datenverlust.
-
-4)	Wissen und Können
-Da einige Teammitglieder im Rahmen der Spielentwicklung neue Werkzeuge kennenlernen, ist das Wissen über deren Anwendung besonders in der Anfangsphase begrenzt. Dies kann dazu führen, dass Teammitglieder im gleichen Bereich (z.B. Programmierung) einen ungleichen Wissensstand haben, was wiederum die Kommunikation erschweren kann. Außerdem wird dadurch die Abschätzung des Zeitbedarfs erschwert. Dies kann auch während der Entwicklungsphase zu dem Problem führen, dass einige Ideen nicht oder nur schwer umgesetzt werden können, da der Arbeitsaufwand unterschätzt und die eigenen Fähigkeiten überschätzt wurden.
+2) Management and coordination
+Competent management coordinates a team and ensures a sensible division of labour. In this context, misjudgement of team members can lead to a workload that is perceived as unfair, while poor time management can be a stress factor, especially in critical phases of game development.
 
 
-Grobe Zeitplanung
 
-1)	Zeiträume
-21.04 - 21.07 Hauptzeitraum
-21.07 - 27.08 Ferien
+3) Technology
+Of course, technical complications can also lead to difficulties, such as the failure of important communication tools and versioning tools, and thus a possible loss of data.
+
+4) Knowledge and skills
+As some team members learn about new tools during game development, knowledge of their use is limited, especially in the early stages. This can lead to team members having unequal levels of knowledge in the same field (e.g. programming), which in turn can make communication difficult. It also makes it difficult to estimate the time required. This can also lead to the problem during the development phase that some ideas cannot be implemented or can only be implemented with difficulty because the amount of work required was underestimated and one's own abilities were overestimated.
+
+
+Rough time planning
+
+1) Time periods
+21.04 - 21.07 Main period
+21.07 - 27.08 Holidays
 28.08 - 22.09 Polishen
-Ausnahmen:
-	06.05 – 12.05 Grundlagen Prüfung
-	15.07 – 21.07 Abgaben/Prüfungen GD & Prog.
+Exceptions:
+06.05 - 12.05 Basics Examination
+15.07 - 21.07 Submission/Examinations GD & Prog.
 
-2)	Angestrebte Teilziele oder zu bearbeitende zentrale Fragen
-1.	bewegbarer Charakter 1
-2.	abbaubarer Sand und funktionierende Boulder 1
-3.	Level Begrenzung (Mauern) und Leveltransit 1
-4.	Implementierung der Gegnertypen und der einsammelbaren Ressourcen 3
-5.	Levelbuilding Implementierung der Story, Hintergrund 3
-6.	Menü, Option, Galerie, Sound Design? 3
+2) Sub-objectives aimed at or central questions to be worked on
+1. Movable character 1
+2. degradable sand and functioning boulder 1
+3. level limitation (walls) and level transit 1
+4. implementation of enemy types and collectable resources 3
+5. level building implementation of the story, background 3
+6. menu, option, gallery, sound design? 3
 
 
-3)	Einteilung der vorhandenen Zeit in grobe Arbeitspakete
-17.04 – 21.04: Ziel 1
-24.04 – 28.04: Ziel 2
-01.05 – 05.05: Ziel 3
-08.05 – 12.05:
-15.05 – 19.05: 
-22.05 – 26.05: 		Phase 4
-29.05 – 02.06: Ziel 4
-05.06 – 09.06: 
-12.06 – 16.06: 		Phase 5
-19.06 – 23.06: Ziel 5
-26.06 – 30.06: 
-03.07 – 07.07: 		Phase 6
-10.07 – 14.07: Ziel 6
-17.07 – 21.07
-28.08 – 01.09
-04.09 – 08.09
-11.09 – 15.09
-18.09 – 22.09
+3) Division of the available time into rough work packages
+17.04 - 21.04: Goal 1
+24.04 - 28.04: Goal 2
+01.05 - 05.05: Goal 3
+08.05 - 12.05:
+15.05 - 19.05:
+22.05 - 26.05: 			Phase 4
+29.05 - 02.06: target 4
+05.06 - 09.06:
+12.06 - 16.06:			Phase 5
+19.06 - 23.06: target 5
+26.06 - 30.06:
+03.07 - 07.07: 			Phase 6
+10.07 - 14.07: target 6
+17.07 - 21.07
+28.08 - 01.09
+04.09 - 08.09			polish Phase
+11.09 - 15.09
+18.09 - 22.09
 
-4)	Einteilung der vorhandenen Zeit in individuelle Arbeitsphasen
+4) Division of the available time into individual work phases
 
 Artist
-Phase 1,2,3,4: Fertigstellung der Standardassets
-Phase 5: Hintergrund und Story Design
-Phase 6: Polishen & evtl. Menü Design
+Phase 1,2,3,4: Completion of standard assets
+Phase 5: Background and story design
+Phase 6: Polishing & possibly menu design
 
 Programmer
-Phase 1,2,3,4: Boulder Dash mit anderen Assets repliziert
-Phase 5: Levelverlauf und Cutscene programmieren
-Phase 6: eventuells Menü design und Sound implementierung
+Phase 1,2,3,4: Boulder Dash replicated with other assets
+Phase 5: Level progression and cutscene programming
+Phase 6: possible menu design and sound implementation
 
 Sound
-Immer wenn Zeit während einer Phase ist.
-
-
-
+Whenever there is time during a phase.

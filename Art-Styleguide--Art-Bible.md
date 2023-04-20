@@ -10,3 +10,5 @@ Final design:
 
 Color coding:
 ![Farbkodierung](https://user-images.githubusercontent.com/126563793/233491963-a7eaee8e-9706-4acc-932f-25c2d60f63d1.png)
+
+The design of the cat has a dark border to make it easier for the player to spot if the background were to have a lighter color. This exact border follows the design pixel by pixel except for the paws, for they would look too tiny.

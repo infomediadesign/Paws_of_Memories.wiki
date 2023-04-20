@@ -9,4 +9,4 @@ Final design:
 ![Paws_Of_Memories_Vorlage_Katze-export](https://user-images.githubusercontent.com/126563793/233498205-a182b0fb-84e2-4f22-a501-1bf6333af555.png)
 
 Color coding:
-![Farbkodierung](https://user-images.githubusercontent.com/126563793/233491963-a7eaee8e-9706-4acc-932f-25c2d60f63d1.png)
+![Farbkodierung](https://user-images.githubusercontent.com/126563793/233498621-8ce3a1a6-0e26-48e5-9eb1-7ce40d2bcf0a.png)

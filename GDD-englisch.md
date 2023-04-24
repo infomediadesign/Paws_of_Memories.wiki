@@ -1,16 +1,12 @@
 [GDD englisch.docx](https://github.com/infomediadesign/projektarbeit-ii-spirit-cat-t1/files/11249823/GDD.englisch.docx)
 
-GDD
+# **Paws of Memories**
 
+Paws of Memories is a reinterpretation of the classic arcade game Boulder Dash and deals with the theme of "remembering" and "memories".
 
+## Gerneal Information
 
-Paws of Memories
-
-Paws of Memories is a reinterpretation of the classic arcade game Boulder Dash and deals with the theme of "memories".
-
-
-
-Project members:
+### Project members
 Diana Dell: Lead Art
 Konstantin Meyer: Lead Programming
 Tabea Lunze: Lead Game Design, Management & Art
@@ -18,7 +14,7 @@ Nicole Schaffner: Programming & Art
 Szabolcs Szilagyi: Art
 Till Reske: Programming & Management
 
-Vision Statement
+### Vision Statement
 The aim of the game is to touch the player emotionally. As a spirit cat, the player roams the forgetful mind of his dying owner, trying to show him the most important memories once again before his journey to the afterlife and help him make peace with the bad ones. The ghost cat gathers up the most important memories while avoiding irrelevant ones and fighting off memory-eating parasites to make all the memories accessible to the dying person once more before saying goodbye.
 
 
@@ -48,16 +44,16 @@ From the Player Experience:
 - Emotional ending
 - Casual game
 
-Rough overview: Setting, story, rules, mechanics, dynamics, pacing and interaction rate.
+## Rough overview
 
-Setting:
+### Setting
 The game "Paws of Memories" takes place in a cloud-covered and sheltering dream world, which is supposed to represent the mind of a human. The player controls a mystical dream cat, which has made it its task to collect the most beautiful memories of this ghost and help him to remember them again. In addition to the dense clouds, through which the player must dig in order to progress, one encounters fragments of important memories of this spirit in this world, which must be collected and reassembled. However, there are also obstacles to be considered. For example, the player must avoid and push around incidental, confusing memories of the ghost and not be crushed or distracted by them when they fall on him. In addition, roving negative memories and traumas lurk as two different enemy types in the man's mind to thwart the player's mission. However, in doing so, the negative memorie
 (enemy type) are destructible by the movable trivial memories (equivalent to boulder), thereby exposing beautiful memories (equivalent to diamonds) hidden behind them.
 
-Story:
+### Story
 The story of the game "Paws of Memories" is about the relationship and life of a dying old woman and a magical cat. One day, a kind-hearted, benevolent woman rescued a helpless, mysterious cat from a predicament and took it in. However, the cat was by no means a normal street cat, but rather an ancient, magical spirit creature with the ability to guide people's spirits and influence their memories. Full of gratitude, the cat stayed with the woman and accompanied her in the last years of her already advanced life. They shared many wonderful memories and took each other to their hearts. But as life would have it, the old woman's time was slowly coming to an end. When she was dying after a fulfilled life, the not-so-normal cat decided to help her old friend on the last metres to paradise and to remind her of all the beautiful things of her long life. Now arrived in the present of the game, the cat uses her abilities to enter the old woman's mind and uncover and piece together long-forgotten, beautiful memories. She navigates around trivial memories and avoids contact with negative and traumatic memories to remind her old friend only of the beauty of her life. After completing her mission and gathering all the beautiful memories together, the two old friends say goodbye and the woman embarks on her journey to the afterlife.
 
-Rules:
+### Rules
 - In order to progress, clouds must first be removed
 - Trivial memories are objects that can be pushed and fall when clouds are removed from under them.
 - You must complete a level before you can progress to the next one.
@@ -67,7 +63,7 @@ Rules:
 - To complete a level, all mementos must be collected
 
 
-Mechanics:
+### Mechanics
 - Clouds must be mined to be able to move.
 - The character can move in 4 directions using the arrow keys
 - Trivial memories can be moved as objects and fall when the clouds below them disappear.
@@ -81,18 +77,17 @@ Mechanics:
 - After collecting all the beautiful memories of a level, the finished Polaroid pictures can be viewed again in a photo album in a gallery and the story of the old woman can be retraced
 
 
-
-
-Dynamics:
+### Dynamics
 The motivation to continue playing the game lies in the emotions that the game conveys. The music, colours and background story create an atmosphere that gives the player a warm, slightly melancholic feeling. In addition, the mementos that are gradually found give the incentive to find out more about the background story of the characters.
 
-Pacing:
+### Pacing
 As Paws of Memories is a comfort game, the pace of the game is rather slow. It is more about engaging with the atmosphere and backstory of the characters than thrills. Nevertheless, the game does get a little faster and more exciting in phases with enemies, creating a change between slow and faster. There is no limiting time.
 
-Interaction rate:
+### Interaction rate
 The player can use the arrow keys to move around a delimited area. In doing so, he can make clouds disappear in front of him, push trivial memories and make them fall, and collect nice memories. One type of enemy can be killed and one life is deducted from the player each time they come into contact with an enemy. Memories can be looked up afterwards in a photo album.
 
-Necessary materials, media, previous knowledge etc.
+## Necessarities
+
 The programmers use CLion (for programming) and GitHub for data exchange and accessibility. CLion is used because we have already used it in class and in connection with GitHub. Konstantin already has experience with programming games (jump and runs), but in Java. However, the basic principles of programming should still be there, just with different commands.
 
 The artists use the drawing programme Clip Studio Paint to create concepts, as it offers a variety of tools and brushes, allows easy revision and is a familiar programme for Diana, speeding up the work process. Pixelling is done via Aseprite. As the graphics are made digitally, a laptop and digital drawing tablet are used. Krita is used for quick sketches because Nicole is familiar with the programme and can work quickly with it. Krita has many brushes, including a Pixel Brush.
@@ -106,7 +101,8 @@ Moodle is used to provide a binary distribution, including a Windows installer a
 
 The press material will probably be published on Instagram and possibly TikTok. These are the most popular social media, especially for our targeted age group. Also often used by influencers, which is beneficial for spreading information of our game. These press materials include: at least 2 social media posts, a short report (about 2,500 characters including spaces), visuals and trailer.
  
-Possible difficulties
+## Possible difficulties
+
 During the working process, some challenges may arise, which can be categorised as follows:
 
 1) Teamwork
@@ -115,8 +111,6 @@ As the development of the game is a team effort, good cooperation is important. 
 2) Management and coordination
 Competent management coordinates a team and ensures a sensible division of labour. In this context, misjudgement of team members can lead to a workload that is perceived as unfair, while poor time management can be a stress factor, especially in critical phases of game development.
 
-
-
 3) Technology
 Of course, technical complications can also lead to difficulties, such as the failure of important communication tools and versioning tools, and thus a possible loss of data.
 
@@ -124,7 +118,7 @@ Of course, technical complications can also lead to difficulties, such as the fa
 As some team members learn about new tools during game development, knowledge of their use is limited, especially in the early stages. This can lead to team members having unequal levels of knowledge in the same field (e.g. programming), which in turn can make communication difficult. It also makes it difficult to estimate the time required. This can also lead to the problem during the development phase that some ideas cannot be implemented or can only be implemented with difficulty because the amount of work required was underestimated and one's own abilities were overestimated.
 
 
-Rough time planning
+## Timetable
 
 1) Time periods
 21.04 - 21.07 Main period

@@ -1,76 +1,78 @@
 Technical Styleguide incoming...
-# Art Pipeline and Dataformats
+## Art Pipeline and Dataformats
 
-# Default aspect ratio*
+## Default aspect ratio*
 16:3 
 
-# Fixed aspect ratio*
+## Fixed aspect ratio*
 •	yes, needs fixing, maybe.
 
 •	alternative formats: _______________________
 
-# Rendering screen size
+## Rendering screen size
 •	windowed
 
-# User can change between fullscreen or window mode*
+## User can change between fullscreen or window mode*
 •	yes
 •	no
 
 If window mode is supported...
-# Users can resize the window*
+## Users can resize the window*
 •	no
 •	yes, content will change this way: _______________________________________
 
-# Default rendering output size
+## Default rendering output size
 •	960 x 540 px 
 
-# Aspect ratio to screen adjustment
+## Aspect ratio to screen adjustment
 •	letterboxing
 
-# Fixed screen size*
+## Fixed screen size*
 •	yes, NEED CHANGING, way too big
 
 •	alternative formats: _______________________
 
-# Rotating screens/portrait format support (e.g. smartphones)
+## Rotating screens/portrait format support (e.g. smartphones)
 •	no
 
-# 2D/2.5D/3D
+## 2D/2.5D/3D
 •	2D
 
-# Game levels
+## Game levels
 •	one screener
 
-# Camera *
+## Camera *
 •        Fixed Camera. Our game is a one screener, so the camera does not move.
 
 
-# Background*
+## Background*
 •	color only
 •	static image
 •	layered
 
-# parallax scrolling*
+## parallax scrolling*
 •	none
 •	layer method
 •	sprite method
 •	repeating pattern/animation method
 •	raster method
 
-# Game tiles
+## Game tiles
 •	square
 
-# Perspective
+### Perspective
 •	front/corss-section
 
-Tile size:
+### Tile size:
 •	24 x 24
 
+### Playable Character:
+•       1 Tile
 
+### Tilemap format
+•	Tiled
 
-
-
-# Tiles will be stored*
+### Tiles will be stored*
 •	individual files
 •	tile sets (atlas)
 –	Margin (px) : ________
@@ -79,17 +81,15 @@ Tile size:
 •	none
 •	_______________________
 
-# Layers:
+## Layers:
 •	Number of layers
 •	Detailed description: 
 –	________________________
 –	________________________
 –	________________________
 
-# Tilemap format
-•	Tiled
 
-# Playable character to canvas ratio*
+## Playable character to canvas ratio*
 The players sprite is 24 x 24 px, about 0,1% of the screen.
 
 This is way to small and needs to be reviewed and changed.

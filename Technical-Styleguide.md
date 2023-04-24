@@ -101,7 +101,7 @@ Technical Styleguide incoming...
 The players sprite is 48 x 48 px, about 0,4% of the screen.
 
 
-###Pixel scale value
+### Pixel scale value
 Pixel will be scaled up 2 times.
 Scaling is done...
 •	when saving the image

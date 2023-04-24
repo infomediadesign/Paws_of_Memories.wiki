@@ -1,5 +1,8 @@
 Technical Styleguide incoming...
-## Art Pipeline and Dataformats
+## Art Toolchain and Dataformats
+- Tools for Concepts und Sketches can be chosen freely.
+- Game Art and Animation are to be done with Aseprite.
+- Dataformats for Assets are SPRITESHEETS
 
 ## Default aspect ratio*
 16:3 

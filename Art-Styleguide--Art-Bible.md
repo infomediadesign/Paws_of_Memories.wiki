@@ -6,7 +6,7 @@
 
 # **Playable Character: Cat**
 
-The size is 24x24 pixel.
+The size is 24x24 pixel. 
 
 **Sketch:** 
 ![grafik](https://user-images.githubusercontent.com/126563793/233999299-48f328f5-bd4b-44aa-bd18-f00e1f50701b.png)

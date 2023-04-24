@@ -95,10 +95,10 @@ The players sprite is 24 x 24 px, about 0,1% of the screen.
 This is way to small and needs to be reviewed and changed.
 
 Pixel scale value
-Pixel will be scaled up ______ times.
+Pixel will be scaled up 2 times.
 Scaling is done...
 •	when saving the image
-•	on game runtime
+•	on game runtime ? X
 
 
 

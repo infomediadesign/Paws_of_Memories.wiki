@@ -4,7 +4,7 @@
 ![grafik](https://user-images.githubusercontent.com/126563793/234000769-a763918d-f792-450f-b17b-93a69ef86095.png)
 ![grafik](https://user-images.githubusercontent.com/126563793/234000870-8cd4d2f1-5ed3-475b-ae49-1e4d80a2ab23.png)
 
-**Playable Character: Cat, size 24x24 pixel**
+# **Playable Character: Cat, size 24x24 pixel**
 
 Sketch: 
 ![grafik](https://user-images.githubusercontent.com/126563793/233999299-48f328f5-bd4b-44aa-bd18-f00e1f50701b.png)

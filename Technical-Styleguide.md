@@ -2,11 +2,11 @@ Technical Styleguide incoming...
 # Art Pipeline and Dataformats
 
 # Default aspect ratio*
-x
+16:3 
 
 # Fixed aspect ratio*
-•	yes
-•	no
+•	yes, needs fixing, maybe.
+
 •	alternative formats: _______________________
 
 # Rendering screen size
@@ -22,33 +22,18 @@ If window mode is supported...
 •	yes, content will change this way: _______________________________________
 
 # Default rendering output size
-•	960 x 540 px
+•	960 x 540 px 
 
 # Aspect ratio to screen adjustment
 •	letterboxing
 
 # Fixed screen size*
-•	yes
-•	no
+•	yes, NEED CHANGING, way too big
+
 •	alternative formats: _______________________
 
 # Rotating screens/portrait format support (e.g. smartphones)
 •	no
-
-# Default Field of View (FOV, 1st person only)*
-•	console version: _____
-•	PC version: _____
-•	smartphone version: _____
-
-## **Notes: **
-# Average persons visual field 170-180 degrees. Possible values for...
-•	console/TV games (hight distance to screen, screen subtends small part of viewer's visual field): 60 degrees
-•	PC/monitor games (screen occupies larger amount of the viewer's vision): 90-100 degrees
-
-# FOV can be changed by player
-•	yes
-•	no
-–	Possible values/range: _______________________
 
 # 2D/2.5D/3D
 •	2D
@@ -57,10 +42,8 @@ If window mode is supported...
 •	one screener
 
 # Camera *
-•	auto-scroll
-•	follow player
-Detailed camera description: _____________________________________________________
-Background and Parallax scrolling
+•        Fixed Camera. Our game is a one screener, so the camera does not move.
+
 
 # Background*
 •	color only
@@ -107,7 +90,10 @@ Tile size:
 •	Tiled
 
 # Playable character to canvas ratio*
-The players sprite is 24 x 24 px, about 0,11% of the screen.
+The players sprite is 24 x 24 px, about 0,1% of the screen.
+
+This is way to small and needs to be reviewed and changed.
+
 Pixel scale value
 Pixel will be scaled up ______ times.
 Scaling is done...

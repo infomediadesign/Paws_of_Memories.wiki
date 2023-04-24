@@ -4,6 +4,8 @@ Technical Styleguide incoming...
 - Game Art and Animation are to be done with Aseprite.
 - Dataformats for Assets are SPRITESHEETS
 
+# Screen Stuff
+
 ## Default aspect ratio
 - 16:9
 
@@ -36,6 +38,11 @@ Technical Styleguide incoming...
 ## 2D/2.5D/3D
 - 2D
 
+# Game Stuff
+
+## Player Movement
+- How many Pixels does the player move?
+
 ## Game levels
 - one screener.
 - 1 level is split into 4 Screens.
@@ -53,6 +60,8 @@ Technical Styleguide incoming...
 •	sprite method
 •	repeating pattern/animation method
 •	raster method
+
+# Tile Stuff
 
 ## Game tiles
 - square

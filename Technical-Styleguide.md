@@ -42,13 +42,11 @@ If window mode is supported...
 •	one screener
 
 ## Camera *
-•        Fixed Camera. Our game is a one screener, so the camera does not move.
+•        Static Camera. Our game is a one screener, so the camera does not move.
 
 
 ## Background*
-•	color only
 •	static image
-•	layered
 
 ## parallax scrolling*
 •	none

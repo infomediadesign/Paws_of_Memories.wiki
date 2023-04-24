@@ -5,7 +5,7 @@ Technical Styleguide incoming...
 - Dataformats for Assets are SPRITESHEETS
 
 ## Default aspect ratio*
-16:3 
+16:9
 
 ## Fixed aspect ratio*
 •	yes, needs fixing, maybe.

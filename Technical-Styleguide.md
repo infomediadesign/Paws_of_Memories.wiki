@@ -6,13 +6,13 @@ Technical Styleguide incoming...
 
 # Screen Stuff
 
-### Default aspect ratio
+### Default aspect ratio:
 - 16:9
 
-### Fixed aspect ratio*
+### Fixed aspect ratio:*
 - no
 
-### Rendering screen size
+### Rendering screen size:
 - windowed
 
 ### User can change between fullscreen or window mode*

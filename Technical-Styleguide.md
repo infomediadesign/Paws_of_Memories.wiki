@@ -4,73 +4,71 @@ Technical Styleguide incoming...
 - Game Art and Animation are to be done with Aseprite.
 - Dataformats for Assets are SPRITESHEETS
 
-## Default aspect ratio*
-16:9
+## Default aspect ratio
+- 16:9
 
 ## Fixed aspect ratio*
-•	yes, needs fixing, maybe.
-
-•	alternative formats: _______________________
+- no
 
 ## Rendering screen size
-•	windowed
+- windowed
 
 ## User can change between fullscreen or window mode*
-•	yes
+- yes
 
-If window mode is supported...
 ## Users can resize the window*
-•	no
-•	yes, content will change this way: _______________________________________
+- yes, content will change this way:???
 
 ## Default rendering output size
-•	960 x 540 px 
+- 960 x 540 px 
 
 ## Fixed screen size*
-•	yes
+- no
 
 •	alternative formats: _______________________
 
 ## Aspect ratio to screen adjustment
-•	letterboxing
+- letterboxing
 
 ## Rotating screens/portrait format support (e.g. smartphones)
-•	no
+- no
 
 ## 2D/2.5D/3D
-•	2D
+- 2D
 
 ## Game levels
-•	one screener
+- one screener.
+- 1 level is split into 4 Screens.
 
 ## Camera *
-•        Static Camera. Our game is a one screener, so the camera does not move.
+- Static Camera. Our game is a one screener, so the camera does not move.
 
 
 ## Background*
-•	static image
+- static image
 
 ## parallax scrolling*
-•	none
+- none x
 •	layer method
 •	sprite method
 •	repeating pattern/animation method
 •	raster method
 
 ## Game tiles
-•	square
+- square
 
 ### Perspective
-•	front/corss-section
+- front/corss-section
 
 ### Tile size:
-•	24 x 24
+- Originally 24 x 24
+- Multiplied by the factor 2 = 48 x 48
 
 ### Playable Character:
-•       1 Tile
+- 1 Tile
 
 ### Tilemap format
-•	Tiled
+- Tiled
 
 ### Tiles will be stored*
 •	individual files
@@ -90,11 +88,10 @@ If window mode is supported...
 
 
 ## Playable character to canvas ratio*
-The players sprite is 24 x 24 px, about 0,1% of the screen.
+The players sprite is 48 x 48 px, about 0,4% of the screen.
 
-This is way to small and needs to be reviewed and changed.
 
-Pixel scale value
+Pixel scale value ???
 Pixel will be scaled up 2 times.
 Scaling is done...
 •	when saving the image

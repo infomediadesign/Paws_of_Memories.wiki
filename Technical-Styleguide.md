@@ -17,7 +17,6 @@ Technical Styleguide incoming...
 
 ## User can change between fullscreen or window mode*
 •	yes
-•	no
 
 If window mode is supported...
 ## Users can resize the window*
@@ -28,7 +27,7 @@ If window mode is supported...
 •	960 x 540 px 
 
 ## Fixed screen size*
-•	yes, NEED CHANGING, way too big
+•	yes
 
 •	alternative formats: _______________________
 

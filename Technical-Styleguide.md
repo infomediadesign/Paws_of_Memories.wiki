@@ -6,55 +6,56 @@ Technical Styleguide incoming...
 
 # Screen Stuff
 
-## Default aspect ratio
+### Default aspect ratio
 - 16:9
 
-## Fixed aspect ratio*
+### Fixed aspect ratio*
 - no
 
-## Rendering screen size
+### Rendering screen size
 - windowed
 
-## User can change between fullscreen or window mode*
+### User can change between fullscreen or window mode*
 - yes
 
-## Users can resize the window*
+### Users can resize the window*
 - yes, content will change this way:???
 
-## Default rendering output size
+### Default rendering output size
 - 960 x 540 px 
 
-## Fixed screen size*
+###
+ Fixed screen size*
 - no
 
 •	alternative formats: _______________________
 
-## Aspect ratio to screen adjustment
+### Aspect ratio to screen adjustment
 - letterboxing
 
-## Rotating screens/portrait format support (e.g. smartphones)
+### Rotating screens/portrait format support (e.g. smartphones)
 - no
 
-## 2D/2.5D/3D
+### 2D/2.5D/3D
 - 2D
 
 # Game Stuff
 
-## Player Movement
+### Player Movement
 - How many Pixels does the player move?
 
-## Game levels
+### Game levels
 - one screener.
 - 1 level is split into 4 Screens.
 
-## Camera *
+### Camera *
 - Static Camera. Our game is a one screener, so the camera does not move.
 
 
-## Background*
+### Background*
 - static image
 
-## parallax scrolling*
+### parallax scrolling*
 - none x
 •	layer method
 •	sprite method
@@ -63,7 +64,7 @@ Technical Styleguide incoming...
 
 # Tile Stuff
 
-## Game tiles
+### Game tiles
 - square
 
 ### Perspective
@@ -88,7 +89,7 @@ Technical Styleguide incoming...
 •	none
 •	_______________________
 
-## Layers:
+### Layers:
 •	Number of layers
 •	Detailed description: 
 –	________________________
@@ -96,11 +97,11 @@ Technical Styleguide incoming...
 –	________________________
 
 
-## Playable character to canvas ratio*
+### Playable character to canvas ratio*
 The players sprite is 48 x 48 px, about 0,4% of the screen.
 
 
-Pixel scale value ???
+###Pixel scale value
 Pixel will be scaled up 2 times.
 Scaling is done...
 •	when saving the image

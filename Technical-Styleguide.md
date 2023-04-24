@@ -27,13 +27,13 @@ If window mode is supported...
 ## Default rendering output size
 •	960 x 540 px 
 
-## Aspect ratio to screen adjustment
-•	letterboxing
-
 ## Fixed screen size*
 •	yes, NEED CHANGING, way too big
 
 •	alternative formats: _______________________
+
+## Aspect ratio to screen adjustment
+•	letterboxing
 
 ## Rotating screens/portrait format support (e.g. smartphones)
 •	no

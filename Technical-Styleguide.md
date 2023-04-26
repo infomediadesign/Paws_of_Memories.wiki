@@ -24,11 +24,8 @@ Technical Styleguide incoming...
 ### Default rendering output size
 - 960 x 540 px 
 
-###
- Fixed screen size*
+###Fixed screen size*
 - no
-
-•	alternative formats: _______________________
 
 ### Aspect ratio to screen adjustment
 - letterboxing
@@ -48,7 +45,7 @@ Technical Styleguide incoming...
 - one screener.
 - 1 level is split into 4 Screens.
 
-### Camera *
+### Camera
 - Static Camera. Our game is a one screener, so the camera does not move.
 
 
@@ -56,11 +53,7 @@ Technical Styleguide incoming...
 - static image
 
 ### parallax scrolling*
-- none x
-•	layer method
-•	sprite method
-•	repeating pattern/animation method
-•	raster method
+- none 
 
 # Tile Stuff
 
@@ -68,7 +61,7 @@ Technical Styleguide incoming...
 - square
 
 ### Perspective
-- front/corss-section
+- A mix of top-down and front view/cross section
 
 ### Tile size:
 - Originally 24 x 24
@@ -104,8 +97,8 @@ The players sprite is 48 x 48 px, about 0,4% of the screen.
 ### Pixel scale value
 Pixel will be scaled up 2 times.
 Scaling is done...
-•	when saving the image
-•	on game runtime ? X
+
+- on game runtime 
 
 
 

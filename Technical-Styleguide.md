@@ -24,7 +24,7 @@ Technical Styleguide incoming...
 ### Default rendering output size
 - 960 x 540 px 
 
-###Fixed screen size*
+### Fixed screen size*
 - no
 
 ### Aspect ratio to screen adjustment
@@ -66,6 +66,7 @@ Technical Styleguide incoming...
 ### Tile size:
 - Originally 24 x 24
 - Multiplied by the factor 2 = 48 x 48
+- 225 Tiles per screen
 
 ### Playable Character:
 - 1 Tile
@@ -73,7 +74,7 @@ Technical Styleguide incoming...
 ### Tilemap format
 - Tiled
 
-### Tiles will be stored*
+### Tiles will be stored* [?]
 •	individual files
 •	tile sets (atlas)
 –	Margin (px) : ________
@@ -82,7 +83,7 @@ Technical Styleguide incoming...
 •	none
 •	_______________________
 
-### Layers:
+### Layers:* [?]
 •	Number of layers
 •	Detailed description: 
 –	________________________

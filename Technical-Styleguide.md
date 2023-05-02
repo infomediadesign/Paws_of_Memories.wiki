@@ -95,5 +95,13 @@ Scaling is done...
 
 - on game runtime 
 
+# Gameplay Stuff
+
+### Movement [?]
+- Up, Down, Left, Right?: Yes
+- Diagonal?: 
+   -> If no, alternative? (Instead of going diagonally to the lower right, the player moves one tile down and one tile right alternately.)
+
+
 
 

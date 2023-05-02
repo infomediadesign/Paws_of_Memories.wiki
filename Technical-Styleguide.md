@@ -97,10 +97,12 @@ Scaling is done...
 
 # Gameplay Stuff
 
-### Movement [?]
+### Movement 
 - Up, Down, Left, Right?: Yes
-- Diagonal?: 
-   -> If no, alternative? (Instead of going diagonally to the lower right, the player moves one tile down and one tile right alternately.)
+- Diagonal?: No. The Player doesn't move at all when two buttons are pressed.
+- Alternative?:
+   -> Instead of going diagonally to the lower right, the player moves one tile down and one tile right alternately?
+  
 
 
 

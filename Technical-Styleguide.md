@@ -75,21 +75,15 @@ Technical Styleguide incoming...
 - Tiled
 
 ### Tiles will be stored* [?]
-•	individual files
-•	tile sets (atlas)
-–	Margin (px) : ________
-–	Inner space (px) : ________
-–	Sub tiles:
-•	none
-•	_______________________
+- individual files
+- tile sets (atlas)
+- Margin (px) : (Rand)
+- Inner space (px) : xx?
+- Sub tiles: none 
 
 ### Layers:* [?]
-•	Number of layers
-•	Detailed description: 
-–	________________________
-–	________________________
-–	________________________
-
+- Number of layers
+- Detailed description: 
 
 ### Playable character to canvas ratio*
 The players sprite is 48 x 48 px, about 0,4% of the screen.

@@ -10,13 +10,13 @@ Implementierung von:
 ### Spieler Klasse
 TEXT
 
-## Freies Movement
+### Freies Movement
 TEXT
 
-## Dirt Klasse
+### Dirt Klasse
 TEXT
 
-## Spieler Klasse
+### Spieler Klasse
 TEXT
 
 # Woche 2
@@ -27,22 +27,22 @@ TEXT
 - Bewegung in Tile Richtung
 - Bewegung in Tile Schritten
 
-## Inkludierung von Spieler Sprites
+### Inkludierung von Spieler Sprites
 TEXT
 
-## Änderung der Spritegrößen
+### Änderung der Spritegrößen
 TEXT
 
-## Programmierung von Animation
+### Programmierung von Animation
 TEXT
 
-## Testformat von Levelkreation durch einen Array
+### Testformat von Levelkreation durch einen Array
 TEXT
 
-## Bewegung in Tile Richtung
+### Bewegung in Tile Richtung
 TEXT
 
-## Bewegung in Tile Schritten
+### Bewegung in Tile Schritten
 TEXT
 
 # Woche 3

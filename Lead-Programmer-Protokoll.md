@@ -7,7 +7,7 @@ Implementierung von:
 - Dirt Klasse
 - Collision basierend auf Objekten
 
-## Spieler Klasse
+### Spieler Klasse
 TEXT
 
 ## Freies Movement

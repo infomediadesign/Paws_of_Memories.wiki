@@ -4,14 +4,14 @@
 
 Paws of Memories is a reinterpretation of the classic arcade game Boulder Dash and deals with the theme of "remembering" and "memories". (TO BE CHANGED)
 
-Project Members:
+**Project Members:**
 
-Diana Dell: Lead Art
-Konstantin Meyer: Lead Programming
-Tabea Lunze: Lead Game Design, Management & Art
-Nicole Schaffner: Programming & Art
-Szabolcs Szilagyi: Art & Programming
-Till Reske: Programming, Game Design & Management
+* Diana Dell: Lead Art
+* Konstantin Meyer: Lead Programming
+* Tabea Lunze: Lead Game Design, Management & Art
+* Nicole Schaffner: Programming & Art
+* Szabolcs Szilagyi: Art & Programming
+* Till Reske: Programming, Game Design & Management
 
 ## Gerneal Information
 
@@ -50,7 +50,8 @@ The game "Paws of Memories" takes place in a cloud-covered and sheltering dream 
 
 ### Player related information (CHANGE TITLE)
 
-Target groups
+**Target groups**
+
 As our game "Paws of Memories" is a comfort game with a rather calm and slow gameplay, the game has no minimum requirements for computer game experience. Our game focuses on emotional support and the rediscovery of feelings of happiness, which should be easily accessible to everyone through simple game mechanics. Therefore, theoretically, anyone who is interested in the game can try it out. However, our main target groups can be limited to the following: young adults, comfort gamers and grieving people.
 Nowadays, many young adults have a lot of stress due to school, university, job, being self-employed and more, which mixed with other social experiences can make for tense nerves. In this context, our game is meant to help people relax and help them remember the enjoyable experiences in their lives.
 
@@ -58,7 +59,7 @@ For Comfort Gamers, the rationale is similar. Our game is a comfort game, which 
 
 For grieving people, the focus is on the atmosphere as well as the story of the game. The game is about recovering beautiful core memories, which appeals to grieving people. While the setting is rather dark and melancholic, which is consistent with the current mood of grieving people, it is also meant to be symbolic. Because even in a dark mind, there are beautiful parts that everyone has inside of us. We want to use simple game mechanics to ensure that everyone can experience these feelings.
 
-Intended goals and results/scope
+**Intended goals and results/scope**
 
 By design:
 - Planned four levels
@@ -76,26 +77,69 @@ From the Player Experience:
 - Emotional ending
 - Casual game
 
-## Rough overview
+## Game Elements and Mechanics
+### Character
 
+**Mechanics**
 
-### Mechanics
+**Movement**
 
+**story implementation**
 
-### Collectibles
+### Bubbles
+(EXPLINATION OF DIFFERENT TYPES)
+**Type 1**
 
+**Type 2**
+
+**Walls**
+
+### Enemies
+(EXPLAIN DIFFENRENT TYPES)
+**Mechanics**
+
+**Movement**
+
+**Story implementation**
+
+### Polaroids
+
+**collectibles ingame**
+
+**Gallery Pictures**
 Three different types of memory polariods which are shown after each levle is accomplished. TO BE SET!
 
-### Dynamics
+### Game Flow
+
+**Dynamics**
 The motivation to continue playing the game lies in the emotions that the game conveys. The music, colours and background story create an atmosphere that gives the player a warm, slightly melancholic feeling. In addition, the mementos that are gradually found give the incentive to find out more about the background story of the characters.
 
-### Pacing
+**Pacing**
 As Paws of Memories is a comfort game, the pace of the game is rather slow. It is more about engaging with the atmosphere and backstory of the characters than thrills. Nevertheless, the game does get a little faster and more exciting in phases with enemies, creating a change between slow and faster. There is no limiting time.
 
-### Interaction rate
+**Interaction rate**
 The player can use the arrow keys to move around a delimited area. In doing so, he can make clouds disappear in front of him, push trivial memories and make them fall, and collect nice memories. One type of enemy can be killed and one life is deducted from the player each time they come into contact with an enemy. Memories can be looked up afterwards in a photo album.
 
-## Necessarities
+## Level Design
+
+### Layout
+
+### Arc of tension
+
+### Greyboxing
+
+### Flow Chart
+
+### Beat Chart
+
+### Levle transit
+
+## Assets
+(ASSET LIST)
+
+## Workflow
+
+### Tool Pipelines
 
 The programmers use CLion (for programming) and GitHub for data exchange and accessibility. CLion is used because we have already used it in class and in connection with GitHub. Konstantin already has experience with programming games (jump and runs), but in Java. However, the basic principles of programming should still be there, just with different commands.
 
@@ -109,8 +153,8 @@ For management we use Timetree, Whatsapp, Discord, Good notes, Word, Trello & Gi
 Moodle is used to provide a binary distribution, including a Windows installer and quick start guide. Furthermore, an itch.io project page with text, download option, images and game trailer, as well as art book(s) will be created.
 
 The press material will probably be published on Instagram and possibly TikTok. These are the most popular social media, especially for our targeted age group. Also often used by influencers, which is beneficial for spreading information of our game. These press materials include: at least 2 social media posts, a short report (about 2,500 characters including spaces), visuals and trailer.
- 
-## Possible difficulties
+
+### Possible difficulties
 
 During the working process, some challenges may arise, which can be categorised as follows:
 
@@ -126,8 +170,7 @@ Of course, technical complications can also lead to difficulties, such as the fa
 4) Knowledge and skills
 As some team members learn about new tools during game development, knowledge of their use is limited, especially in the early stages. This can lead to team members having unequal levels of knowledge in the same field (e.g. programming), which in turn can make communication difficult. It also makes it difficult to estimate the time required. This can also lead to the problem during the development phase that some ideas cannot be implemented or can only be implemented with difficulty because the amount of work required was underestimated and one's own abilities were overestimated.
 
-
-## Timetable
+### Timetable
 
 1) Time periods
 21.04 - 21.07 Main period
@@ -180,4 +223,3 @@ Phase 6: possible menu design and sound implementation
 
 Sound
 Whenever there is time during a phase.
-

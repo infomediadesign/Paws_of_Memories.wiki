@@ -76,6 +76,9 @@ The story of the game "Paws of Memories" is about the relationship and life of a
 - Type 2 enemies (traumatic memories) cannot be destroyed.
 - After collecting all the beautiful memories of a level, the finished Polaroid pictures can be viewed again in a photo album in a gallery and the story of the old woman can be retraced
 
+### Collectibles
+
+Three different types of memory polariods which are shown after each levle is accomplished. TO BE SET!
 
 ### Dynamics
 The motivation to continue playing the game lies in the emotions that the game conveys. The music, colours and background story create an atmosphere that gives the player a warm, slightly melancholic feeling. In addition, the mementos that are gradually found give the incentive to find out more about the background story of the characters.

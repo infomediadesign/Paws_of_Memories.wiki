@@ -48,6 +48,20 @@ The game "Paws of Memories" takes place in a cloud-covered and sheltering dream 
 - If you are hit 3 times by an enemy you have to start again at the beginning of the level.
 - To complete a level, all mementos must be collected
 
+### Game Flow
+
+**Dynamics**
+
+The motivation to continue playing the game lies in the emotions that the game conveys. The music, colours and background story create an atmosphere that gives the player a warm, slightly melancholic feeling. In addition, the mementos that are gradually found give the incentive to find out more about the background story of the characters.
+
+**Pacing**
+
+As Paws of Memories is a comfort game, the pace of the game is rather slow. It is more about engaging with the atmosphere and backstory of the characters than thrills. Nevertheless, the game does get a little faster and more exciting in phases with enemies, creating a change between slow and faster. There is no limiting time.
+
+**Interaction rate**
+
+The player can use the arrow keys to move around a delimited area. In doing so, he can make clouds disappear in front of him, push trivial memories and make them fall, and collect nice memories. One type of enemy can be killed and one life is deducted from the player each time they come into contact with an enemy. Memories can be looked up afterwards in a photo album.
+
 ### Player related information (CHANGE TITLE)
 
 **Target groups**
@@ -88,6 +102,7 @@ From the Player Experience:
 
 ### Bubbles
 (EXPLINATION OF DIFFERENT TYPES)
+
 **Type 1**
 
 **Type 2**
@@ -96,6 +111,7 @@ From the Player Experience:
 
 ### Enemies
 (EXPLAIN DIFFENRENT TYPES)
+
 **Mechanics**
 
 **Movement**
@@ -107,18 +123,8 @@ From the Player Experience:
 **collectibles ingame**
 
 **Gallery Pictures**
+
 Three different types of memory polariods which are shown after each levle is accomplished. TO BE SET!
-
-### Game Flow
-
-**Dynamics**
-The motivation to continue playing the game lies in the emotions that the game conveys. The music, colours and background story create an atmosphere that gives the player a warm, slightly melancholic feeling. In addition, the mementos that are gradually found give the incentive to find out more about the background story of the characters.
-
-**Pacing**
-As Paws of Memories is a comfort game, the pace of the game is rather slow. It is more about engaging with the atmosphere and backstory of the characters than thrills. Nevertheless, the game does get a little faster and more exciting in phases with enemies, creating a change between slow and faster. There is no limiting time.
-
-**Interaction rate**
-The player can use the arrow keys to move around a delimited area. In doing so, he can make clouds disappear in front of him, push trivial memories and make them fall, and collect nice memories. One type of enemy can be killed and one life is deducted from the player each time they come into contact with an enemy. Memories can be looked up afterwards in a photo album.
 
 ## Level Design
 

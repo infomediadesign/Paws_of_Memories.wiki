@@ -2,21 +2,53 @@
 
 # **Paws of Memories**
 
-Paws of Memories is a reinterpretation of the classic arcade game Boulder Dash and deals with the theme of "remembering" and "memories".
+Paws of Memories is a reinterpretation of the classic arcade game Boulder Dash and deals with the theme of "remembering" and "memories". (TO BE CHANGED)
 
-## Gerneal Information
+Project Members:
 
-### Project members
 Diana Dell: Lead Art
 Konstantin Meyer: Lead Programming
 Tabea Lunze: Lead Game Design, Management & Art
 Nicole Schaffner: Programming & Art
-Szabolcs Szilagyi: Art
-Till Reske: Programming & Management
+Szabolcs Szilagyi: Art & Programming
+Till Reske: Programming, Game Design & Management
+
+## Gerneal Information
 
 ### Vision Statement
 The aim of the game is to touch the player emotionally. As a spirit cat, the player roams the forgetful mind of his dying owner, trying to show him the most important memories once again before his journey to the afterlife and help him make peace with the bad ones. The ghost cat gathers up the most important memories while avoiding irrelevant ones and fighting off memory-eating parasites to make all the memories accessible to the dying person once more before saying goodbye.
 
+### Core Mechanics
+(How do ypu play this game? What features does it have? How is it Different from Boulder Dash?)
+- Clouds must be mined to be able to move.
+- The character can move in 4 directions using the arrow keys
+- Trivial memories can be moved as objects and fall when the clouds below them disappear.
+- If trivial memories fall on the character, the field of vision decreases
+- Beautiful memories are objects that must be collected
+- The character has 3 lives, which are reduced by contact with enemies (negative and traumatic memories).
+- If all 3 lives are used up, all levels must be completed again.
+- Both enemy types move in the same way
+- Enemies of type 1 (negative memories) can be destroyed by trivial memories and leave a number of nice memories behind.
+- Type 2 enemies (traumatic memories) cannot be destroyed.
+- After collecting all the beautiful memories of a level, the finished Polaroid pictures can be viewed again in a photo album in a gallery and the story of the old woman can be retraced
+
+### Story
+The story of the game "Paws of Memories" is about the relationship and life of a dying old woman and a magical cat. One day, a kind-hearted, benevolent woman rescued a helpless, mysterious cat from a predicament and took it in. However, the cat was by no means a normal street cat, but rather an ancient, magical spirit creature with the ability to guide people's spirits and influence their memories. Full of gratitude, the cat stayed with the woman and accompanied her in the last years of her already advanced life. They shared many wonderful memories and took each other to their hearts. But as life would have it, the old woman's time was slowly coming to an end. When she was dying after a fulfilled life, the not-so-normal cat decided to help her old friend on the last metres to paradise and to remind her of all the beautiful things of her long life. Now arrived in the present of the game, the cat uses her abilities to enter the old woman's mind and uncover and piece together long-forgotten, beautiful memories. She navigates around trivial memories and avoids contact with negative and traumatic memories to remind her old friend only of the beauty of her life. After completing her mission and gathering all the beautiful memories together, the two old friends say goodbye and the woman embarks on her journey to the afterlife.
+
+### Setting
+The game "Paws of Memories" takes place in a cloud-covered and sheltering dream world, which is supposed to represent the mind of a human. The player controls a mystical dream cat, which has made it its task to collect the most beautiful memories of this ghost and help him to remember them again. In addition to the dense clouds, through which the player must dig in order to progress, one encounters fragments of important memories of this spirit in this world, which must be collected and reassembled. However, there are also obstacles to be considered. For example, the player must avoid and push around incidental, confusing memories of the ghost and not be crushed or distracted by them when they fall on him. In addition, roving negative memories and traumas lurk as two different enemy types in the man's mind to thwart the player's mission. However, in doing so, the negative memorie
+(enemy type) are destructible by the movable trivial memories (equivalent to boulder), thereby exposing beautiful memories (equivalent to diamonds) hidden behind them.
+
+### Rules
+- In order to progress, clouds must first be removed
+- Trivial memories are objects that can be pushed and fall when clouds are removed from under them.
+- You must complete a level before you can progress to the next one.
+- You cannot return to any level
+- You cannot go beyond the demarcated area
+- If you are hit 3 times by an enemy you have to start again at the beginning of the level.
+- To complete a level, all mementos must be collected
+
+### Player related information (CHANGE TITLE)
 
 Target groups
 As our game "Paws of Memories" is a comfort game with a rather calm and slow gameplay, the game has no minimum requirements for computer game experience. Our game focuses on emotional support and the rediscovery of feelings of happiness, which should be easily accessible to everyone through simple game mechanics. Therefore, theoretically, anyone who is interested in the game can try it out. However, our main target groups can be limited to the following: young adults, comfort gamers and grieving people.
@@ -46,35 +78,9 @@ From the Player Experience:
 
 ## Rough overview
 
-### Setting
-The game "Paws of Memories" takes place in a cloud-covered and sheltering dream world, which is supposed to represent the mind of a human. The player controls a mystical dream cat, which has made it its task to collect the most beautiful memories of this ghost and help him to remember them again. In addition to the dense clouds, through which the player must dig in order to progress, one encounters fragments of important memories of this spirit in this world, which must be collected and reassembled. However, there are also obstacles to be considered. For example, the player must avoid and push around incidental, confusing memories of the ghost and not be crushed or distracted by them when they fall on him. In addition, roving negative memories and traumas lurk as two different enemy types in the man's mind to thwart the player's mission. However, in doing so, the negative memorie
-(enemy type) are destructible by the movable trivial memories (equivalent to boulder), thereby exposing beautiful memories (equivalent to diamonds) hidden behind them.
-
-### Story
-The story of the game "Paws of Memories" is about the relationship and life of a dying old woman and a magical cat. One day, a kind-hearted, benevolent woman rescued a helpless, mysterious cat from a predicament and took it in. However, the cat was by no means a normal street cat, but rather an ancient, magical spirit creature with the ability to guide people's spirits and influence their memories. Full of gratitude, the cat stayed with the woman and accompanied her in the last years of her already advanced life. They shared many wonderful memories and took each other to their hearts. But as life would have it, the old woman's time was slowly coming to an end. When she was dying after a fulfilled life, the not-so-normal cat decided to help her old friend on the last metres to paradise and to remind her of all the beautiful things of her long life. Now arrived in the present of the game, the cat uses her abilities to enter the old woman's mind and uncover and piece together long-forgotten, beautiful memories. She navigates around trivial memories and avoids contact with negative and traumatic memories to remind her old friend only of the beauty of her life. After completing her mission and gathering all the beautiful memories together, the two old friends say goodbye and the woman embarks on her journey to the afterlife.
-
-### Rules
-- In order to progress, clouds must first be removed
-- Trivial memories are objects that can be pushed and fall when clouds are removed from under them.
-- You must complete a level before you can progress to the next one.
-- You cannot return to any level
-- You cannot go beyond the demarcated area
-- If you are hit 3 times by an enemy you have to start again at the beginning of the level.
-- To complete a level, all mementos must be collected
-
 
 ### Mechanics
-- Clouds must be mined to be able to move.
-- The character can move in 4 directions using the arrow keys
-- Trivial memories can be moved as objects and fall when the clouds below them disappear.
-- If trivial memories fall on the character, the field of vision decreases
-- Beautiful memories are objects that must be collected
-- The character has 3 lives, which are reduced by contact with enemies (negative and traumatic memories).
-- If all 3 lives are used up, all levels must be completed again.
-- Both enemy types move in the same way
-- Enemies of type 1 (negative memories) can be destroyed by trivial memories and leave a number of nice memories behind.
-- Type 2 enemies (traumatic memories) cannot be destroyed.
-- After collecting all the beautiful memories of a level, the finished Polaroid pictures can be viewed again in a photo album in a gallery and the story of the old woman can be retraced
+
 
 ### Collectibles
 

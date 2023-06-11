@@ -110,9 +110,20 @@ From the Player Experience:
 **Walls**
 
 ### Enemies
-(EXPLAIN DIFFENRENT TYPES)
+
+There are two diefferent types of enemies: the orange and the pink ghost. Both represent bad memories and harm the player when touching him. 
 
 **Mechanics**
+
+orange ghost:
+- hunts the player when detecting him
+- can be killed by falling bubbles
+- dropps collectibles when dead
+
+pink ghost:
+- hunts the player when detecting hin
+- cannot be killed
+- can eat polariods and transforms into an orange ghost
 
 **Movement**
 
@@ -132,7 +143,7 @@ Three different types of memory polariods which are shown after each levle is ac
 
 ![HUB and Level overview](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/861927f6-0b20-46a6-8bbd-fe4de04aa090)
 ![Level 1 skizze](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/1682ce95-6cee-449a-b05b-58e40a57de13)
-![Level 1 2 Skizze](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/430e486b-b1cd-4f57-a17e-ab1a8c5ebebf)
+![Level 1,1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/c64db57e-3a4c-4f0a-8ecf-fda1b6c1b2f8)
 
 ### Arc of tension
 
@@ -141,12 +152,15 @@ tba
 ### Greyboxing
 
 Until now only the Introductionroom and the practice puzzle for the blocks in levle one (1.0 and 1.1) are fully grayboxed. 
+
+
 ![Legende Greyboxing](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/2276d547-aad5-4388-9fa9-562f3a9cd7eb)
 <img width="1255" alt="Greyboxing Hub, Levle one" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/08858062-00c6-4bf5-bc9a-9a1aeae0ece6">
 
 ### Flow Chart
 
 The flow chart discribes every possible way the player could take to complete the level and its puzzles, including all consequences of his actions.
+
 [Flow Chart Level 1 version 2.pdf](https://github.com/infomediadesign/Paws_of_Memories/files/11715383/Flow.Chart.Level.1.version.2.pdf)
 
 ### Beat Chart
@@ -162,6 +176,7 @@ Within the Level the rooms are also connected but still seperated through doors.
 ## Assets
 
 The Asset List helps organising the assets and tasks for the artists.
+
 [Assetlist.xlsx](https://github.com/infomediadesign/Paws_of_Memories/files/11715388/Assetlist.xlsx)
 
 ## Workflow

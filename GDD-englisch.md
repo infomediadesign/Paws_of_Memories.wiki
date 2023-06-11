@@ -1,5 +1,3 @@
-[GDD englisch.docx](https://github.com/infomediadesign/projektarbeit-ii-spirit-cat-t1/files/11249823/GDD.englisch.docx)
-
 # **Paws of Memories**
 
 Paws of Memories is a reinterpretation of the classic arcade game Boulder Dash and deals with the theme of "remembering" and "memories". (TO BE CHANGED)
@@ -133,15 +131,22 @@ Three different types of memory polariods which are shown after each levle is ac
 ### Layout
 
 ![HUB and Level overview](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/861927f6-0b20-46a6-8bbd-fe4de04aa090)
+![Level 1 skizze](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/1682ce95-6cee-449a-b05b-58e40a57de13)
+![Level 1 2 Skizze](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/430e486b-b1cd-4f57-a17e-ab1a8c5ebebf)
 
 ### Arc of tension
 
+tba
+
 ### Greyboxing
 
+Until now only the Introductionroom and the practice puzzle for the blocks in levle one (1.0 and 1.1) are fully grayboxed. 
+![Legende Greyboxing](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/2276d547-aad5-4388-9fa9-562f3a9cd7eb)
 <img width="1255" alt="Greyboxing Hub, Levle one" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/08858062-00c6-4bf5-bc9a-9a1aeae0ece6">
 
 ### Flow Chart
 
+The flow chart discribes every possible way the player could take to complete the level and its puzzles, including all consequences of his actions.
 [Flow Chart Level 1 version 2.pdf](https://github.com/infomediadesign/Paws_of_Memories/files/11715383/Flow.Chart.Level.1.version.2.pdf)
 
 ### Beat Chart
@@ -150,8 +155,13 @@ Three different types of memory polariods which are shown after each levle is ac
 
 ### Levle transit
 
+The Player always starts at the centre of the Game Hub. The he can choose which door/ level he wants to enter (if the door is open). The introduction rooms of all levels are connected to the Hab and can be entered freely after completing a levle. They optain the relating NPC with which the player can talk. To start a levle the player has to go through the other door in the introduction rooms. 
+
+Within the Level the rooms are also connected but still seperated through doors. Therefore leaving one room results in loading the next one. When finishing the last room of a level and going through the exit door the player gets teleported into the Hub again. 
+
 ## Assets
 
+The Asset List helps organising the assets and tasks for the artists.
 [Assetlist.xlsx](https://github.com/infomediadesign/Paws_of_Memories/files/11715388/Assetlist.xlsx)
 
 ## Workflow

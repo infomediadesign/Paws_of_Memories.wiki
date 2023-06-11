@@ -100,12 +100,14 @@ From the Player Experience:
 
 **story implementation**
 
-### Bubbles
+### Tiles
+
+
+**Bubbles**
+
 (EXPLINATION OF DIFFERENT TYPES)
 
-**Type 1**
-
-**Type 2**
+**Blocks**
 
 **Walls**
 
@@ -130,18 +132,27 @@ Three different types of memory polariods which are shown after each levle is ac
 
 ### Layout
 
+![HUB and Level overview](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/861927f6-0b20-46a6-8bbd-fe4de04aa090)
+
 ### Arc of tension
 
 ### Greyboxing
 
+<img width="1255" alt="Greyboxing Hub, Levle one" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/08858062-00c6-4bf5-bc9a-9a1aeae0ece6">
+
 ### Flow Chart
 
+[Flow Chart Level 1 version 2.pdf](https://github.com/infomediadesign/Paws_of_Memories/files/11715383/Flow.Chart.Level.1.version.2.pdf)
+
 ### Beat Chart
+
+[Beat chart.xlsx](https://github.com/infomediadesign/Paws_of_Memories/files/11715385/Beat.chart.xlsx)
 
 ### Levle transit
 
 ## Assets
-(ASSET LIST)
+
+[Assetlist.xlsx](https://github.com/infomediadesign/Paws_of_Memories/files/11715388/Assetlist.xlsx)
 
 ## Workflow
 

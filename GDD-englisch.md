@@ -143,8 +143,29 @@ Three different types of memory polariods which are shown after each levle is ac
 
 **Movement**
 
+The move() function in player.cpp updates movement and animation.
+
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/62efc7b2-6dd7-4f00-a54a-4e24021535e4)
+
 Moving the Player works by setting a target and adjusting the player position if it isn't equal to the target.
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/fe3cb7fa-73f8-44b2-98df-4df3f17efe33)
+
+The target is set upon input.
+
+**Important Flags**
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/be0b49aa-1aba-42b5-97d5-17caae82d70a)
+
+Moving Flag: The player can only move, when moving is false. When moving, moving is set to true.
+Animation_x Flag: If this flag is true, x Animation is played. This flag is set upon input.
+canMove Flag: This flag is important for collision. It checks if the players adjacent Rectangle colides with anything. If so, the player won't move.
+Digging Flag: Checks if the player is pressing CTRL. If so, the player will stand still until CTRL is no longer pressed. This makes sure, that the player can't move while digging.
+
+**Animation**
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/5870e084-49c6-44e6-8a86-23861dcf50a2)
+
 
 ## Level Design
 

@@ -139,9 +139,12 @@ Three different types of memory polariods which are shown after each levle is ac
 
 ## Implementation of Mechanics
 
-###Character
+### Character
 
 **Movement**
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/62efc7b2-6dd7-4f00-a54a-4e24021535e4)
+Moving the Player works by setting a target and adjusting the player position if it isn't equal to the target.
 
 ## Level Design
 

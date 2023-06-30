@@ -158,14 +158,55 @@ The target is set upon input.
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/be0b49aa-1aba-42b5-97d5-17caae82d70a)
 
 Moving Flag: The player can only move, when moving is false. When moving, moving is set to true.
+
 Animation_x Flag: If this flag is true, x Animation is played. This flag is set upon input.
+
 canMove Flag: This flag is important for collision. It checks if the players adjacent Rectangle colides with anything. If so, the player won't move.
+
 Digging Flag: Checks if the player is pressing CTRL. If so, the player will stand still until CTRL is no longer pressed. This makes sure, that the player can't move while digging.
+
+r0l1 Flag: This flag checks if the player is facing left or right which is important for Animation. Right = 0 Left = 1. This flag is set on input. When moving up or down the flag isn't changed.
+
+TwoKeysPressed Flag: Checks if more than one movement key is pressed. This does only relate to W, A, S, D. Ctrl is not affected by this Flag. This Flag is important to prevent bugs and specifically to prevent, that two animations can be played at once.
+
 
 **Animation**
 
+Animation is sprite based and is animated frame by frame.
+
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/5870e084-49c6-44e6-8a86-23861dcf50a2)
 
+Following Animations are currently implemented:
+- Player walking in all directions.
+- Idle Animation left and right, allthough right idle Animation is scuffed.
+
+**Collision**
+
+The updatePlayer() function updates the Players collision rectangle when moving.
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/b27aea07-989f-44e2-bb64-f3149f5a5b01)
+
+The players collision rectangle is set on the players position. And is one tile big. To visualize, pink = rectangle:
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/094970c7-cfba-48ad-b219-a585b679dc7c)
+
+The players adjacent rectangle is set upon input. The adjacent rectangle is one tile in front of the player. In front of the player = The player + one tile into the direction they are moving.
+
+**Removing Dirt**
+
+**Digging**
+
+###Boulder
+
+**Movement**
+
+**Collision**
+
+**Player Interaction**
+
+###Memories
+
+**Collection**
 
 ## Level Design
 

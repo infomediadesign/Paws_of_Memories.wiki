@@ -137,6 +137,12 @@ pink ghost:
 
 Three different types of memory polariods which are shown after each levle is accomplished. TO BE SET!
 
+## Implementation of Mechanics
+
+###Character
+
+**Movement**
+
 ## Level Design
 
 ### Layout

@@ -196,7 +196,7 @@ The players adjacent rectangle is set upon input. The adjacent rectangle is one 
 
 **Digging**
 
-###Boulder
+### Boulder
 
 **Movement**
 
@@ -204,7 +204,7 @@ The players adjacent rectangle is set upon input. The adjacent rectangle is one 
 
 **Player Interaction**
 
-###Memories
+### Memories
 
 **Collection**
 

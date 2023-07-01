@@ -264,6 +264,17 @@ menuControls() allows the player to navigate the menu.
 
 This works by setting a counter. pressing W adds to the counter, pressing S takes away from it.
 
+## To be implemented
+
+All mechanics that are not implemented yet but should be in the future are to be listed here. Please add to the List if you see that something is missing.
+
+- All Mechanics regarding Enemies.
+- Different Boulders.(Only boulders falling down are implemented at this point in time).
+- Animation for Digging and Grabbing.
+- All Mechanics regarding Moveable Blocks (Riegel).
+
+
+
 ## Level Design
 
 ### Layout

@@ -216,17 +216,53 @@ The function checks if the players adjacent Rectangle collides with any Rectangl
 
 ### Boulder
 
+The updateBoulder() function sets the boulders collision Rectangle and it's adjacent Rectangle depending on which direction the boulder should fall.
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/4108cb4d-c4ef-43e7-ad24-45219da8658b)
+
 **Movement**
 
+The fall() function makes the boulder move in the right direction.
 
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/f7ecb7db-08c8-46f0-98c7-26ee883e0084)
+
+The direction enum communicates which direction the boulder should fall. Currently, we only have boulders falling down implemented.
+Every boulder will have an enum value assigned.
 
 **Collision**
 
-**Player Interaction**
+The boulderFall() function checks if the boulder is able to move. If so, fall() is executed.
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/963f2ce0-4d95-4fa6-b4b9-1b70bddc09b6)
+
+The boulder checks for any object in it's was (depending on it's direction). If nothing is in the way, the boulder moves. The boulder can not fall through Boulders, Dirt, Memories and Walls. It can currently fall through the player, killing them.
 
 ### Memories
 
 **Collection**
+
+Memory Collection is described in Player Interactions. Otherwhise, they just exist and interact with other objects.
+
+### Level
+
+The generateMap() function generates an Array, which should be imported from Tiled(but isn't yet), which than generates the map. Every value is an object.
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/7a1b377a-732d-4e66-942f-a80fd3ee8485)
+
+The drawLevel() function sets the corresponding graphics.
+
+The clearLevel() function deletes all objects except for the player.
+
+### Menu
+
+The function drawMenu() displays the menu.
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/43261816-d487-49bf-bfb2-568f64ca8128)
+
+menuControls() allows the player to navigate the menu.
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/c43a55ba-9edf-426d-bb97-56a6d7013aa9)
+
+This works by setting a counter. pressing W adds to the counter, pressing S takes away from it.
 
 ## Level Design
 

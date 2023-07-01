@@ -157,17 +157,17 @@ The target is set upon input.
 
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/be0b49aa-1aba-42b5-97d5-17caae82d70a)
 
-Moving Flag: The player can only move, when moving is false. When moving, moving is set to true.
+_Moving Flag:_ The player can only move, when moving is false. When moving, moving is set to true.
 
-Animation_x Flag: If this flag is true, x Animation is played. This flag is set upon input.
+_Animation_x Flag:_ If this flag is true, x Animation is played. This flag is set upon input.
 
-canMove Flag: This flag is important for collision. It checks if the players adjacent Rectangle colides with anything. If so, the player won't move.
+_canMove Flag:_ This flag is important for collision. It checks if the players adjacent Rectangle colides with anything. If so, the player won't move.
 
-Digging Flag: Checks if the player is pressing CTRL. If so, the player will stand still until CTRL is no longer pressed. This makes sure, that the player can't move while digging.
+_Digging Flag:_ Checks if the player is pressing CTRL. If so, the player will stand still until CTRL is no longer pressed. This makes sure, that the player can't move while digging.
 
-r0l1 Flag: This flag checks if the player is facing left or right which is important for Animation. Right = 0 Left = 1. This flag is set on input. When moving up or down the flag isn't changed.
+_r0l1 Flag:_ This flag checks if the player is facing left or right which is important for Animation. Right = 0 Left = 1. This flag is set on input. When moving up or down the flag isn't changed.
 
-TwoKeysPressed Flag: Checks if more than one movement key is pressed. This does only relate to W, A, S, D. Ctrl is not affected by this Flag. This Flag is important to prevent bugs and specifically to prevent, that two animations can be played at once.
+_TwoKeysPressed Flag:_ Checks if more than one movement key is pressed. This does only relate to W, A, S, D. Ctrl is not affected by this Flag. This Flag is important to prevent bugs and specifically to prevent, that two animations can be played at once.
 
 
 **Animation**
@@ -192,13 +192,33 @@ The players collision rectangle is set on the players position. And is one tile 
 
 The players adjacent rectangle is set upon input. The adjacent rectangle is one tile in front of the player. In front of the player = The player + one tile into the direction they are moving.
 
-**Removing Dirt**
+**Player Interactions with other Objects**
 
-**Digging**
+The PlayerInteractions() function lets the player interacte with other objects.
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/0c4bbcc3-c3b9-40d0-9593-a3ba556dc030)
+
+The function first checks, if player lives are higher than 0, if so, updatePlayer() is executed.
+If the player's and an object's collsion Rectangle collide, the object ist destoyed / collected ( for Dirt and Memories).
+
+**Player Interaction with adjacent Spaces**
+
+For Digging and Grabbing the player's adjacent Rectangle is checked.
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/a42ffa8c-5a8a-4d5d-8ea4-c2e27734faca)
+
+Dirt and Memories can thus be collected or destroyed from an adjacent space.
+
+The canPlayerMove() function checks, if an adjacent space has an object, that the player can not move through (i.e. boulders and walls).
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/95b9132b-5f3e-42b6-8bde-ff57f2733f56)
+
+The function checks if the players adjacent Rectangle collides with any Rectangle of such object. If so, the canMove flag is set to false. Otherwise, the canMove flag is set to true.
 
 ### Boulder
 
 **Movement**
+
+
 
 **Collision**
 

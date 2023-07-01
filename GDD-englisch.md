@@ -139,7 +139,7 @@ Three different types of memory polariods which are shown after each levle is ac
 
 ## Implementation of Mechanics
 
-### Character
+### Player
 
 **Movement**
 

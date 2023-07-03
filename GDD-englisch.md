@@ -140,6 +140,7 @@ Three different types of memory polariods which are shown after each levle is ac
 ## Implementation of Mechanics
 
 ### Player
+---
 
 **Movement**
 
@@ -215,6 +216,7 @@ The canPlayerMove() function checks, if an adjacent space has an object, that th
 The function checks if the players adjacent Rectangle collides with any Rectangle of such object. If so, the canMove flag is set to false. Otherwise, the canMove flag is set to true.
 
 ### Boulder
+---
 
 The updateBoulder() function sets the boulders collision Rectangle and it's adjacent Rectangle depending on which direction the boulder should fall.
 
@@ -238,12 +240,14 @@ The boulderFall() function checks if the boulder is able to move. If so, fall() 
 The boulder checks for any object in it's was (depending on it's direction). If nothing is in the way, the boulder moves. The boulder can not fall through Boulders, Dirt, Memories and Walls. It can currently fall through the player, killing them.
 
 ### Memories
+---
 
 **Collection**
 
 Memory Collection is described in Player Interactions. Otherwhise, they just exist and interact with other objects.
 
 ### Level
+---
 
 The generateMap() function generates an Array, which should be imported from Tiled(but isn't yet), which than generates the map. Every value is an object.
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/7a1b377a-732d-4e66-942f-a80fd3ee8485)
@@ -253,6 +257,7 @@ The drawLevel() function sets the corresponding graphics.
 The clearLevel() function deletes all objects except for the player.
 
 ### Menu
+---
 
 The function drawMenu() displays the menu.
 
@@ -265,7 +270,7 @@ menuControls() allows the player to navigate the menu.
 This works by setting a counter. pressing W adds to the counter, pressing S takes away from it.
 
 ## To be implemented
-
+---
 All mechanics that are not implemented yet but should be in the future are to be listed here. Please add to the List if you see that something is missing.
 
 - All Mechanics regarding Enemies.

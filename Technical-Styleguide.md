@@ -22,7 +22,9 @@ Technical Styleguide incoming...
 - yes, content will change this way:???
 
 ### Default rendering output size
-- 960 x 540 px 
+- (960 x 540 px) outdated
+- 480 x 270
+- screen was rescaled to fix sizing issue.
 
 ### Fixed screen size*
 - no
@@ -39,7 +41,7 @@ Technical Styleguide incoming...
 # Game Stuff
 
 ### Player Movement
-- How many Pixels does the player move?
+- The player moves 24 pixels.
 
 ### Game levels
 - one screener.
@@ -65,8 +67,7 @@ Technical Styleguide incoming...
 
 ### Tile size:
 - Originally 24 x 24
-- Multiplied by the factor 2 = 48 x 48
-- 225 Tiles per screen
+- 144 *accessible* Tiles per screen
 
 ### Playable Character:
 - 1 Tile
@@ -86,11 +87,12 @@ Technical Styleguide incoming...
 - Detailed description: 
 
 ### Playable character to canvas ratio*
-The players sprite is 48 x 48 px, about 0,4% of the screen.
+The players sprite is 24 x 24 px, about 0,4% of the screen.
 
 
 ### Pixel scale value
-Pixel will be scaled up 2 times.
+Pixels are not scaled.
+Rather, the screen is scaled down.
 Scaling is done...
 
 - on game runtime 

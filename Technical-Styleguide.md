@@ -3,6 +3,12 @@ Technical Styleguide incoming...
 - Tools for Concepts und Sketches can be chosen freely.
 - Game Art and Animation are to be done with ASEPRITE.
 - Dataformats for Assets are SPRITESHEETS.
+- Dataformats for TileSets are PNG
+- Datafromats for TiledLevels are TMJ
+
+- When naming something please do not use spaces.
+  Data is to be named in one of the following ways:
+  DataName or Data_Name
 
 # Screen Stuff
 
@@ -93,9 +99,7 @@ The players sprite is 24 x 24 px, about 0,4% of the screen.
 ### Pixel scale value
 Pixels are not scaled.
 Rather, the screen is scaled down.
-Scaling is done...
-
-- on game runtime 
+Scaling is done on game runtime 
 
 # Gameplay Stuff
 

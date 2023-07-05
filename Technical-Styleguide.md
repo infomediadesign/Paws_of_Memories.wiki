@@ -1,6 +1,5 @@
 Technical Styleguide incoming...
 ## Art Toolchain and Dataformats
-- Tools for Concepts und Sketches can be chosen freely.
 - Game Art and Animation are to be done with ASEPRITE.
 - Dataformats for Assets are SPRITESHEETS.
 - Dataformats for TileSets are PNG

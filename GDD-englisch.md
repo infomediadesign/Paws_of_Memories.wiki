@@ -251,6 +251,7 @@ Memory Collection is described in Player Interactions. Otherwhise, they just exi
 ---
 
 The generateMap() function generates an Array, which is imported from Tiled and then generates the map. Every value is an object.
+
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/7a1b377a-732d-4e66-942f-a80fd3ee8485)
 
 The drawLevel() function sets the corresponding graphics.
@@ -258,19 +259,40 @@ The drawLevel() function sets the corresponding graphics.
 The clearLevel() function deletes all objects except for the player.
 
 The levelData() function contains an array that has all levels stored inside.
+
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/b2d8b9b1-037e-4257-9d4a-f949f40e8dca)
 
+---
+List of current TileIds:
+- tileId 1 - 4, tileId 8 - 10, tileId 15 -18, tileId 22 - 24 are Dirt
+There are so many because any time dirt is located next to another object it receives a new tileId. Which dirt should be displayed is done by finalDirtTexture()
+
+- tileId 20 is currently used for empty spaces and the player,
+This causes problems because the player does not spawn in one designated place. 
+
+- tileId 12 is memories.
+
+- tileId 29 - 32 are Boulders
+
+- tileId 6 is enemies. Enemies are currently used for testing  moveable Blocks 
+
+
 The createLevel() function assigsn TileId's to objects in out code.
+
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/3c70e2ef-6cd3-4229-8bc5-0078a3aa59c2)
 
 The generateMap() function castst clearLevel(), which removes all objects except for the player. Then it picks a Level from the levelData()-Array and generates it.
+
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/6ef8e64e-4eb9-46cc-8c85-0af676801cdc)
 
 The Level to be displayed is decided by the roomCounter. The room Counter is a variable, that is incremented by one, when a level is completed.
+
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/ffaabee2-20c7-4975-8f91-780b62f3055b)
+
 The hardcoded player position is to be replaced with the door object.
 
 The Draw() function decides, if the level should be drawn or the menu.
+
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/0cb45004-a11c-4851-98ce-1482c0bc5645)
 
 As we have dirt textures that behave differently if there are other dirt textures next to them, we need a function that checks the dirt's adjacent spaces and adjusts the dirt texture. That's what the finalDirtTexture() function does.

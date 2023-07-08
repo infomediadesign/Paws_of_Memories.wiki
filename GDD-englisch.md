@@ -179,7 +179,9 @@ Animation is sprite based and is animated frame by frame.
 
 Following Animations are currently implemented:
 - Player walking in all directions.
-- Idle Animation left and right, allthough right idle Animation is scuffed.
+- Idle Animation left and right.
+- Digging Animation
+- Background Animation
 
 **Collision**
 
@@ -195,7 +197,7 @@ The players adjacent rectangle is set upon input. The adjacent rectangle is one 
 
 **Player Interactions with other Objects**
 
-The PlayerInteractions() function lets the player interacte with other objects.
+The PlayerInteractions() function lets the player interact with other objects.
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/0c4bbcc3-c3b9-40d0-9593-a3ba556dc030)
 
 The function first checks, if player lives are higher than 0, if so, updatePlayer() is executed.
@@ -228,8 +230,7 @@ The fall() function makes the boulder move in the right direction.
 
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/f7ecb7db-08c8-46f0-98c7-26ee883e0084)
 
-The direction enum communicates which direction the boulder should fall. Currently, we only have boulders falling down implemented.
-Every boulder will have an enum value assigned.
+The direction enum communicates which direction the boulder should fall.
 
 **Collision**
 
@@ -237,7 +238,7 @@ The boulderFall() function checks if the boulder is able to move. If so, fall() 
 
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/963f2ce0-4d95-4fa6-b4b9-1b70bddc09b6)
 
-The boulder checks for any object in it's was (depending on it's direction). If nothing is in the way, the boulder moves. The boulder can not fall through Boulders, Dirt, Memories and Walls. It can currently fall through the player, killing them.
+The boulder checks for any object in it's way (depending on it's direction). If nothing is in the way, the boulder moves. The boulder can not fall through Boulders, Dirt, Memories and Walls. It can currently fall through the player, killing them.
 
 ### Memories
 ---
@@ -249,12 +250,31 @@ Memory Collection is described in Player Interactions. Otherwhise, they just exi
 ### Level
 ---
 
-The generateMap() function generates an Array, which should be imported from Tiled(but isn't yet), which than generates the map. Every value is an object.
+The generateMap() function generates an Array, which is imported from Tiled and then generates the map. Every value is an object.
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/7a1b377a-732d-4e66-942f-a80fd3ee8485)
 
 The drawLevel() function sets the corresponding graphics.
 
 The clearLevel() function deletes all objects except for the player.
+
+The levelData() function contains an array that has all levels stored inside.
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/b2d8b9b1-037e-4257-9d4a-f949f40e8dca)
+
+The createLevel() function assigsn TileId's to objects in out code.
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/3c70e2ef-6cd3-4229-8bc5-0078a3aa59c2)
+
+The generateMap() function castst clearLevel(), which removes all objects except for the player. Then it picks a Level from the levelData()-Array and generates it.
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/6ef8e64e-4eb9-46cc-8c85-0af676801cdc)
+
+The Level to be displayed is decided by the roomCounter. The room Counter is a variable, that is incremented by one, when a level is completed.
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/ffaabee2-20c7-4975-8f91-780b62f3055b)
+The hardcoded player position is to be replaced with the door object.
+
+The Draw() function decides, if the level should be drawn or the menu.
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/0cb45004-a11c-4851-98ce-1482c0bc5645)
+
+As we have dirt textures that behave differently if there are other dirt textures next to them, we need a function that checks the dirt's adjacent spaces and adjusts the dirt texture. That's what the finalDirtTexture() function does.
+
 
 ### Menu
 ---

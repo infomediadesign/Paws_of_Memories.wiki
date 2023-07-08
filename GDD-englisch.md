@@ -275,7 +275,7 @@ This causes problems because the player does not spawn in one designated place.
 - tileId 29 - 32 are Boulders
 
 - tileId 6 is enemies. Enemies are currently used for testing  moveable Blocks 
-
+---
 
 The createLevel() function assigsn TileId's to objects in out code.
 

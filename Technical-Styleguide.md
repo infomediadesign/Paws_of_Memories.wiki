@@ -88,7 +88,7 @@ Technical Styleguide incoming...
 - Number of layers
 - Detailed description: 
 
-###Tiled Levels
+### Tiled Levels
 - Levels created in tiled are to be stored as .tmj
 
 ### Playable character to canvas ratio*

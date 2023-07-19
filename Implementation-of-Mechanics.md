@@ -168,12 +168,6 @@ The generateMap() function castst clearLevel(), which removes all objects except
 
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/6ef8e64e-4eb9-46cc-8c85-0af676801cdc)
 
-The Level to be displayed is decided by the roomCounter. The room Counter is a variable, that is incremented by one, when a level is completed.
-
-![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/ffaabee2-20c7-4975-8f91-780b62f3055b)
-
-The hardcoded player position is to be replaced with the door object.
-
 The Draw() function decides, if the level should be drawn or the menu.
 
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/0cb45004-a11c-4851-98ce-1482c0bc5645)

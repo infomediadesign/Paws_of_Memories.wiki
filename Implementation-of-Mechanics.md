@@ -31,6 +31,8 @@ _r0l1 Flag:_ This flag checks if the player is facing left or right which is imp
 
 _TwoKeysPressed Flag:_ Checks if more than one movement key is pressed. This does only relate to W, A, S, D. Ctrl is not affected by this Flag. This Flag is important to prevent bugs and specifically to prevent, that two animations can be played at once.
 
+_roomCounter Flag_: The Level to be displayed is decided by the roomCounter. The room Counter is a variable, that is incremented by one, when a level is completed.
+
 
 **Animation**
 
@@ -107,6 +109,26 @@ The boulder checks for any object in it's way (depending on it's direction). If 
 **Collection**
 
 Memory Collection is described in Player Interactions. Otherwhise, they just exist and interact with other objects.
+
+### Doors (Room transition)
+---
+**Room transfer**
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/662c20e6-5593-4da8-aa96-a511876fe219)
+
+The loop checks, if room transfer conditions are fulfilled. 
+- All memories collected 
+- Player colides with the door
+
+If so, the roomCounter flag is incremented by one, then the generateMap() function is called.
+
+**Collision**
+Player-Door collision is important because, if room transition conditions are not fullfilled, the player can move ot of the map.
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/ce02727f-34b0-4226-b543-dae11b770abf)
+
+In this process, the function checks for all door objects whether their collision rectangles intersect with the player's adjacent rectangle. Additionally, the function verifies that the collected memories do not have the same quantity as the entirety of all memory objects. If this condition is met, the player is not allowed to move.
+
 
 ### Level
 ---

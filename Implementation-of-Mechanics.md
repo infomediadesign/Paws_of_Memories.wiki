@@ -156,6 +156,10 @@ This causes problems because the player does not spawn in one designated place.
 - tileId 12 is memories.
 
 - tileId 29 - 32 are Boulders
+  29= blue
+  30 = pink
+  31 = yellow
+  32 = orange
 
 - tileId 6 is enemies. Enemies are currently used for testing  moveable Blocks 
 ---

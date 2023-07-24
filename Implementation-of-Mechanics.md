@@ -95,6 +95,11 @@ The fall() function makes the boulder move in the right direction.
 
 The direction enum communicates which direction the boulder should fall.
 
+Upon generation, the boulder is assigned coordinates as well as an enum value (dir).
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/ae8c867d-f622-40d8-a13f-f9ba7ff18fa6)
+
+
 **Collision**
 
 The boulderFall() function checks if the boulder is able to move. If so, fall() is executed.

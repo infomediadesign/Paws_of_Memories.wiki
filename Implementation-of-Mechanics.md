@@ -168,7 +168,8 @@ This causes problems because the player does not spawn in one designated place.
 
 - tileId 6 is enemies. Enemies are currently used for testing bars.
 
--tileId 26,27 & tileId 33-35 are bars. Vertical and horizontal bars are yet to be differentiated. 
+- tileId 26,27 & tileId 33-35 are bars. Vertical and horizontal bars are yet to be differentiated. 
+
 ---
 
 The createLevel() function assigsn TileId's to objects in out code.

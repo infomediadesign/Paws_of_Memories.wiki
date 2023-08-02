@@ -134,6 +134,28 @@ Player-Door collision is important because, if room transition conditions are no
 
 In this process, the function checks for all door objects whether their collision rectangles intersect with the player's adjacent rectangle. Additionally, the function verifies that the collected memories do not have the same quantity as the entirety of all memory objects. If this condition is met, the player is not allowed to move.
 
+### Gallery
+---
+
+Inside the Gallery, the galControls() function handles the player Input and sets a galCounter.
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/7aeb00c4-0e08-43b5-a106-aa069917e5b1)
+
+The drawGallery() function then displays a corresponding Animation depending on the galCounter. The function also checks if a Core Memory has been unlocked. If not, the image is not displayed.
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/2b4918e9-c110-4b46-9e64-43065bbe2823)
+
+Example:
+
+Case 0, unlocked Memory
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/70709281-339f-445d-86ea-e206ae513d37)
+
+Case 1, not unlocked Memory
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/3e55e001-05a9-4cda-8380-7226442654b4)
+
+
 
 ### Level
 ---

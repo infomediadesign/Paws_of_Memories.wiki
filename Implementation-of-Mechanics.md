@@ -137,13 +137,13 @@ In this process, the function checks for all door objects whether their collisio
 ### Gallery
 ---
 
-Inside the Gallery, the galControls() function handles the player Input and sets a galCounter.
+Inside the Gallery, the galControls() function handles the player Input and sets a galCounter. The currentFrame is set to 0 upon input, so the flipping pages animation can be played with every input.
 
-![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/7aeb00c4-0e08-43b5-a106-aa069917e5b1)
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/964a8bfa-0a99-4caf-b81b-7a0367729c1e)
 
 The drawGallery() function then displays a corresponding Animation depending on the galCounter. The function also checks if a Core Memory has been unlocked. If not, the image is not displayed.
 
-![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/2b4918e9-c110-4b46-9e64-43065bbe2823)
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/ccd06ca5-3b40-4980-833f-652de32b53ee)
 
 Example:
 
@@ -155,7 +155,11 @@ Case 1, not unlocked Memory
 
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/3e55e001-05a9-4cda-8380-7226442654b4)
 
+The Code for Case 1 looks a little different, as the spritesheet is spread into 6 columns. This means that the position of the frame has to be claculated differently (last two lines).
 
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/8b676d16-050e-40b9-a695-c2231c9e996e)
+
+To calculate the position of the row, the modulo operator is applied to the currentFrame. This results is a value between 0 and 5, representing the position in the row. A row consists of 6 frames. To determine the column of the frame, the currentFrame is divided by 6, resulting in values between 0 and 6. The decimal parts can be disregarded. A column consists of 6 frames. Thus, two values are computed for each frame, representing the position similar to a coordinate system.
 
 ### Level
 ---

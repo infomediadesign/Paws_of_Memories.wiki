@@ -34,17 +34,20 @@ _TwoKeysPressed Flag:_ Checks if more than one movement key is pressed. This doe
 _roomCounter Flag_: The Level to be displayed is decided by the roomCounter. The room Counter is a variable, that is incremented by one, when a level is completed.
 
 
-**Animation**
+### Animation
 
 Animation is sprite based and is animated frame by frame.
 
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/5870e084-49c6-44e6-8a86-23861dcf50a2)
 
-Following Animations are currently implemented:
-- Player walking in all directions.
-- Idle Animation left and right.
-- Digging Animation
-- Background Animation
+**Delay**
+
+If an Animation needs to be delayed so it doesn't go brrrrrrrrrrrr code needs to be adjusted accordingly:
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/20fb1d0f-639e-4e53-ba73-218a0c070a01)
+
+Declare a delay value for your animation and put it in place of "backgroundDelay". The final value of delay needs to be experimented with.
+
 
 **Collision**
 

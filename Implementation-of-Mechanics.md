@@ -244,8 +244,5 @@ It is important to set the hotbarLoaded flag to false, beacause otherwhise it wi
 
 Drawing happens in the drawGameOver() function.
 
-## To be implemented
----
-All mechanics that are not implemented yet but should be in the future are to be listed here. Please add to the List if you see that something is missing.
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/0b39fdba-b0f3-425a-b0e8-80272ebbbb77)
 
-- All Mechanics regarding Enemies.

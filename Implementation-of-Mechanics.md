@@ -232,6 +232,18 @@ menuControls() allows the player to navigate the menu.
 
 This works by setting a counter. pressing W adds to the counter, pressing S takes away from it.
 
+### Game Over
+---
+If the player seizes to be active, which happens when player.live = 0 and the death animation has finished playing, the Game Over screen is displayed (display 4). The code is in the Update() function of GameScreen.
+
+The gameOverControls() function lets the player either restart the Level or return to main menu.
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/9ef63b40-c5e2-42c3-a6df-c751244d0f70)
+
+It is important to set the hotbarLoaded flag to false, beacause otherwhise it will be scuffed.
+
+Drawing happens in the drawGameOver() function.
+
 ## To be implemented
 ---
 All mechanics that are not implemented yet but should be in the future are to be listed here. Please add to the List if you see that something is missing.

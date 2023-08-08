@@ -35,6 +35,7 @@ _roomCounter Flag_: The Level to be displayed is decided by the roomCounter. The
 
 
 ### Animation
+---
 
 Animation is sprite based and is animated frame by frame.
 
@@ -48,6 +49,7 @@ If an Animation needs to be delayed so it doesn't go brrrrrrrrrrrr code needs to
 
 Declare a delay value for your animation and put it in place of "backgroundDelay". The final value of delay needs to be experimented with.
 
+---
 
 **Collision**
 

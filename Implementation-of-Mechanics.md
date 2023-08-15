@@ -85,6 +85,12 @@ The canPlayerMove() function checks, if an adjacent space has an object, that th
 
 The function checks if the players adjacent Rectangle collides with any Rectangle of such object. If so, the canMove flag is set to false. Otherwise, the canMove flag is set to true.
 
+Hub Collision is hard coded.
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/d178bf26-e718-4bfc-85f2-103e64568c48)
+
+To determine aprox. pixel coordinates use https://pixspy.com/
+
 ### Boulder
 ---
 

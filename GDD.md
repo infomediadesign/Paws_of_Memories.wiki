@@ -1,6 +1,6 @@
 # **Paws of Memories**
 
-Paws of Memories is a reinterpretation of the classic arcade game Boulder Dash and deals with the theme of "remembering" and "memories". (TO BE CHANGED)
+Welcome to the Game Deisgn Document of our game "Paws of Memories". It is a reinterpretation of the classic arcade game Boulder Dash and deals with the theme of "remembering" and "memories". (TO BE CHANGED)
 
 **Project Members:**
 
@@ -11,12 +11,12 @@ Paws of Memories is a reinterpretation of the classic arcade game Boulder Dash a
 * Szabolcs Szilagyi: Art & Programming
 * Till Reske: Programming, Game Design & Management
 
-## Gerneal Information
+# 1. Gerneal Information
 
-### Vision Statement
+## 1.1 Vision Statement
 The aim of the game is to touch the player emotionally. As a spirit cat, the player roams the forgetful mind of his dying owner, trying to show him the most important memories once again before his journey to the afterlife and help him make peace with the bad ones. The ghost cat gathers up the most important memories while avoiding irrelevant ones and fighting off memory-eating parasites to make all the memories accessible to the dying person once more before saying goodbye.
 
-### Core Mechanics
+## 1.2 Core Mechanics
 (How do ypu play this game? What features does it have? How is it Different from Boulder Dash?)
 - Clouds must be mined to be able to move.
 - The character can move in 4 directions using the arrow keys
@@ -30,14 +30,14 @@ The aim of the game is to touch the player emotionally. As a spirit cat, the pla
 - Type 2 enemies (traumatic memories) cannot be destroyed.
 - After collecting all the beautiful memories of a level, the finished Polaroid pictures can be viewed again in a photo album in a gallery and the story of the old woman can be retraced
 
-### Story
+## 1.3 Story
 The story of the game "Paws of Memories" is about the relationship and life of a dying old woman and a magical cat. One day, a kind-hearted, benevolent woman rescued a helpless, mysterious cat from a predicament and took it in. However, the cat was by no means a normal street cat, but rather an ancient, magical spirit creature with the ability to guide people's spirits and influence their memories. Full of gratitude, the cat stayed with the woman and accompanied her in the last years of her already advanced life. They shared many wonderful memories and took each other to their hearts. But as life would have it, the old woman's time was slowly coming to an end. When she was dying after a fulfilled life, the not-so-normal cat decided to help her old friend on the last metres to paradise and to remind her of all the beautiful things of her long life. Now arrived in the present of the game, the cat uses her abilities to enter the old woman's mind and uncover and piece together long-forgotten, beautiful memories. She navigates around trivial memories and avoids contact with negative and traumatic memories to remind her old friend only of the beauty of her life. After completing her mission and gathering all the beautiful memories together, the two old friends say goodbye and the woman embarks on her journey to the afterlife.
 
-### Setting
+## 1.4 Setting
 The game "Paws of Memories" takes place in a cloud-covered and sheltering dream world, which is supposed to represent the mind of a human. The player controls a mystical dream cat, which has made it its task to collect the most beautiful memories of this ghost and help him to remember them again. In addition to the dense clouds, through which the player must dig in order to progress, one encounters fragments of important memories of this spirit in this world, which must be collected and reassembled. However, there are also obstacles to be considered. For example, the player must avoid and push around incidental, confusing memories of the ghost and not be crushed or distracted by them when they fall on him. In addition, roving negative memories and traumas lurk as two different enemy types in the man's mind to thwart the player's mission. However, in doing so, the negative memorie
 (enemy type) are destructible by the movable trivial memories (equivalent to boulder), thereby exposing beautiful memories (equivalent to diamonds) hidden behind them.
 
-### Rules
+## 1.5 Rules
 - In order to progress, clouds must first be removed
 - Trivial memories are objects that can be pushed and fall when clouds are removed from under them.
 - You must complete a level before you can progress to the next one.
@@ -46,23 +46,23 @@ The game "Paws of Memories" takes place in a cloud-covered and sheltering dream 
 - If you are hit 3 times by an enemy you have to start again at the beginning of the level.
 - To complete a level, all mementos must be collected
 
-### Game Flow
+## 1.6 Game Flow
 
-**Dynamics**
+### 1.6.1 Dynamics
 
 The motivation to continue playing the game lies in the emotions that the game conveys. The music, colours and background story create an atmosphere that gives the player a warm, slightly melancholic feeling. In addition, the mementos that are gradually found give the incentive to find out more about the background story of the characters.
 
-**Pacing**
+### 1.6.2 Pacing
 
 As Paws of Memories is a comfort game, the pace of the game is rather slow. It is more about engaging with the atmosphere and backstory of the characters than thrills. Nevertheless, the game does get a little faster and more exciting in phases with enemies, creating a change between slow and faster. There is no limiting time.
 
-**Interaction rate**
+### 1.6.3 Interaction rate
 
 The player can use the arrow keys to move around a delimited area. In doing so, he can make clouds disappear in front of him, push trivial memories and make them fall, and collect nice memories. One type of enemy can be killed and one life is deducted from the player each time they come into contact with an enemy. Memories can be looked up afterwards in a photo album.
 
-### Player related information (CHANGE TITLE)
+## 1.7 Player information
 
-**Target groups**
+### 1.7.1 Target groups
 
 As our game "Paws of Memories" is a comfort game with a rather calm and slow gameplay, the game has no minimum requirements for computer game experience. Our game focuses on emotional support and the rediscovery of feelings of happiness, which should be easily accessible to everyone through simple game mechanics. Therefore, theoretically, anyone who is interested in the game can try it out. However, our main target groups can be limited to the following: young adults, comfort gamers and grieving people.
 Nowadays, many young adults have a lot of stress due to school, university, job, being self-employed and more, which mixed with other social experiences can make for tense nerves. In this context, our game is meant to help people relax and help them remember the enjoyable experiences in their lives.
@@ -71,16 +71,16 @@ For Comfort Gamers, the rationale is similar. Our game is a comfort game, which 
 
 For grieving people, the focus is on the atmosphere as well as the story of the game. The game is about recovering beautiful core memories, which appeals to grieving people. While the setting is rather dark and melancholic, which is consistent with the current mood of grieving people, it is also meant to be symbolic. Because even in a dark mind, there are beautiful parts that everyone has inside of us. We want to use simple game mechanics to ensure that everyone can experience these feelings.
 
-**Intended goals and results/scope**
+### 1.7.2 Intended goals and scope
 
-By design:
-- Planned four levels
-- One artwork as background, modified versions of colours
-- Artwork for characters and in-game elements like diamonds, boulder, enemies
-- After completion of a level, a cutscene will be shown, introducing the player to the owner and the cat's past.
-- Sound design
-- Gallery
-- Successful implementation of the modified mechanics
+**By design:**
+**- Planned four levels**
+**- One artwork as background, modified versions of colours**
+**- Artwork for characters and in-game elements like diamonds, boulder, enemies**
+**- After completion of a level, a cutscene will be shown, introducing the player to the owner and the cat's past.**
+**- Sound design**
+**- Gallery**
+**- Successful implementation of the modified mechanics**
 
 From the Player Experience:
 - Comfort Game -> The game should be calm
@@ -89,130 +89,194 @@ From the Player Experience:
 - Emotional ending
 - Casual game
 
-## Game Elements and Mechanics
-### Character
+# 2. World (???)
 
-**Mechanics**
+## 2.1 Setting
 
+## 2.2 Lore
+
+## 2.3 Story
+
+## 2.4 Character
+
+### 2.4.1 Cat
+### 2.4.2 Woman
+**old age**
+
+**adult**
+
+**teen**
+
+# 3. Game states
+
+## 3.1 Game state diagram
+
+## 3.2 Screens
+
+### 3.2.1 Start screen
+### 3.2.2 Start menu
+### 3.2.3 Ingame screen
+### 3.2.4 Pause menu
+### 3.2.5 Death screen
+### 3.2.6 Room transit screen
+
+The Player always starts at the centre of the Game Hub. There he can choose which door/ level he wants to enter (if the door is open). The introduction rooms of all levels are connected to the Hub and can be entered freely after completing a levle. They optain the relating NPC with which the player can talk. To start a levle the player has to go through the other door in the introduction rooms. 
+
+Within the Level the rooms are also connected but still seperated through doors. Therefore, leaving one room results in loading the next one. When finishing the last room of a level and going through the exit door the player gets teleported into the Hub again.
+
+### 3.2.7 Gallery
+### 3.2.8 Hub
+### 3.2.9 Outro
+
+# 4. Game elements and mechanics
+
+## 4.1 Controls
+
+## 4.2 Main character
+
+### 4.2.1 State diagram
+### 4.2.2 Mechanics
 **Movement**
 
-**story implementation**
+## 4.3 NPCs
 
-### Tiles
+### 4.3.1 Types and mechanics
 
+### 4.3.2 ingame
 
-**Bubbles**
+## 4.4 Enemies
+(story und Erklärung)
+### 4.4.1 State diagram
 
-(EXPLINATION OF DIFFERENT TYPES)
-
-**Blocks**
-
-**Walls**
-
-### Enemies
-
+### 4.4.2 Types and mechanics
 There are two diefferent types of enemies: the orange and the pink ghost. Both represent bad memories and harm the player when touching him. 
 
-**Mechanics**
+**orange ghost**
 
-orange ghost:
-- hunts the player when detecting him
+mechanics:
+
+- can´t pass clouds, walls, bars, bubbles, collectibles
 - can be killed by falling bubbles
-- dropps collectibles when dead
+- dropps one collectible when dead
 
-pink ghost:
-- hunts the player when detecting hin
+movement:
+
+- moves through free space contra clockwise
+- moves horizontally and vertically
+- moves slower than the player
+
+**pink ghost**
+
+mechanics:
+
+- can´t pass clouds, walls, bars, bubbles
 - cannot be killed
-- can eat polariods and transforms into an orange ghost
+- can eat collectibles and transforms into an orange ghost
 
-**Movement**
+movement:
 
-**Story implementation**
+- moves through free space contra clockwise
+- moves horizontally and vertically
+- moves as fast as the player
 
-### Polaroids
+## 4.5 Tiles
 
-**collectibles ingame**
+### 4.5.1 Bubbles
 
-**Gallery Pictures**
+**state diagram**
 
-Three different types of memory polariods which are shown after each levle is accomplished. TO BE SET!
+**types and mechanics**
 
-## Level Design
+### 4.5.2 bars
+**mechanics**
 
-### Layout
+### 4.5.3 walls
+**mechanics**
+
+## 4.6 Polaroids
+
+### 4.6.1 Collectibles ingame
+### 4.6.2 Gallery Pictures
+
+Three different types of memory polariods which are shown after each levle is accomplished.
+
+# 5. Level Design
+
+## 5.1 Layout
 
 ![HUB and Level overview](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/861927f6-0b20-46a6-8bbd-fe4de04aa090)
 ![Level 1 skizze](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/1682ce95-6cee-449a-b05b-58e40a57de13)
 ![Level 1,1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/c64db57e-3a4c-4f0a-8ecf-fda1b6c1b2f8)
 
-### Arc of tension
+### 5.1.1 Level progression and dramatugy
 
-tba
+### 5.1.2 Learning curve and familiarisation
 
-### Greyboxing
+### 5.1.3 Arc of tension
 
-Until now only the Introductionroom and the practice puzzle for the blocks in levle one (1.0 and 1.1) are fully grayboxed. 
+## 5.2 Level 0 (Tutorial)
 
+### 5.2.1 Greyboxing and layout
+### 5.2.2 Beatchart
+### 5.2.3 Obsticles
+### 5.2.4 Arc of tension
+### 5.2.5 Flow chart
+### 5.2.6 Story
+### 5.2.7 NPC directions
+### 5.2.8 Placement in dramatugy
 
+## 5.3 Level 1
+
+### 5.3.1 Greyboxing and layout
 ![Legende Greyboxing](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/2276d547-aad5-4388-9fa9-562f3a9cd7eb)
 <img width="1255" alt="Greyboxing Hub, Levle one" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/08858062-00c6-4bf5-bc9a-9a1aeae0ece6">
 
-### Flow Chart
+### 5.3.2 Beat chart
+[Beat chart.xlsx](https://github.com/infomediadesign/Paws_of_Memories/files/11715385/Beat.chart.xlsx)
+
+### 5.3.3 Obsticles
+### 5.3.4 Arc of tension
+### 5.3.5 Flow chart
 
 The flow chart discribes every possible way the player could take to complete the level and its puzzles, including all consequences of his actions.
 
 [Flow Chart Level 1 version 2.pdf](https://github.com/infomediadesign/Paws_of_Memories/files/11715383/Flow.Chart.Level.1.version.2.pdf)
 
-### Beat Chart
+### 5.3.6 Story
+### 5.3.7 NPC directions
+### 5.3.8 Placement in dramatugy
 
-[Beat chart.xlsx](https://github.com/infomediadesign/Paws_of_Memories/files/11715385/Beat.chart.xlsx)
+## 5.4 Level 2
 
-### Levle transit
+### 5.4.1 Greyboxing and layout
+### 5.4.2 Beatchart
+### 5.4.3 Obsticles
+### 5.4.3 Arc of tension
+### 5.4.4 Flow chart
+### 5.4.5 Story
+### 5.4.6 NPC directions
+### 5.4.8 Placement in dramatugy
 
-The Player always starts at the centre of the Game Hub. The he can choose which door/ level he wants to enter (if the door is open). The introduction rooms of all levels are connected to the Hab and can be entered freely after completing a levle. They optain the relating NPC with which the player can talk. To start a levle the player has to go through the other door in the introduction rooms. 
+## 5.5 Level 3
 
-Within the Level the rooms are also connected but still seperated through doors. Therefore leaving one room results in loading the next one. When finishing the last room of a level and going through the exit door the player gets teleported into the Hub again. 
+### 5.5.1 Greyboxing and layout
+### 5.5.2 Beatchart
+### 5.5.3 Obsticles
+### 5.5.3 Arc of tension
+### 5.5.4 Flow chart
+### 5.5.5 Story
+### 5.5.6 NPC directions
+### 5.5.8 Placement in dramatugy
 
-## Assets
+# 6. Assets and style guide
 
 The Asset List helps organising the assets and tasks for the artists.
 
 [Assetlist.xlsx](https://github.com/infomediadesign/Paws_of_Memories/files/11715388/Assetlist.xlsx)
 
-## Workflow
+# 7. Workflow
 
-### Tool Pipelines
-
-The programmers use CLion (for programming) and GitHub for data exchange and accessibility. CLion is used because we have already used it in class and in connection with GitHub. Konstantin already has experience with programming games (jump and runs), but in Java. However, the basic principles of programming should still be there, just with different commands.
-
-The artists use the drawing programme Clip Studio Paint to create concepts, as it offers a variety of tools and brushes, allows easy revision and is a familiar programme for Diana, speeding up the work process. Pixelling is done via Aseprite. As the graphics are made digitally, a laptop and digital drawing tablet are used. Krita is used for quick sketches because Nicole is familiar with the programme and can work quickly with it. Krita has many brushes, including a Pixel Brush.
-
-For sound design we use Cubase and Studio 1, which are digital audio workstation applications used for the sounds in our game. They are optimal for creating soundtracks.
-The designers use the programmes Affinity Designer, Photoshop and Aseprite. Affinity Designer is a drawing programme that is easy to use, has a good interface as well as many tutorials. In addition, it is only a one-time payment.
-
-Photoshop is not sure yet if it will be used, because of price and if it is necessary.
-For management we use Timetree, Whatsapp, Discord, Good notes, Word, Trello & GitHub. Timetree is a common shared calendar which simplifies scheduling. Whatsapp and Discord are used for communication. Word is used for minutes and writing down other necessary documents. Trello is used for work sharing, and GitHub for data exchange and accessibility.
-Moodle is used to provide a binary distribution, including a Windows installer and quick start guide. Furthermore, an itch.io project page with text, download option, images and game trailer, as well as art book(s) will be created.
-
-The press material will probably be published on Instagram and possibly TikTok. These are the most popular social media, especially for our targeted age group. Also often used by influencers, which is beneficial for spreading information of our game. These press materials include: at least 2 social media posts, a short report (about 2,500 characters including spaces), visuals and trailer.
-
-### Possible difficulties
-
-During the working process, some challenges may arise, which can be categorised as follows:
-
-1) Teamwork
-As the development of the game is a team effort, good cooperation is important. This includes mutual understanding and respect, willingness to compromise and transparent communication. Lack of/incorrect communication and reliability can lead to misunderstandings and frustration in the team and hinder a positive working atmosphere.
-
-2) Management and coordination
-Competent management coordinates a team and ensures a sensible division of labour. In this context, misjudgement of team members can lead to a workload that is perceived as unfair, while poor time management can be a stress factor, especially in critical phases of game development.
-
-3) Technology
-Of course, technical complications can also lead to difficulties, such as the failure of important communication tools and versioning tools, and thus a possible loss of data.
-
-4) Knowledge and skills
-As some team members learn about new tools during game development, knowledge of their use is limited, especially in the early stages. This can lead to team members having unequal levels of knowledge in the same field (e.g. programming), which in turn can make communication difficult. It also makes it difficult to estimate the time required. This can also lead to the problem during the development phase that some ideas cannot be implemented or can only be implemented with difficulty because the amount of work required was underestimated and one's own abilities were overestimated.
-
-### Timetable
+## 7.1 Timetable
 
 1) Time periods
 21.04 - 21.07 Main period
@@ -265,3 +329,34 @@ Phase 6: possible menu design and sound implementation
 
 Sound
 Whenever there is time during a phase.
+
+## 7.2 Tool Pipelines
+
+The programmers use CLion (for programming) and GitHub for data exchange and accessibility. CLion is used because we have already used it in class and in connection with GitHub. Konstantin already has experience with programming games (jump and runs), but in Java. However, the basic principles of programming should still be there, just with different commands.
+
+The artists use the drawing programme Clip Studio Paint to create concepts, as it offers a variety of tools and brushes, allows easy revision and is a familiar programme for Diana, speeding up the work process. Pixelling is done via Aseprite. As the graphics are made digitally, a laptop and digital drawing tablet are used. Krita is used for quick sketches because Nicole is familiar with the programme and can work quickly with it. Krita has many brushes, including a Pixel Brush.
+
+For sound design we use Cubase and Studio 1, which are digital audio workstation applications used for the sounds in our game. They are optimal for creating soundtracks.
+The designers use the programmes Affinity Designer, Photoshop and Aseprite. Affinity Designer is a drawing programme that is easy to use, has a good interface as well as many tutorials. In addition, it is only a one-time payment.
+
+Photoshop is not sure yet if it will be used, because of price and if it is necessary.
+For management we use Timetree, Whatsapp, Discord, Good notes, Word, Trello & GitHub. Timetree is a common shared calendar which simplifies scheduling. Whatsapp and Discord are used for communication. Word is used for minutes and writing down other necessary documents. Trello is used for work sharing, and GitHub for data exchange and accessibility.
+Moodle is used to provide a binary distribution, including a Windows installer and quick start guide. Furthermore, an itch.io project page with text, download option, images and game trailer, as well as art book(s) will be created.
+
+The press material will probably be published on Instagram and possibly TikTok. These are the most popular social media, especially for our targeted age group. Also often used by influencers, which is beneficial for spreading information of our game. These press materials include: at least 2 social media posts, a short report (about 2,500 characters including spaces), visuals and trailer.
+
+## 7.3 Possible difficulties
+
+During the working process, some challenges may arise, which can be categorised as follows:
+
+1) Teamwork
+As the development of the game is a team effort, good cooperation is important. This includes mutual understanding and respect, willingness to compromise and transparent communication. Lack of/incorrect communication and reliability can lead to misunderstandings and frustration in the team and hinder a positive working atmosphere.
+
+2) Management and coordination
+Competent management coordinates a team and ensures a sensible division of labour. In this context, misjudgement of team members can lead to a workload that is perceived as unfair, while poor time management can be a stress factor, especially in critical phases of game development.
+
+3) Technology
+Of course, technical complications can also lead to difficulties, such as the failure of important communication tools and versioning tools, and thus a possible loss of data.
+
+4) Knowledge and skills
+As some team members learn about new tools during game development, knowledge of their use is limited, especially in the early stages. This can lead to team members having unequal levels of knowledge in the same field (e.g. programming), which in turn can make communication difficult. It also makes it difficult to estimate the time required. This can also lead to the problem during the development phase that some ideas cannot be implemented or can only be implemented with difficulty because the amount of work required was underestimated and one's own abilities were overestimated.

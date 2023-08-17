@@ -85,7 +85,7 @@ Technical Styleguide incoming...
 - As single png.
 - There is a tileset but we don't use it in the code, but for level building.
 - The code reads the Tile-ID and accesses the corresponding png file.
-- [List of Tile-Ids](https://github.com/infomediadesign/Paws_of_Memories/wiki/Implementation-of-Mechanics#:~:text=List%20of%20current%20TileIds%3A)
+- [List of Tile-Ids](https://github.com/infomediadesign/Paws_of_Memories/wiki/Implementation-of-Mechanics#level)
 
 ### Tiled Levels
 - Levels created in tiled are to be stored as .tmj

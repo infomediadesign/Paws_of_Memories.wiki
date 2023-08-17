@@ -207,6 +207,9 @@ Three different types of memory polariods which are shown after each levle is ac
 ![HUB and Level overview](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/861927f6-0b20-46a6-8bbd-fe4de04aa090)
 
 ### 5.1.1 Level progression and dramatugy
+
+![Start screen](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e3e61ba2-444f-446e-8649-2bb0b59d6733)
+
 When entering the Game the first time the player spawns in room 1.0 (old lady story room),where he gets some narrative input. From there he continues to the tutorial through the door of the same name. 
 
 Tutorial:

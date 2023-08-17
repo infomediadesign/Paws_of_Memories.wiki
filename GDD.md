@@ -205,11 +205,37 @@ Three different types of memory polariods which are shown after each levle is ac
 ## 5.1 Layout
 
 ![HUB and Level overview](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/861927f6-0b20-46a6-8bbd-fe4de04aa090)
-![Level 1 skizze](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/1682ce95-6cee-449a-b05b-58e40a57de13)
-![Level 1,1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/c64db57e-3a4c-4f0a-8ecf-fda1b6c1b2f8)
 
 ### 5.1.1 Level progression and dramatugy
+When entering the Game the first time the player spawns in room 1.0 (old lady story room),where he gets some narrative input. From there he continues to the tutorial through the door of the same name. 
 
+Tutorial:
+- 0.1: bar introduction (easy) -> NPC: instructions on how to manipulate bars
+- 0.2: north bubble introduction (eazy)
+- 0.3: fusion of bars and north boulder (easy - medium)
+
+After the player passes the last door of the tutorial, he gets teleported into the center of the Hub where he gets intercepted by the old lady nad has another conversation with her. He optains a compas for later use and gains some more character inside. Now he has the opportunity to explore the hub or start level I. When passing the door for level 1, he finds himself inside room 1.0 yet again. But this time the tutorial door is locked and level 1 is open. Before entering the level he has a last smal conversation with the old lady for more narrative input.
+
+Level 1:
+- 1.1: north and south bubble + 3 Polaroids (easy) -> NPC: hint about the connection between the compas and bubble colours
+- 1.2: all bubbles + 3 Polaroids (easy - medium)
+- 1.3: fusion of all learned obsticles (medium)
+
+After completing level 1 the player gets to see the first memory he collected in that game. Before spawning the the hub a gallery animation is initiated in which the polaroid picture gets glued into a photo album. When clicking ENTER the player gets yet again teleported into the hub, where he can choose to start level 2. Now the photo album on the desk is unlocked. In the story room of level 2 (2.0) the player meets the adult version of the NPC. This version is more concentrated and clear than the old lady. The player gets more story and character inside.
+
+Level 2:
+- 2.1: bars + yellow Enemy + 2 Polaroids (easy - medium) -> NPC: warning on the opponent's deadly tendencies
+- 2.2: bubbles + yellow Enemy + 2 Polaroids (medium - hard)
+- 2.3: fusion of all learned obsticals + 2 Polaroids (medium - hard)
+
+The gallery sequence of level 2 is initiated and the player returns to the hub. entering the story room of level 3 he meets the teen version of the old lady, with which he has another conversation for narrativ input.
+
+Level 3:
+- 3.1: Bubbles + bars + pink Enemy (medium)
+- 3.2: Bubbles + bars + pink Enemy + 3 Polaroids (medium - hard) -> NPC: Warning on the shape-shifting tendencies of the enemy
+- 3.3: everything together + 3 Polaroids (hard)
+
+After completing the last level the game is won. A outro sequence is initiated to sum things up and complete the story. The start screen appears again (and the player is left alone with the music and athmosphere to cry their eyes out).
 ### 5.1.2 Learning curve and familiarisation
 
 ### 5.1.3 Arc of tension

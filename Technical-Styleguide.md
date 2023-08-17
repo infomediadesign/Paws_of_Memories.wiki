@@ -24,7 +24,7 @@ Technical Styleguide incoming...
 - yes
 
 ### Users can resize the window*
-- yes, content will change this way:???
+- yes, this does cause issues with moveable bars. So we will need to figure out a way to scale content.
 
 ### Default rendering output size
 - (960 x 540 px) outdated
@@ -46,18 +46,21 @@ Technical Styleguide incoming...
 # Game Stuff
 
 ### Player Movement
-- The player moves 24 pixels.
+- Tile by Tile in Levels.
+- Not Tile by Tile in Hub and Story rooms.
+- In Levels Collision is done with Tiled.
+- In Hub and Story Rooms collision is hardcoded.
 
 ### Game levels
 - one screener.
-- 1 level is split into 4 Screens.
+- 1 level is split into 4 Screens (3 rooms of gameplay, 1 story room).
 
 ### Camera
 - Static Camera. Our game is a one screener, so the camera does not move.
 
 
-### Background*
-- static image
+### Background
+- Animated image.
 
 ### parallax scrolling*
 - none 
@@ -69,42 +72,37 @@ Technical Styleguide incoming...
 
 ### Perspective
 - A mix of top-down and front view/cross section
+- Cross Section in Gameplay rooms.
+- Top-down in story rooms.
 
 ### Tile size:
-- Originally 24 x 24
-- 144 *accessible* Tiles per screen
+- 24 x 24
 
 ### Playable Character:
 - 1 Tile
 
-### Tilemap format
-- Tiled
-
 ### Tiles will be stored* [?]
-- As tile sets (.png)
-- Margin (px) : (Rand)(??)
-
-### Layers:* [?]
-- Number of layers
-- Detailed description: 
+- As single png.
+- There is a tileset but we don't use it in the code, but for level building.
+- The code reads the Tile-ID and accesses the corresponding png file.
 
 ### Tiled Levels
 - Levels created in tiled are to be stored as .tmj
 
 ### Playable character to canvas ratio*
-The players sprite is 24 x 24 px, about 0,4% of the screen.
-
+- The players sprite is 24 x 24 px, about 0,4% of the screen.
 
 ### Pixel scale value
-Pixels are not scaled.
-Rather, the screen is scaled down.
-Scaling is done on game runtime 
+- Pixels are not scaled.
+- Rather, the screen is scaled down.
+- Scaling is done on game runtime .
 
 # Gameplay Stuff
 
 ### Movement 
 - Up, Down, Left, Right?: Yes
 - Diagonal?: No. The Player doesn't move at all when two buttons are pressed.
+- The player can only give one movement input at a time. If another input is given, it overwrites the last movement input.
 
   
 

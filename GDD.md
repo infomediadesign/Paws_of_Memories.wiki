@@ -208,38 +208,41 @@ Three different types of memory polariods which are shown after each levle is ac
 
 ### 5.1.1 Level progression and dramatugy
 
-![Start screen](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e3e61ba2-444f-446e-8649-2bb0b59d6733)
+![Start screen](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/8c63695a-e059-46cd-be89-5d916b4fbc29)
 
 When entering the Game the first time the player spawns in room 1.0 (old lady story room),where he gets some narrative input. From there he continues to the tutorial through the door of the same name. 
 
-Tutorial:
+**Tutorial:**
 - 0.1: bar introduction (easy) -> NPC: instructions on how to manipulate bars
 - 0.2: north bubble introduction (eazy)
 - 0.3: fusion of bars and north boulder (easy - medium)
 
 After the player passes the last door of the tutorial, he gets teleported into the center of the Hub where he gets intercepted by the old lady nad has another conversation with her. He optains a compas for later use and gains some more character inside. Now he has the opportunity to explore the hub or start level I. When passing the door for level 1, he finds himself inside room 1.0 yet again. But this time the tutorial door is locked and level 1 is open. Before entering the level he has a last smal conversation with the old lady for more narrative input.
 
-Level 1:
+**Level 1:**
 - 1.1: north and south bubble + 3 Polaroids (easy) -> NPC: hint about the connection between the compas and bubble colours
 - 1.2: all bubbles + 3 Polaroids (easy - medium)
 - 1.3: fusion of all learned obsticles (medium)
 
 After completing level 1 the player gets to see the first memory he collected in that game. Before spawning the the hub a gallery animation is initiated in which the polaroid picture gets glued into a photo album. When clicking ENTER the player gets yet again teleported into the hub, where he can choose to start level 2. Now the photo album on the desk is unlocked. In the story room of level 2 (2.0) the player meets the adult version of the NPC. This version is more concentrated and clear than the old lady. The player gets more story and character inside.
 
-Level 2:
+**Level 2:**
 - 2.1: bars + yellow Enemy + 2 Polaroids (easy - medium) -> NPC: warning on the opponent's deadly tendencies
 - 2.2: bubbles + yellow Enemy + 2 Polaroids (medium - hard)
 - 2.3: fusion of all learned obsticals + 2 Polaroids (medium - hard)
 
 The gallery sequence of level 2 is initiated and the player returns to the hub. entering the story room of level 3 he meets the teen version of the old lady, with which he has another conversation for narrativ input.
 
-Level 3:
+**Level 3:**
 - 3.1: Bubbles + bars + pink Enemy (medium)
 - 3.2: Bubbles + bars + pink Enemy + 3 Polaroids (medium - hard) -> NPC: Warning on the shape-shifting tendencies of the enemy
 - 3.3: everything together + 3 Polaroids (hard)
 
 After completing the last level the game is won. A outro sequence is initiated to sum things up and complete the story. The start screen appears again (and the player is left alone with the music and athmosphere to cry their eyes out).
+
 ### 5.1.2 Learning curve and familiarisation
+
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f6e0bbb3-c250-490f-9ec8-f89bba0965ac)
 
 ### 5.1.3 Arc of tension
 
@@ -247,6 +250,100 @@ After completing the last level the game is won. A outro sequence is initiated t
 
 ### 5.2.1 Greyboxing and layout
 ### 5.2.2 Beatchart
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/tabea/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/tabea/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.79in .7in .79in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{background:#D9D9D9;
+	mso-pattern:black none;}
+.xl66
+	{vertical-align:top;
+	white-space:normal;}
+.xl67
+	{text-align:left;
+	vertical-align:top;
+	white-space:normal;}
+.xl68
+	{vertical-align:top;
+	background:#D9D9D9;
+	mso-pattern:black none;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+Element | Room 0 | Room 1 | Room 2 | Room 3
+-- | -- | -- | -- | --
+Location | bedroom in farmhouse (Part of the   personality center of her mind) | night sky like, memory center of   woman's mind | night sky like, memory center of   woman's mind | night sky like, memory center of   woman's mind
+Gameplay | talking, walking | talking, walking, moving bars | walking/ digging, doging bubbles | walking/ digging, moving bars,   doging bubbles
+Objective | story and character input | bar itroduction | north bubble introduction | merge of blocks and north bubbles
+Story beat | Cat meets grandma in her mind and   talks to her. Due to her old age she is clearly confused and choatic. She   can't explain certain things, but is still very happy to see her old friend. | Cat enters the old woman's   confusing mind and finds herself in a maze of unimportant, slowing down   memory clutter. | Cat penetrates deeper into a more   befuddled area of the mind and finds the first bits of memory floating   around. However, these are inconsequential, distracting scraps that confuse   her on contact and end the mission. | The deeper she gets the more   chaotic the mind becomes. There are no memories to collect in this area, but   she has learned important things for her journey through the mind. She tries   to go.
+New Ability/ Item | - | - | - | -
+Enemies | - | - | - | -
+Mechanics | NPC dialouge | moveble bars (block each other,   have to be pushed in right directions (like rush hour)) | removeble clouds, bubbles which   fall northwise | moveble blocks, removeble clouds,   falling bubbles
+NPC | old lady | - | - | -
+Amount of Collectibles | - | - | - | -
+Memory | talks a little bit about   relationship to cat and menatl state | - | - | -
+Stage of Life | old age | old age | old age | old age
+Style | sterile, hospital like, empty,   calm | chaotic but still clear | more chaotic, but still not   overwelming | a little demaged and confusing
+Colour mapping | cold sterile colors (life is   coming to an end) | bright colours infront of dark   voidlike background | more variety of bright colours | Chaotic mixture of everything
+
+
+
+</body>
+
+</html>
+
+
 ### 5.2.3 Obsticles
 ### 5.2.4 Arc of tension
 ### 5.2.5 Flow chart
@@ -261,8 +358,6 @@ After completing the last level the game is won. A outro sequence is initiated t
 <img width="1255" alt="Greyboxing Hub, Levle one" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/08858062-00c6-4bf5-bc9a-9a1aeae0ece6">
 
 ### 5.3.2 Beat chart
-[Beat chart.xlsx](https://github.com/infomediadesign/Paws_of_Memories/files/11715385/Beat.chart.xlsx)
-
 ### 5.3.3 Obsticles
 ### 5.3.4 Arc of tension
 ### 5.3.5 Flow chart

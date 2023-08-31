@@ -214,13 +214,13 @@ When entering the Game the first time the player spawns in room 1.0 (old lady st
 
 **Tutorial:**
 - 0.1: bar introduction (easy) -> NPC: instructions on how to manipulate bars
-- 0.2: north bubble introduction (eazy)
+- 0.2: east bubble introduction (eazy)
 - 0.3: fusion of bars and north boulder (easy - medium)
 
 After the player passes the last door of the tutorial, he gets teleported into the center of the Hub where he gets intercepted by the old lady nad has another conversation with her. He optains a compas for later use and gains some more character inside. Now he has the opportunity to explore the hub or start level I. When passing the door for level 1, he finds himself inside room 1.0 yet again. But this time the tutorial door is locked and level 1 is open. Before entering the level he has a last smal conversation with the old lady for more narrative input.
 
 **Level 1:**
-- 1.1: north and south bubble + 3 Polaroids (easy) -> NPC: hint about the connection between the compas and bubble colours
+- 1.1: east and west bubble + 3 Polaroids (easy) -> NPC: hint about the connection between the compas and bubble colours
 - 1.2: all bubbles + 3 Polaroids (easy - medium)
 - 1.3: fusion of all learned obsticles (medium)
 

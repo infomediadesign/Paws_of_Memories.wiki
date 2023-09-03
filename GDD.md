@@ -249,6 +249,13 @@ After completing the last level the game is won. A outro sequence is initiated t
 ## 5.2 Level 0 (Tutorial)
 
 ### 5.2.1 Greyboxing and layout
+
+![level_0_1_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/ab994e52-29e0-4a87-9bf3-4bc8296383ba)
+
+![level_0_2_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/9a0812d6-768a-4b83-9782-98dcc9a06aa9)
+
+![level_0_3_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/8fda2099-540b-4aaf-a5bd-0f2458c4ed3a)
+
 ### 5.2.2 Beatchart
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
@@ -354,8 +361,12 @@ Colour mapping | cold sterile colors (life is   coming to an end) | bright colou
 ## 5.3 Level 1
 
 ### 5.3.1 Greyboxing and layout
-![Legende Greyboxing](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/2276d547-aad5-4388-9fa9-562f3a9cd7eb)
-<img width="1255" alt="Greyboxing Hub, Levle one" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/08858062-00c6-4bf5-bc9a-9a1aeae0ece6">
+
+![level_1_1_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f4f4eed2-e1a5-4f01-8f20-bf3a78df0db5)
+
+![level_1_2_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/84ca5f3a-9c69-41ce-b809-27cc650bc72b)
+
+![level_1_3_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/c8563811-a250-4163-a3a3-49e4e63dbb44)
 
 ### 5.3.2 Beat chart
 ### 5.3.3 Obsticles

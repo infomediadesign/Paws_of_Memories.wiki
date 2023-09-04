@@ -140,7 +140,7 @@ Falling (Down, Right, Up, Left): 5 Frames per direction
 Shows the bubble falling, which causes it to get squashed. 
      
 
-## 4.5 Jelly (Base: 24 x 72 / 72 x 24 Pixel, Adjustable Size)
+## 3.4 Jelly (Base: 24 x 72 / 72 x 24 Pixel, Adjustable Size)
 The jellies form the second core mechanic alongside the boulders. They can be controlled by the player so that the path is free for them to walk on. This asset consists of three base-tiles, however, you can make them longer/shorter at will by extending/leaving out the tile in the middle. Like with the boulder, the direction in which they can be slid is hinted at by the color.
 
 

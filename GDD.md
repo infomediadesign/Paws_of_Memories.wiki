@@ -362,11 +362,11 @@ Colour mapping | cold sterile colors (life is   coming to an end) | bright colou
 
 ### 5.3.1 Greyboxing and layout
 
-![level_1_1_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f4f4eed2-e1a5-4f01-8f20-bf3a78df0db5)
+![level_1_1_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/36f4f741-5023-4558-9865-b1d25692de9e)
 
-![level_1_2_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/84ca5f3a-9c69-41ce-b809-27cc650bc72b)
+![level_1_2_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/aa742b03-2e2b-4d4a-b2e2-df18580e90e8)
 
-![level_1_3_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/c8563811-a250-4163-a3a3-49e4e63dbb44)
+![level_1_3_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/08418220-a410-4e06-a9b1-32ec815731bb)
 
 ### 5.3.2 Beat chart
 ### 5.3.3 Obsticles

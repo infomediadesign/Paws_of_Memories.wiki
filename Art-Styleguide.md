@@ -4,10 +4,7 @@ Due to _Paws of Memories_ being a puzzle/ comfort game, the style is kept simple
 Moodboard/ Inspiration:
 Inspiration throughout the creative process was strongly taken from the games _Stardew Valley_ and _Boulder Dash_ as well as other pastel pixelart.
   
-
-
-
-
+![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/a59aa878-02b7-46a5-acfb-fac7ae8060f1)
 
 
 ## 1.1 Colorpalette 

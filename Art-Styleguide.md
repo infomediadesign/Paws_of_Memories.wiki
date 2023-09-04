@@ -18,6 +18,9 @@ The same comforting effect can be said about the color palette, which is kept wa
 Thanks to the nature of pixel games, too much detail is hardly possible without making the game look clustered or difficult to look at. In Paws of Memories one tile has the size of 24 x 24 pixels, which allows a good balance between the more simplistic 16 x 16 and the more detailed 32 x 32 tilesize, regarding the level of detail. This size is binding to the size of characters as well as objects, that way there are no assets differentiating in pixel size, which would make the game look inconsistent. The screen size is 270 x 480 pixels in total, leaving enough space for story telling through pixelated art. 
 Perspective
 The game has a top-down perspective as well as a side-view perspective, both of which have different functions. The top-down perspective is mainly used in levels/rooms that are exclusively for narration, to make the environment look more dynamic. Puzzle levels, on the other hand, are in side-cut perspective to minimize confusion that could arise from foreshortening. In this regard, the game was heavily inspired by Boulder Dash.
+
+***
+
   
 
 # Characters

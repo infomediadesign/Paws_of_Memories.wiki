@@ -139,7 +139,7 @@ An adventorous, young child that likes to roam around in the woods. Her youthnes
 During the game, the player encounters many obstacles that have to be overcome and which, together with the collectibles, form the puzzle levels. These objects as well as the animations are shown below.
 
 ## 3.1 Polaroid (24 x 24 Pixel)- Collectible
-Since Paws of Memories is about reminiscing about old and meaningful memories one last time, they are symbolized by a warm colored, faded Polaroid-photo. To make it look more dynamic, the photo is shown at a slight angle. 
+Since _Paws of Memories_ is about reminiscing about old and meaningful memories one last time, they are symbolized by a warm colored, faded Polaroid-photo. To make it look more dynamic, the photo is shown at a slight angle. 
 
 **Shine:** 7 Frames
 Shows the Polaroid with a shine-effect. This way, it is easier to catch the eye of the player while also making it look more valuable.
@@ -176,7 +176,7 @@ Shows the jelly moving after the player slid them, which causes it to squash and
 ***
 
 # 4. Logo (195 x 107 Pixel)
-As the logo represents the game, it was important that it was in line with the vision of the game. The name suggests that it is about an animal associated with memories. To make it look mystical, a serif font was chosen as the base (Fontleroy Brown), which was slightly altered to be more in tune with the character of the game. The shifted words in combination with the color transition make the logo look more dynamic. The border helps it standing out from the background and the stars as well as the purple colors are a direct reference to the starry background in the puzzle levels and the overall dreamy theme of Paws of Memories.
+As the logo represents the game, it was important that it was in line with the vision of the game. The name suggests that it is about an animal associated with memories. To make it look mystical, a serif font was chosen as the base (Fontleroy Brown), which was slightly altered to be more in tune with the character of the game. The shifted words in combination with the color transition make the logo look more dynamic. The border helps it standing out from the background and the stars as well as the purple colors are a direct reference to the starry background in the puzzle levels and the overall dreamy theme of _Paws of Memories_.
  
 **Shine:** 9 Frames
 Shows a shine-effect to make the logo look more interesting during the start-screen. This effect is also a reference to the Polaroids.

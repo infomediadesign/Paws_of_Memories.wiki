@@ -22,7 +22,8 @@ The game has a top-down perspective as well as a side-view perspective, both of 
 
 # Characters
 The various characters that appear in Paws of Memories are introduced and explained below. As they are important characters in the game, they all have a dark border to make them stand out against the background. In addition, each characters animations are shown.
-Cat – Playable Character (24 x 24 pixel)
+
+## Cat – Playable Character (24 x 24 pixel)
 The cat is one of focal points of the story and thus forms one of the most important characters. For this reason, it has a relatively simple appearance to easily catch the eye of the player. It is strong in character, yet looks cute, which is why it has a large, round head and two dots on her forehead that look like drawn-together eyebrows. The blue fur on its tail shows that it is a supernatural creature, as blue has a mystical character that rarely occurs in nature. As the cat can be found in both, puzzle- and storyrooms, it is the only character that has spritesheets for the side-view (left) as well as the top-down perspective (right).
   
 The cats main mechanics are moving and digging, it can however also take damage and die. If the player doesn’t interact with the game for a set amount of time, the idle animation will start to play, to make the character look more lively and real. Each animation is determined by the direction the player/ cat is facing at. 
@@ -55,9 +56,10 @@ Idle (Right):
 Can be split into 3 parts; sitting down (5 frames), laying down (5 frames), sleeping (2 frames)
    
 
-Enemies
+## Enemies
 The enemies are not only an obstacle for the player, but also a visual representation of negative memories that must be avoided. Their appearance is reminiscent of blazing flames that burn anyone who dares to come near them. Because of Paws of Memories being a puzzle game, it was avoided to make the enemies look too scary by giving them creepy features or by making them look absurd - That’s why they both have round features. However, don’t be mistaken! The sharp and pointy edges communicate clearly that you should not mess with them. 
-Red Spirit – Negative Memory (24 x 24 pixel)
+
+### Red Spirit – Negative Memory (24 x 24 pixel)
 This unamused looking spirit embodies negative memories while making it harder for the player to navigate through the puzzle. While the warm colors might make one think of it as friendly, its facial expression is telling otherwise. Since this enemy can be defeated, it has an additional death animation, showing the spirit passing calmly since the cat made peace with a negative memory.
 Moving (Up, Down, Left, Right): 9 frames per direction
     
@@ -66,17 +68,18 @@ Idle: 9 frames
 Death: 6 frames
  
 
-Purple Spirit – Traumatic Memory (24 x 24 Pixel)
+### Purple Spirit – Traumatic Memory (24 x 24 Pixel)
 This enemytype is like the more feisy, older brother of the red spirit. It encapulates traumatic memories, thus not being able to be beaten. The purple flames indicate a flame that’s hotter than its red partner, making him look more dangerous. In comparison to the red spirit, this one also has a more grumpy-looking facial expression as well as a  bigger sprite overall.
 Moving (Up, Down, Left, Right): 9 Frames per direction
     
 Idle: 9 Frames
  
 
-Grandmother – NPC 
+## Grandmother – NPC 
 Besides the cat, the grandmother is the second important character around whom the story revolves. As she is an person of trust for the cat, it was important to give her a kind and friendly appearance. Besides facial expressions, attention was paid to give her more round features and warm colours. For a better recognizability, she was also given some details, such as the birthmark on the left side of her face or the jewellery she once got as a adult and wears even as she is getting old.
 Since the player accompanies the grandmother in her last memories, we see her in different stages of her life. Because each one of those versions of the grandmother is interactable with, they all have a fullbody sprite (24 x 24 pixel) as well as a closeup- shot (72 x 72 pixel) for the dialogue, as this shot conveys more intimacy.
-Grandmother
+
+### Grandmother
 An old, frail and sick lady who has experienced a lot in her life and has many stories to tell. Her life is visible in her wrinkles, her wisdom in her facial expression and her age in her hair. Due to her eyes being always closed, she has no separate blinking animation to once more show her old age.
 Sprite + Idle: 2 Frames
 The round belly shows her breathing (as with the adult and the teenager).
@@ -87,7 +90,7 @@ Shows the grandmother raising her arm to give the cat the compass, helping the p
 Closeup Talking: 2 frames
  
 
-Adult
+### Adult
 A self-confident middle-aged lady who is beginning to show her first white hairs. She likes to keep her hair long and wear jewellery, as it makes her look more elegant. Her friendliness shows through her smile and comforting look, and her love for laughter and joy is seen by her forming laugh lines.
 Sprite + Idle: 2 Frames
  
@@ -96,7 +99,7 @@ Closeup Blinking: 2 frames
 Closeup Talking: 2 frames
  
 
-Teenager
+### Teenager
 An adventorous, young child that likes to roam around in the woods. Her youthness is conveyed by her large, blue eyes, red cheeks and short, cheecky hair. Other than that, she has no accessoires on her that could disturb her while playing.
  Sprite + Idle: 2 Frames
  
@@ -106,47 +109,43 @@ Closeup Talking: 2 frames
  
 
 
-Puzzle-items and -objects
+# Puzzle-items and -objects
 During the game, the player encounters many obstacles that have to be overcome and which, together with the collectibles, form the puzzle levels. These objects as well as the animations are shown below.
-Items – Collectibles
-Polaroid (24 x 24 Pixel)
+
+## Polaroid (24 x 24 Pixel)- Collectible
 Since Paws of Memories is about reminiscing about old and meaningful memories one last time, they are symbolized by a warm colored, faded Polaroid-photo. To make it look more dynamic, the photo is shown at a slight angle. 
 Shine: 7 Frames
 Shows the Polaroid with a shine-effect. This way, it is easier to catch the eye of the player while also making it look more valuable.
  
-
-Objects
-Wall (24 x 24 Pixel each)
+## Wall (24 x 24 Pixel each)
 Since the wall is indestructible, it is represented with large bricks. This also ensures that the screen is easier to read for the player because there is less detail. There are two different versions of the wall for greater variety, as well as a door through which the player passes to reach the next level. As a color, a cool toned purple was chosen as the walls shouldn’t stand out too much from the background, while also having a calming, yet mysterious effect. The round, warm door looks inviting and stands out from the cooler walls.
    
 Door opens: 3 Frames
 Showing the door opening once the player reached it and interacted with it.
  
 
-Fog (Adjustable Size)
+## Fog (Adjustable Size)
 The fog acts similarly to a wall, but the player can walk through it, which explains the same color association with cool lilac. It has been given a light, fluffy appearance with round elements to make it look softer. Depending on the area, the fog changes its appearance to look more coherent. 
 Disappearing: 3 Frames
 Showing the fog-tile disappearing once the player walked on it. Animation has been kept short to not hinder the player while playing.
  
 
-Bubble- Boulder (24 x 24 Pixel) 
+## Bubble- Boulder (24 x 24 Pixel) 
 The bubbles represent one of the two core mechanics. Since they have four different predetermined directions in which they can fall, one color was chosen for each direction (which can also be found on the compass). That way, puzzle solving is more foreseeable which makes it less frustrating and more fun. Blue equals west, red equals north, yellow equals eats and pink equals south. Other than the color, the direction of fall is also indicated by the placement of the reflections on the bubble, to make it more intuitive.
     
 Falling (Down, Right, Up, Left): 5 Frames per direction
 Shows the bubble falling, which causes it to get squashed. 
      
 
-Jelly (Base: 24 x 72 / 72 x 24 Pixel, Adjustable Size)
+## Jelly (Base: 24 x 72 / 72 x 24 Pixel, Adjustable Size)
 The jellies form the second core mechanic alongside the boulders. They can be controlled by the player so that the path is free for them to walk on. This asset consists of three base-tiles, however, you can make them longer/shorter at will by extending/leaving out the tile in the middle. Like with the boulder, the direction in which they can be slid is hinted at by the color.
 
 
 Sliding (Left, Right, Up, Down): 5 Frames per direction
 Shows the jelly moving after the player slid them, which causes it to squash and stretch.
   
-  
 
-
-Logo (195 x 107 Pixel)
+# Logo (195 x 107 Pixel)
 As the logo represents the game, it was important that it was in line with the vision of the game. The name suggests that it is about an animal associated with memories. To make it look mystical, a serif font was chosen as the base (Fontleroy Brown), which was slightly altered to be more in tune with the character of the game. The shifted words in combination with the color transition make the logo look more dynamic. The border helps it standing out from the background and the stars as well as the purple colors are a direct reference to the starry background in the puzzle levels and the overall dreamy theme of Paws of Memories.
  
 Shine: 9 Frames

@@ -109,7 +109,10 @@ An adventorous, young child that likes to roam around in the woods. Her youthnes
 Closeup Blinking: 2 frames
  
 Closeup Talking: 2 frames
- 
+
+
+***
+
 
 
 # 3. Puzzle-items and -objects
@@ -147,6 +150,8 @@ The jellies form the second core mechanic alongside the boulders. They can be co
 Sliding (Left, Right, Up, Down): 5 Frames per direction
 Shows the jelly moving after the player slid them, which causes it to squash and stretch.
   
+
+***
 
 # 4. Logo (195 x 107 Pixel)
 As the logo represents the game, it was important that it was in line with the vision of the game. The name suggests that it is about an animal associated with memories. To make it look mystical, a serif font was chosen as the base (Fontleroy Brown), which was slightly altered to be more in tune with the character of the game. The shifted words in combination with the color transition make the logo look more dynamic. The border helps it standing out from the background and the stars as well as the purple colors are a direct reference to the starry background in the puzzle levels and the overall dreamy theme of Paws of Memories.

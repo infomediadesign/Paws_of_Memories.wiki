@@ -117,7 +117,7 @@ A self-confident middle-aged lady who is beginning to show her first white hairs
 **Sprite + Idle:** 2 Frames
  
 **Closeup Blinking:** 2 frames
-** **
+
 **Closeup Talking:** 2 frames
  
 
@@ -154,7 +154,7 @@ Showing the door opening once the player reached it and interacted with it.
 ## 3.3 Fog (Adjustable Size)
 The fog acts similarly to a wall, but the player can walk through it, which explains the same color association with cool lilac. It has been given a light, fluffy appearance with round elements to make it look softer. Depending on the area, the fog changes its appearance to look more coherent. 
 
-**Disappearing: **3 Frames
+**Disappearing:** 3 Frames
 Showing the fog-tile disappearing once the player walked on it. Animation has been kept short to not hinder the player while playing.
  
 

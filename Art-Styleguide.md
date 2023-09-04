@@ -1,8 +1,8 @@
 # 1. Finding a Style
-Due to Paws of Memories being a puzzle/ comfort game, the style is kept simple and cute to enhance the comforting character. Yet, the optics are kept semi-naturalistic rather than cartoony, exaggerated or humoresque, since the game deals with more serious topics such as the passing of a loved one. In addition, a sharp-edged design language is avoided to make the appearance more friendly and inviting.
+Due to _Paws of Memories_ being a puzzle/ comfort game, the style is kept simple and cute to enhance the comforting character. Yet, the optics are kept semi-naturalistic rather than cartoony, exaggerated or humoresque, since the game deals with more serious topics such as the passing of a loved one. In addition, a sharp-edged design language is avoided to make the appearance more friendly and inviting.
 
 Moodboard/ Inspiration:
-Inspiration throughout the creative process was strongly taken from the games Stardew Valley and Boulder Dash as well as other pastel pixelart.
+Inspiration throughout the creative process was strongly taken from the games _Stardew Valley_ and _Boulder Dash_ as well as other pastel pixelart.
   
 
 
@@ -15,7 +15,7 @@ The same comforting effect can be said about the color palette, which is kept wa
   
 
 ## 1.2 Tilesize and Level of Detail
-Thanks to the nature of pixel games, too much detail is hardly possible without making the game look clustered or difficult to look at. In Paws of Memories one tile has the size of 24 x 24 pixels, which allows a good balance between the more simplistic 16 x 16 and the more detailed 32 x 32 tilesize, regarding the level of detail. This size is binding to the size of characters as well as objects, that way there are no assets differentiating in pixel size, which would make the game look inconsistent. The screen size is 270 x 480 pixels in total, leaving enough space for story telling through pixelated art. 
+Thanks to the nature of pixel games, too much detail is hardly possible without making the game look clustered or difficult to look at. In _Paws of Memories_ one tile has the size of 24 x 24 pixels, which allows a good balance between the more simplistic 16 x 16 and the more detailed 32 x 32 tilesize, regarding the level of detail. This size is binding to the size of characters as well as objects, that way there are no assets differentiating in pixel size, which would make the game look inconsistent. The screen size is 270 x 480 pixels in total, leaving enough space for story telling through pixelated art. 
 Perspective
 The game has a top-down perspective as well as a side-view perspective, both of which have different functions. The top-down perspective is mainly used in levels/rooms that are exclusively for narration, to make the environment look more dynamic. Puzzle levels, on the other hand, are in side-cut perspective to minimize confusion that could arise from foreshortening. In this regard, the game was heavily inspired by Boulder Dash.
 
@@ -24,7 +24,7 @@ The game has a top-down perspective as well as a side-view perspective, both of 
   
 
 # 2. Characters
-The various characters that appear in Paws of Memories are introduced and explained below. As they are important characters in the game, they all have a dark border to make them stand out against the background. In addition, each characters animations are shown.
+The various characters that appear in _Paws of Memories_ are introduced and explained below. As they are important characters in the game, they all have a dark border to make them stand out against the background. In addition, each characters animations are shown.
 
 ## 2.1 Cat – Playable Character (24 x 24 pixel)
 The cat is one of focal points of the story and thus forms one of the most important characters. For this reason, it has a relatively simple appearance to easily catch the eye of the player. It is strong in character, yet looks cute, which is why it has a large, round head and two dots on her forehead that look like drawn-together eyebrows. The blue fur on its tail shows that it is a supernatural creature, as blue has a mystical character that rarely occurs in nature. As the cat can be found in both, puzzle- and storyrooms, it is the only character that has spritesheets for the side-view (left) as well as the top-down perspective (right).

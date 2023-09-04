@@ -9,6 +9,11 @@ Inspiration throughout the creative process was strongly taken from the games _S
 
 ## 1.1 Colorpalette 
 The same comforting effect can be said about the color palette, which is kept warm, excluding colors such as grey, blue, or even white and black. Not only is this more soothing for the eyes, but it also helps the player feel more comfortable, which is what the game aims for. This is also accompanied by the usage of less saturated colors.
+
+![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/4aac5121-f078-4711-82c8-3e9df147edc6)
+![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/d39f7b88-ddc9-48fe-937a-f6ead5923bea)
+
+
   
 
 ## 1.2 Tilesize and Level of Detail

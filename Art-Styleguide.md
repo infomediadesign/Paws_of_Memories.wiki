@@ -169,7 +169,7 @@ Shows the bubble falling, which causes it to get squashed.
 The jellies form the second core mechanic alongside the boulders. They can be controlled by the player so that the path is free for them to walk on. This asset consists of three base-tiles, however, you can make them longer/shorter at will by extending/leaving out the tile in the middle. Like with the boulder, the direction in which they can be slid is hinted at by the color.
 
 
-**Sliding **(Left, Right, Up, Down): 5 Frames per direction
+**Sliding** (Left, Right, Up, Down): 5 Frames per direction
 Shows the jelly moving after the player slid them, which causes it to squash and stretch.
   
 

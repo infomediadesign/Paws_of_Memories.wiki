@@ -258,6 +258,10 @@ Shows the jelly moving after the player slid them, which causes it to squash and
 
 ![hub](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/69a128e2-a14a-429c-99a9-559dd4ab5aab)
 
+**Assets:** Door and unlit signs
+
+![Assets](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/fd1899b4-86fc-4340-b4ef-6e2178c0154a)
+
 **Open Gallery: 54 x 46 Pixel** (7 Frames)
 
 ![gallery tiny](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/f084981f-3081-49d0-ba10-369d8489d433)

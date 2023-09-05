@@ -1,3 +1,7 @@
+
+![headbanner](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/65251187-05c0-4966-b54a-9283f8027963)
+
+
 # 1. Finding a Style
 Due to _Paws of Memories_ being a puzzle/ comfort game, the style is kept simple and cute to enhance the comforting character. Yet, the optics are kept semi-naturalistic rather than cartoony, exaggerated or humoresque, since the game deals with more serious topics such as the passing of a loved one. In addition, a sharp-edged design language is avoided to make the appearance more friendly and inviting.
 
@@ -96,11 +100,16 @@ This unamused looking spirit embodies negative memories while making it harder f
 
 
 **Moving** (Up, Down, Left, Right): 9 frames per direction
-    
+  
+![move](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/ddf72c58-50e4-4cf2-8929-3dadaec87473)
+  
 **Idle:** 9 frames
  
+![idle](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/9cb34ad8-3e5a-4260-bf32-90cefdae3e7a)
+
 **Death:** 6 frames
  
+![death](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/3df3ac35-af9f-4d48-94bd-2b88167582d0)
 
 ### Purple Spirit – Traumatic Memory (24 x 24 Pixel)
 This enemytype is like the more feisy, older brother of the red spirit. It encapulates traumatic memories, thus not being able to be beaten. The purple flames indicate a flame that’s hotter than its red partner, making him look more dangerous. In comparison to the red spirit, this one also has a more grumpy-looking facial expression as well as a  bigger sprite overall.
@@ -108,11 +117,13 @@ This enemytype is like the more feisy, older brother of the red spirit. It encap
 ![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/01cbcea6-6a42-45e9-80cb-3065ea9dcc64)
 
 
-
 **Moving** (Up, Down, Left, Right): 9 Frames per direction
-    
+  
+![move](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/dda9346b-bec3-4ef8-ab5e-ceed6ddd85b1)
+  
 **Idle:** 9 Frames
  
+![idle](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/ac8c9a01-8b00-41e6-9fc8-2c24c13928c2)
 
 ## 2.3 Grandmother – NPC 
 Besides the cat, the grandmother is the second important character around whom the story revolves. As she is an person of trust for the cat, it was important to give her a kind and friendly appearance. Besides facial expressions, attention was paid to give her more round features and warm colours. For a better recognizability, she was also given some details, such as the birthmark on the left side of her face or the jewellery she once got as a adult and wears even as she is getting old.
@@ -120,12 +131,18 @@ Since the player accompanies the grandmother in her last memories, we see her in
 
 ### Grandmother
 An old, frail and sick lady who has experienced a lot in her life and has many stories to tell. Her life is visible in her wrinkles, her wisdom in her facial expression and her age in her hair. Due to her eyes being always closed, she has no separate blinking animation to once more show her old age.
-Sprite + Idle: 2 Frames
+
+**Sprite + Idle:** 2 Frames
+
 The round belly shows her breathing (as with the adult and the teenager).
+
+![idle sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/87f4aa30-8d6d-4fc1-8cb9-1b74d10daf52)
  
 **Giving Compass:** 12 Frames
 Shows the grandmother raising her arm to give the cat the compass, helping the player to navigate through the puzzle
  
+![giving compass](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/ef5e9bf5-77eb-4ba1-913b-bf2a7f902adb)
+
 **Closeup Talking:** 2 frames
  
 
@@ -133,6 +150,8 @@ Shows the grandmother raising her arm to give the cat the compass, helping the p
 A self-confident middle-aged lady who is beginning to show her first white hairs. She likes to keep her hair long and wear jewellery, as it makes her look more elegant. Her friendliness shows through her smile and comforting look, and her love for laughter and joy is seen by her forming laugh lines.
 
 **Sprite + Idle:** 2 Frames
+
+![idle sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/4282c79f-e866-4bee-ba01-3c86c4788cab)
  
 **Closeup Blinking:** 2 frames
 
@@ -144,6 +163,8 @@ An adventorous, young child that likes to roam around in the woods. Her youthnes
 
 **Sprite + Idle:** 2 Frames
  
+![idle sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/6ca1d955-49a0-414f-9c90-8b284b340fe0)
+
 **Closeup Blinking:** 2 frames
  
 **Closeup Talking:** 2 frames

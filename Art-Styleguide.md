@@ -204,7 +204,10 @@ Shows the Polaroid with a shine-effect. This way, it is easier to catch the eye 
 
 ## 3.2 Wall (24 x 24 Pixel each)
 Since the wall is indestructible, it is represented with large bricks. This also ensures that the screen is easier to read for the player because there is less detail. There are two different versions of the wall for greater variety, as well as a door through which the player passes to reach the next level. As a color, a cool toned purple was chosen as the walls shouldn’t stand out too much from the background, while also having a calming, yet mysterious effect. The round, warm door looks inviting and stands out from the cooler walls.
-   
+  
+![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/fc639807-1755-472b-a8ec-fee9d160de6d)
+
+ 
 **Door opens:** 3 Frames
 
 Showing the door opening once the player reached it and interacted with it.

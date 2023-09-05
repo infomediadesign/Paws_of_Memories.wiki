@@ -33,8 +33,7 @@ The various characters that appear in _Paws of Memories_ are introduced and expl
 ## 2.1 Cat – Playable Character (24 x 24 pixel)
 The cat is one of focal points of the story and thus forms one of the most important characters. For this reason, it has a relatively simple appearance to easily catch the eye of the player. It is strong in character, yet looks cute, which is why it has a large, round head and two dots on her forehead that look like drawn-together eyebrows. The blue fur on its tail shows that it is a supernatural creature, as blue has a mystical character that rarely occurs in nature. As the cat can be found in both, puzzle- and storyrooms, it is the only character that has spritesheets for the side-view (left) as well as the top-down perspective (right).
 
-![Template](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/627b8beb-7763-4843-a010-d5c868448e87)
-![Paws_Of_Memories_Vorlage_Katze](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/092faa33-9723-4a72-832b-376d93555190)
+![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/2d57be2b-fd8c-480b-8408-a11f3648d5d1)
 
 
   

@@ -95,6 +95,9 @@ The enemies are not only an obstacle for the player, but also a visual represent
 ### Red Spirit – Negative Memory (24 x 24 pixel)
 This unamused looking spirit embodies negative memories while making it harder for the player to navigate through the puzzle. While the warm colors might make one think of it as friendly, its facial expression is telling otherwise. Since this enemy can be defeated, it has an additional death animation, showing the spirit passing calmly since the cat made peace with a negative memory.
 
+![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/524f21f0-ed1f-462c-8f5e-cdd94748e5ad)
+
+
 **Moving** (Up, Down, Left, Right): 9 frames per direction
     
 **Idle:** 9 frames
@@ -104,6 +107,9 @@ This unamused looking spirit embodies negative memories while making it harder f
 
 ### Purple Spirit – Traumatic Memory (24 x 24 Pixel)
 This enemytype is like the more feisy, older brother of the red spirit. It encapulates traumatic memories, thus not being able to be beaten. The purple flames indicate a flame that’s hotter than its red partner, making him look more dangerous. In comparison to the red spirit, this one also has a more grumpy-looking facial expression as well as a  bigger sprite overall.
+
+![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/5c6de2c0-194f-4f11-a739-095e57620dbd)
+
 
 **Moving** (Up, Down, Left, Right): 9 Frames per direction
     

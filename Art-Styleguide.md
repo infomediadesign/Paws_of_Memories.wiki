@@ -329,11 +329,11 @@ Shows the jelly moving after the player slid them, which causes it to squash and
 
 ### Turning Pages (16 Frames)
 
-**Baseanimation: Turning Page Forward**
+**Animation Base: Turning Page Forward**
 
 ![Pageturn_forward_blank](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/4c32d4f2-1749-4053-ae72-5df318eb39d0)
 
-**Baseanimation: Turning Page Backward**
+**Animation Base: Turning Page Backward**
 
 ![Pageturn_backward_blank](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/66d5a8c7-518c-4ec8-9f00-e7d67dbc1366)
 

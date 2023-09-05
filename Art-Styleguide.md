@@ -95,7 +95,7 @@ Can be split into 3 parts; sitting down (5 frames), laying down (5 frames), slee
    
 
 ## 2.2 Enemies
-The enemies are not only an obstacle for the player, but also a visual representation of negative memories that must be avoided. Their appearance is reminiscent of blazing flames that burn anyone who dares to come near them. Because of Paws of Memories being a puzzle game, it was avoided to make the enemies look too scary by giving them creepy features or by making them look absurd - That’s why they both have round features. However, don’t be mistaken! The sharp and pointy edges communicate clearly that you should not mess with them. 
+The enemies are not only an obstacle for the player, but also a visual representation of negative memories that must be avoided. Their appearance is reminiscent of blazing flames that burn anyone who dares to come near them. Because of Paws of Memories being a puzzle game, it was avoided to make the enemies look too scary by giving them creepy features or by making them look absurd - That’s why they both have round features. However, don’t be mistaken! The sharp and pointy edges communicate clearly that you should not mess with them. Also, in comparison to other characters/ objects, these foes have a dark red outline, rather than a purple one, to easier identify them as a thread. 
 
 ### Orange Spirit – Negative Memory (24 x 24 pixel)
 This unamused looking spirit embodies negative memories while making it harder for the player to navigate through the puzzle. While the warm colors might make one think of it as friendly, its facial expression is telling otherwise. Since this enemy can be defeated, it has an additional death animation, showing the spirit passing calmly since the cat made peace with a negative memory.

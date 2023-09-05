@@ -254,51 +254,78 @@ Shows the jelly moving after the player slid them, which causes it to squash and
 
 # 4. Backgrounds and Scenes
 ## 4.1 Backgrounds
-### Hub
+### Hub (270 x 480 Pixel)
 
 ![hub1](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/3bedc9cd-9e20-471e-9512-03817e513602)
 
-### Room- Grandmother
+### Room- Grandmother (169 x 209 Pixel)
 
-![raum1](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/54cff086-ceed-47d8-9feb-c5294671dd7d)
+![room 1](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/e755685b-887a-437a-a14a-bc717386d0cf)
 
-### Room- Adult
 
-![erwachsen_raum](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/3b554fd9-4a6c-46e0-88e3-773e6376d959)
+### Room- Adult (185 x 209 Pixel)
 
-### Room- Teenager
+![room 2](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/59622a92-0edb-46f2-8a78-de82ec2857be)
 
-![kinderraum](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/314f9966-179f-4b62-acf2-87016db74b8f)
 
-### Puzzle-Levels
+### Room- Teenager (169 x 209 Pixel)
+
+![room 3](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/f2aa03a6-7a7d-4085-9ba5-0288db28bdee)
+
+
+### Puzzle-Levels (270 x 480 Pixel)
+
+![Background](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/24aba20d-bc42-4ba0-9855-8ecb1601ad45)
 
 
 ## 4.2 Scenes
 ### Start screen
 
-**Idle:**
+**Idle:** (60 Frames)
+
+![Start_Screen_black_background](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/65e1f152-49b9-420a-a5f5-d2d3faca2c51)
 
 
+**Switch:** (25 Frames)
 
-**Switch:**
+![Start_Screen_switch_animation](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/a163638f-db77-4044-9602-c38d8d15ba9d)
 
 
 ### Level Transfer: (52 Frames)
-![Sprite-0001](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/0f35100d-2bdf-459e-9f57-f64fa66d3a93)
+
 ![Sprite-0001](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/3d99bf16-45f4-4480-ab3e-9604b8a677b2)
 
 
 
-### Collecting a Polaroid
+### Collecting a Polaroid (36 Frames)
 
 **Memory 1- Grandmother**
 
+![Erinnerung1](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/ddb926c4-913b-402c-84cd-2feea07530e1)
+
 **Memory 2- Adult**
+
+![Erinnerung2](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/7a5d17b9-2337-4d31-af30-d32748435671)
 
 **Memory 3- Teenager**
 
-### Opening Gallery
-### Turning Pages
+![Erinnerung3BuchOffen](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/489f629e-c377-4d12-8d5b-80cdbce8db7d)
+
+### Opening Gallery (16 Frames)
+
+![Sprite-0001](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/8d8c1948-0629-46dc-9a8c-e63fef63750a)
+
+### Turning Pages (16 Frames)
+
+**Baseanimation: Turning Page Forward**
+
+![Pageturn_forward_blank](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/4c32d4f2-1749-4053-ae72-5df318eb39d0)
+
+**Baseanimation: Turning Page Backward**
+
+![Pageturn_backward_blank](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/66d5a8c7-518c-4ec8-9f00-e7d67dbc1366)
+
+
 ### Intro
 ### Outro
 

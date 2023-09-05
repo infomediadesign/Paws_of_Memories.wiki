@@ -314,14 +314,18 @@ Shows the jelly moving after the player slid them, which causes it to squash and
 **Memory 1- Grandmother**
 
 ![Erinnerung1](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/ddb926c4-913b-402c-84cd-2feea07530e1)
+![Erinnerung1](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/aa53bafb-d0bd-45b8-bac4-435c1d70b785)
 
 **Memory 2- Adult**
 
 ![Erinnerung2](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/7a5d17b9-2337-4d31-af30-d32748435671)
+![Erinnerung2](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/6a6346b7-df16-4406-bb45-af87e1f7f6f0)
 
 **Memory 3- Teenager**
 
 ![Erinnerung3BuchOffen](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/489f629e-c377-4d12-8d5b-80cdbce8db7d)
+![Erinnerung3](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/1c050e71-49ff-4b47-9bf8-d5df19605291)
+
 
 ### Opening Gallery (16 Frames)
 
@@ -387,6 +391,10 @@ Shows a shine-effect to make the logo look more interesting during the start-scr
 ***
 
  # 8. Art Pipeline
+
+![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/a2df766a-e4b0-4aa9-b752-9858e8fddbf1)
+
+
 
 ***
 

@@ -280,8 +280,14 @@ Shows the jelly moving after the player slid them, which causes it to squash and
 # 6. Logo (195 x 107 Pixel)
 As the logo represents the game, it was important that it was in line with the vision of the game. The name suggests that it is about an animal associated with memories. To make it look mystical, a serif font was chosen as the base (Fontleroy Brown), which was slightly altered to be more in tune with the character of the game. The shifted words in combination with the color transition make the logo look more dynamic. The border helps it standing out from the background and the stars as well as the purple colors are a direct reference to the starry background in the puzzle levels and the overall dreamy theme of _Paws of Memories_.
  
+![sprite ee](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/8dd3e563-c2a8-4953-9de6-c6cc3d73d350)
+
+
 **Shine:** 9 Frames
 Shows a shine-effect to make the logo look more interesting during the start-screen. This effect is also a reference to the Polaroids.
+
+![shine](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/da3ed337-bb19-47f1-b46e-f6ae04eb9cd6)
+
 
 ***
 

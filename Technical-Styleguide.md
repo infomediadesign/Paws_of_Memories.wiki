@@ -1,7 +1,7 @@
 Technical Styleguide incoming...
 ## Art Toolchain and Dataformats
 - Game Art and Animation are to be done with ASEPRITE.
-- Dataformats for Assets are SPRITESHEETS.
+- Dataformats for Assets are PNG
 - Dataformats for TileSets are PNG
 - Datafromats for TiledLevels are TMJ
 

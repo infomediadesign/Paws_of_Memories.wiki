@@ -56,10 +56,15 @@ Shows the cat making a digging-movement with its front paw
     
 **Idle** (Left):
 Can be split into 6 parts in the following order; Sitting down (5 frames), wagging tail (8 frames), lift paw (4 frames), lick paw (2 frames), lower paw (4 frames), laying down (5 frames), sleepin (2 frames) 
-       
+
+![idle left](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/120e5960-07e6-4c90-b9dd-324edfb5fa89)
+      
 **Idle** (Right):
 Can be split into 6 parts in the following order; Sitting down (5 frames), wagging tail (8 frames), lift paw (4 frames), lick paw (2 frames), lower paw (4 frames), laying down (5 frames), sleepin (2 frames) 
-       
+    
+![idle right](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/1f67a11a-5bc1-4354-a219-d2451dc6d026)
+   
+
 **Damage Taken** (Up, Down, Left, Right): 5 frames per direction
 
 Shows the cat being startled. The red color indicates that the cat took a hit.
@@ -144,18 +149,24 @@ Shows the grandmother raising her arm to give the cat the compass, helping the p
 
 **Closeup Talking:** 2 frames
  
+![CloseupTalking_Colorful](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/1d18c6f0-8bfe-407a-b3b0-2f9054d38d09)
 
 ### Adult
 A self-confident middle-aged lady who is beginning to show her first white hairs. She likes to keep her hair long and wear jewellery, as it makes her look more elegant. Her friendliness shows through her smile and comforting look, and her love for laughter and joy is seen by her forming laugh lines.
 
 **Sprite + Idle:** 2 Frames
 
-![idle sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/4282c79f-e866-4bee-ba01-3c86c4788cab)
+![idle sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/de00800f-45f3-4b7c-a45c-4ebbf956c97d)
+
  
 **Closeup Blinking:** 2 frames
 
+![Blinking_Colorful](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/b09b4453-9ad9-4242-a85b-e276772591da)
+
+
 **Closeup Talking:** 2 frames
  
+![CloseupTalking_Colorful](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/11a2f5e6-3c0c-433c-b77f-88ce5cc1888b)
 
 ### Teenager
 An adventorous, young child that likes to roam around in the woods. Her youthness is conveyed by her large, blue eyes, red cheeks and short, cheecky hair. Other than that, she has no accessoires on her that could disturb her while playing.
@@ -166,7 +177,11 @@ An adventorous, young child that likes to roam around in the woods. Her youthnes
 
 **Closeup Blinking:** 2 frames
  
+![Blinking_Colorful](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/1041943d-558f-46b6-9511-77561dc748da)
+
 **Closeup Talking:** 2 frames
+
+![CloseupTalking_Colorful](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/f15141a3-252b-476a-8d38-b804646b5446)
 
 
 ***
@@ -213,9 +228,40 @@ Shows the jelly moving after the player slid them, which causes it to squash and
 
 ***
 
-# 4. Logo (195 x 107 Pixel)
+# 4. Backgrounds and Scenes
+## 4.1 Backgrounds
+### Hub
+### Room 1
+### Room 2
+### Room 3
+### Puzzle-Levels
+
+## 4.2 Scenes
+### Start screen
+### Level Transfer
+### Opening Gallery
+### Turning Pages
+### Collecting a Polaroid
+### Intro
+### Outro
+
+
+***
+
+
+# 5. UI- Design
+
+
+***
+
+
+
+# 6. Logo (195 x 107 Pixel)
 As the logo represents the game, it was important that it was in line with the vision of the game. The name suggests that it is about an animal associated with memories. To make it look mystical, a serif font was chosen as the base (Fontleroy Brown), which was slightly altered to be more in tune with the character of the game. The shifted words in combination with the color transition make the logo look more dynamic. The border helps it standing out from the background and the stars as well as the purple colors are a direct reference to the starry background in the puzzle levels and the overall dreamy theme of _Paws of Memories_.
  
 **Shine:** 9 Frames
 Shows a shine-effect to make the logo look more interesting during the start-screen. This effect is also a reference to the Polaroids.
- 
+
+***
+
+ # 7. Art Pipeline

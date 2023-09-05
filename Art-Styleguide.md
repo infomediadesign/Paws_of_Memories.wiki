@@ -255,15 +255,48 @@ Shows the jelly moving after the player slid them, which causes it to squash and
 # 4. Backgrounds and Scenes
 ## 4.1 Backgrounds
 ### Hub
-### Room 1
-### Room 2
-### Room 3
+
+![hub1](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/3bedc9cd-9e20-471e-9512-03817e513602)
+
+### Room- Grandmother
+
+![raum1](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/54cff086-ceed-47d8-9feb-c5294671dd7d)
+
+### Room- Adult
+
+![erwachsen_raum](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/3b554fd9-4a6c-46e0-88e3-773e6376d959)
+
+### Room- Teenager
+
+![kinderraum](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/314f9966-179f-4b62-acf2-87016db74b8f)
+
 ### Puzzle-Levels
+
 
 ## 4.2 Scenes
 ### Start screen
-### Level Transfer
+
+**Idle:**
+
+
+
+**Switch:**
+
+
+### Level Transfer: (52 Frames)
+![Sprite-0001](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/0f35100d-2bdf-459e-9f57-f64fa66d3a93)
+![Sprite-0001](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/3d99bf16-45f4-4480-ab3e-9604b8a677b2)
+
+
+
 ### Collecting a Polaroid
+
+**Memory 1- Grandmother**
+
+**Memory 2- Adult**
+
+**Memory 3- Teenager**
+
 ### Opening Gallery
 ### Turning Pages
 ### Intro

@@ -194,37 +194,58 @@ During the game, the player encounters many obstacles that have to be overcome a
 ## 3.1 Polaroid (24 x 24 Pixel)- Collectible
 Since _Paws of Memories_ is about reminiscing about old and meaningful memories one last time, they are symbolized by a warm colored, faded Polaroid-photo. To make it look more dynamic, the photo is shown at a slight angle. 
 
+![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/842d7b91-b117-4c79-a3be-da36406fbec0)
+
 **Shine:** 7 Frames
+
 Shows the Polaroid with a shine-effect. This way, it is easier to catch the eye of the player while also making it look more valuable.
- 
+
+![shinyyy](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/4014edb6-9ff8-4116-a629-80eab5f7b790)
+
 ## 3.2 Wall (24 x 24 Pixel each)
 Since the wall is indestructible, it is represented with large bricks. This also ensures that the screen is easier to read for the player because there is less detail. There are two different versions of the wall for greater variety, as well as a door through which the player passes to reach the next level. As a color, a cool toned purple was chosen as the walls shouldn’t stand out too much from the background, while also having a calming, yet mysterious effect. The round, warm door looks inviting and stands out from the cooler walls.
    
 **Door opens:** 3 Frames
+
 Showing the door opening once the player reached it and interacted with it.
  
+![door opening](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/dd191ff5-6e93-405f-a373-eb02682681a2)
 
 ## 3.3 Fog (Adjustable Size)
 The fog acts similarly to a wall, but the player can walk through it, which explains the same color association with cool lilac. It has been given a light, fluffy appearance with round elements to make it look softer. Depending on the area, the fog changes its appearance to look more coherent. 
 
+![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/fcc0777b-5e25-4631-9f49-2ebeba3f9cf3)
+
 **Disappearing:** 3 Frames
+
 Showing the fog-tile disappearing once the player walked on it. Animation has been kept short to not hinder the player while playing.
  
+![byebye](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/2639cc78-65bd-4039-92d0-df0e5f51f549)
+
 
 ## 3.4 Bubble- Boulder (24 x 24 Pixel) 
 The bubbles represent one of the two core mechanics. Since they have four different predetermined directions in which they can fall, one color was chosen for each direction (which can also be found on the compass). That way, puzzle solving is more foreseeable which makes it less frustrating and more fun. Blue equals west, red equals north, yellow equals eats and pink equals south. Other than the color, the direction of fall is also indicated by the placement of the reflections on the bubble, to make it more intuitive.
-    
+
+![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/3569260c-856f-4454-84cf-864510f43e4e)
+
 **Falling** (Down, Right, Up, Left): 5 Frames per direction
+
 Shows the bubble falling, which causes it to get squashed. 
-     
+   
+![falling](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/475b2f43-56e9-4ffe-a734-579391626400)
+  
 
 ## 3.4 Jelly (Base: 24 x 72 / 72 x 24 Pixel, Adjustable Size)
 The jellies form the second core mechanic alongside the boulders. They can be controlled by the player so that the path is free for them to walk on. This asset consists of three base-tiles, however, you can make them longer/shorter at will by extending/leaving out the tile in the middle. Like with the boulder, the direction in which they can be slid is hinted at by the color.
 
+![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/9edc396c-28f1-46fc-808f-af94f2963d1e)
 
 **Sliding** (Left, Right, Up, Down): 5 Frames per direction
+
 Shows the jelly moving after the player slid them, which causes it to squash and stretch.
   
+![sliding](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/5fa255b9-bc80-4547-915d-e7b139fc6555)
+
 
 ***
 

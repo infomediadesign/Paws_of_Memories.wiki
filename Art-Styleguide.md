@@ -377,6 +377,12 @@ Shows a shine-effect to make the logo look more interesting during the start-scr
 
 ![Poster_done](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/e4cec289-187b-49bd-8e06-95109d51d291)
 
+## Art Bible
+
+(Please note that the Art Bible is not up do date, in German and contains content that is outdated and/ or not in the game)
+
+[Paws_Of_Memories_Art_Bible.pdf](https://github.com/infomediadesign/Paws_of_Memories/files/12528784/Paws_Of_Memories_Art_Bible.pdf)
+
 
 ***
 

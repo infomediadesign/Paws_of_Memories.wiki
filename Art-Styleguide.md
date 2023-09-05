@@ -263,9 +263,9 @@ Shows the jelly moving after the player slid them, which causes it to squash and
 ## 4.2 Scenes
 ### Start screen
 ### Level Transfer
+### Collecting a Polaroid
 ### Opening Gallery
 ### Turning Pages
-### Collecting a Polaroid
 ### Intro
 ### Outro
 

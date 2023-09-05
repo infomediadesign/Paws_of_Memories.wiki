@@ -2,6 +2,7 @@
 Due to _Paws of Memories_ being a puzzle/ comfort game, the style is kept simple and cute to enhance the comforting character. Yet, the optics are kept semi-naturalistic rather than cartoony, exaggerated or humoresque, since the game deals with more serious topics such as the passing of a loved one. In addition, a sharp-edged design language is avoided to make the appearance more friendly and inviting.
 
 Moodboard/ Inspiration:
+
 Inspiration throughout the creative process was strongly taken from the games _Stardew Valley_ and _Boulder Dash_ as well as other pastel pixelart.
   
 ![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/a59aa878-02b7-46a5-acfb-fac7ae8060f1)
@@ -46,6 +47,7 @@ The cats main mechanics are moving and digging, it can however also take damage 
 
     
 **Digging** (Up, Down, Left, Right): 9 Frames per direction
+
 Shows the cat making a digging-movement with its front paw
 ![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/b718687b-1317-4129-9d18-109a9b9b4bb7)
 
@@ -57,11 +59,13 @@ Can be split into 6 parts in the following order; Sitting down (5 frames), waggi
 Can be split into 6 parts in the following order; Sitting down (5 frames), wagging tail (8 frames), lift paw (4 frames), lick paw (2 frames), lower paw (4 frames), laying down (5 frames), sleepin (2 frames) 
        
 **Damage Taken** (Up, Down, Left, Right): 5 frames per direction
+
 Shows the cat being startled. The red color indicates that the cat took a hit.
 ![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/549deae6-2043-41be-a938-d46d6ea8d1e5)
 
     
 **Death** (Front, Left, Right): 23 frames for the left and right side, 18 frames for the front side
+
 Shows the cat laying down, turning gold and fading away into tiny particles to indicate that she ceases to exist.
 ![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/7d6b128c-b352-4613-a594-debfaf0c08c0)
 
@@ -70,12 +74,19 @@ Shows the cat laying down, turning gold and fading away into tiny particles to i
 **Top-down:**
 
 **Moving** (Up, Down, Left, Right): 4 frames per direction
+![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/8234852f-cc56-4cf9-baaa-112428555368)
+
     
 **Idle** (Left):
 Can be split into 3 parts; sitting down (5 frames), laying down (5 frames), sleeping (2 frames)
+![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/35206bcc-97d0-4480-aa44-36670edba5d7)
+
+
    
 **Idle** (Right):
 Can be split into 3 parts; sitting down (5 frames), laying down (5 frames), sleeping (2 frames)
+![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/61467f06-023d-451a-abfc-650922473596)
+
    
 
 ## 2.2 Enemies

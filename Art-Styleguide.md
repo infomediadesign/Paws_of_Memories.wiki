@@ -65,13 +65,13 @@ Can be split into 6 parts in the following order; Sitting down (5 frames), waggi
 ![idle right](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/1f67a11a-5bc1-4354-a219-d2451dc6d026)
    
 
-**Damage Taken** (Up, Down, Left, Right): 5 frames per direction
+**Damage Taken** (Up, Down, Left, Right): 5 Frames per direction
 
 Shows the cat being startled. The red color indicates that the cat took a hit.
 ![damage](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/1b55c805-4ac8-44d6-acb8-03b3b2b515c1)
 
     
-**Death** (Front, Left, Right): 23 frames for the left and right side, 18 frames for the front side
+**Death** (Front, Left, Right): 23 Frames for the left and right side, 18 frames for the front side
 
 Shows the cat laying down, turning gold and fading away into tiny particles to indicate that she ceases to exist.
 ![death](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/b7d78967-12c1-46b3-9a75-6801c5dcbfcc)
@@ -79,7 +79,7 @@ Shows the cat laying down, turning gold and fading away into tiny particles to i
 
 **Top-down:**
 
-**Moving** (Up, Down, Left, Right): 4 frames per direction
+**Moving** (Up, Down, Left, Right): 4 Frames per direction
 ![walk](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/df4e4819-c3f8-4fc4-91d4-6ebc873f808d)
 
     
@@ -103,15 +103,15 @@ This unamused looking spirit embodies negative memories while making it harder f
 ![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/234f841a-4073-4f8d-a494-28b5ab28f30a)
 
 
-**Moving** (Up, Down, Left, Right): 9 frames per direction
+**Moving** (Up, Down, Left, Right): 9 Frames per direction
   
 ![move](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/ddf72c58-50e4-4cf2-8929-3dadaec87473)
   
-**Idle:** 9 frames
+**Idle:** 9 Frames
  
 ![idle](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/9cb34ad8-3e5a-4260-bf32-90cefdae3e7a)
 
-**Death:** 6 frames
+**Death:** 6 Frames
  
 ![death](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/3df3ac35-af9f-4d48-94bd-2b88167582d0)
 
@@ -147,7 +147,7 @@ Shows the grandmother raising her arm to give the cat the compass, helping the p
  
 ![giving compass](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/ef5e9bf5-77eb-4ba1-913b-bf2a7f902adb)
 
-**Closeup Talking:** 2 frames
+**Closeup Talking:** 2 Frames
  
 ![CloseupTalking_Colorful](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/1d18c6f0-8bfe-407a-b3b0-2f9054d38d09)
 
@@ -159,12 +159,12 @@ A self-confident middle-aged lady who is beginning to show her first white hairs
 ![idle sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/de00800f-45f3-4b7c-a45c-4ebbf956c97d)
 
  
-**Closeup Blinking:** 2 frames
+**Closeup Blinking:** 2 Frames
 
 ![Blinking_Colorful](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/b09b4453-9ad9-4242-a85b-e276772591da)
 
 
-**Closeup Talking:** 2 frames
+**Closeup Talking:** 2 Frames
  
 ![CloseupTalking_Colorful](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/11a2f5e6-3c0c-433c-b77f-88ce5cc1888b)
 
@@ -175,7 +175,7 @@ An adventorous, young child that likes to roam around in the woods. Her youthnes
  
 ![idle sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/6ca1d955-49a0-414f-9c90-8b284b340fe0)
 
-**Closeup Blinking:** 2 frames
+**Closeup Blinking:** 2 Frames
  
 ![Blinking_Colorful](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/1041943d-558f-46b6-9511-77561dc748da)
 
@@ -258,15 +258,15 @@ Shows the jelly moving after the player slid them, which causes it to squash and
 
 ![hub](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/69a128e2-a14a-429c-99a9-559dd4ab5aab)
 
-**Open Gallery:** (7 Frames)
+**Open Gallery: 54 x 46 Pixel** (7 Frames)
 
 ![gallery tiny](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/f084981f-3081-49d0-ba10-369d8489d433)
 
-**Open Door 1:** (3 Frames)
+**Open Door 1: 150 x 53 Pixel** (3 Frames)
 
 ![door1](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/4d3aeb00-78ff-4a13-95ba-52b23784c40d)
 
-**Open Door 2:** (3 Frames)
+**Open Door 2: 132 x 47 Pixel** (3 Frames)
 
 ![door2](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/eb972162-2c9c-45cf-a829-4f2c5fedd0ad)
 
@@ -290,7 +290,7 @@ Shows the jelly moving after the player slid them, which causes it to squash and
 ![Background](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/24aba20d-bc42-4ba0-9855-8ecb1601ad45)
 
 
-## 4.2 Scenes (270 x 480 pixel)
+## 4.2 Scenes (270 x 480 Pixel)
 ### Start screen
 
 **Idle:** (60 Frames)
@@ -366,13 +366,21 @@ Shows a shine-effect to make the logo look more interesting during the start-scr
 
 ## 6.2 Fonts
 
+![font](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/fc8b59c6-581c-49bf-ade5-3cd257417e98)
+
 
 ***
 
- # 7. Art Pipeline
+# 7. Advertising
+
+## Poster
 
 ***
 
-# 8. Notes
+ # 8. Art Pipeline
+
+***
+
+# Notes
 
 - Almost all graphics shown in this styleguide are upscaled and do not match their true size. The main reason for this is to have a better visual representation.

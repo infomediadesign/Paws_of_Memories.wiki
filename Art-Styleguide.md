@@ -33,17 +33,22 @@ The various characters that appear in _Paws of Memories_ are introduced and expl
 ## 2.1 Cat – Playable Character (24 x 24 pixel)
 The cat is one of focal points of the story and thus forms one of the most important characters. For this reason, it has a relatively simple appearance to easily catch the eye of the player. It is strong in character, yet looks cute, which is why it has a large, round head and two dots on her forehead that look like drawn-together eyebrows. The blue fur on its tail shows that it is a supernatural creature, as blue has a mystical character that rarely occurs in nature. As the cat can be found in both, puzzle- and storyrooms, it is the only character that has spritesheets for the side-view (left) as well as the top-down perspective (right).
 
-![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/2d57be2b-fd8c-480b-8408-a11f3648d5d1)
+![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/22aa626f-488a-4bad-9e2e-8089033f5e20)
 
 
   
 The cats main mechanics are moving and digging, it can however also take damage and die. If the player doesn’t interact with the game for a set amount of time, the idle animation will start to play, to make the character look more lively and real. Each animation is determined by the direction the player/ cat is facing at. 
 
 **Side-View:**
-Moving (Up, Down, Left, Right): 4 Frames per direction
+
+**Moving** (Up, Down, Left, Right): 4 Frames per direction
+![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/4b8e2a64-efd3-486e-bc67-c21079878cd5)
+
     
 **Digging** (Up, Down, Left, Right): 9 Frames per direction
-Shows the cat making a digging-movement with its frotn paw
+Shows the cat making a digging-movement with its front paw
+![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/b718687b-1317-4129-9d18-109a9b9b4bb7)
+
     
 **Idle** (Left):
 Can be split into 6 parts in the following order; Sitting down (5 frames), wagging tail (8 frames), lift paw (4 frames), lick paw (2 frames), lower paw (4 frames), laying down (5 frames), sleepin (2 frames) 
@@ -53,12 +58,17 @@ Can be split into 6 parts in the following order; Sitting down (5 frames), waggi
        
 **Damage Taken** (Up, Down, Left, Right): 5 frames per direction
 Shows the cat being startled. The red color indicates that the cat took a hit.
+![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/549deae6-2043-41be-a938-d46d6ea8d1e5)
+
     
 **Death** (Front, Left, Right): 23 frames for the left and right side, 18 frames for the front side
 Shows the cat laying down, turning gold and fading away into tiny particles to indicate that she ceases to exist.
+![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/7d6b128c-b352-4613-a594-debfaf0c08c0)
+
    
 
 **Top-down:**
+
 **Moving** (Up, Down, Left, Right): 4 frames per direction
     
 **Idle** (Left):

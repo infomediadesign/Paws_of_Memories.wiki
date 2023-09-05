@@ -10,14 +10,8 @@ Inspiration throughout the creative process was strongly taken from the games _S
 ## 1.1 Colorpalette 
 The same comforting effect can be said about the color palette, which is kept warm, excluding colors such as grey, blue, or even white and black. Not only is this more soothing for the eyes, but it also helps the player feel more comfortable, which is what the game aims for. This is also accompanied by the usage of less saturated colors (example below).
 
-
-![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/c83b5b8c-a61a-45a3-958a-f50a08cc1d78)
-![Farbpalette2](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/88b28d6a-c7ce-4634-a569-b63afce43b97)
-
-
-
-
-  
+![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/75ae613e-d7eb-4961-9f74-5ee0f1537343)
+ 
 
 ## 1.2 Tilesize and Level of Detail
 Thanks to the nature of pixel games, too much detail is hardly possible without making the game look clustered or difficult to look at. In _Paws of Memories_ one tile has the size of 24 x 24 pixels, which allows a good balance between the more simplistic 16 x 16 and the more detailed 32 x 32 tilesize, regarding the level of detail. This size is binding to the size of characters as well as objects, that way there are no assets differentiating in pixel size, which would make the game look inconsistent. The screen size is 270 x 480 pixels in total, leaving enough space for story telling through pixelated art. 

@@ -256,7 +256,19 @@ Shows the jelly moving after the player slid them, which causes it to squash and
 ## 4.1 Backgrounds
 ### Hub (270 x 480 Pixel)
 
-![hub1](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/3bedc9cd-9e20-471e-9512-03817e513602)
+![hub](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/69a128e2-a14a-429c-99a9-559dd4ab5aab)
+
+**Open Gallery:** (7 Frames)
+
+![gallery tiny](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/f084981f-3081-49d0-ba10-369d8489d433)
+
+**Open Door 1:** (3 Frames)
+
+![door1](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/4d3aeb00-78ff-4a13-95ba-52b23784c40d)
+
+**Open Door 2:** (3 Frames)
+
+![door2](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/eb972162-2c9c-45cf-a829-4f2c5fedd0ad)
 
 ### Room- Grandmother (169 x 209 Pixel)
 
@@ -339,8 +351,9 @@ Shows the jelly moving after the player slid them, which causes it to squash and
 ***
 
 
-
-# 6. Logo (195 x 107 Pixel)
+# 6. Logo and Fonts
+ 
+## 6.1 Logo (195 x 107 Pixel)
 As the logo represents the game, it was important that it was in line with the vision of the game. The name suggests that it is about an animal associated with memories. To make it look mystical, a serif font was chosen as the base (Fontleroy Brown), which was slightly altered to be more in tune with the character of the game. The shifted words in combination with the color transition make the logo look more dynamic. The border helps it standing out from the background and the stars as well as the purple colors are a direct reference to the starry background in the puzzle levels and the overall dreamy theme of _Paws of Memories_.
  
 ![sprite ee](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/8dd3e563-c2a8-4953-9de6-c6cc3d73d350)
@@ -351,7 +364,15 @@ Shows a shine-effect to make the logo look more interesting during the start-scr
 
 ![shine](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/da3ed337-bb19-47f1-b46e-f6ae04eb9cd6)
 
+## 6.2 Fonts
+
 
 ***
 
  # 7. Art Pipeline
+
+***
+
+# 8. Notes
+
+- Almost all graphics shown in this styleguide are upscaled and do not match their true size. The main reason for this is to have a better visual representation.

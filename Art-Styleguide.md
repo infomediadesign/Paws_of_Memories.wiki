@@ -290,7 +290,7 @@ Shows the jelly moving after the player slid them, which causes it to squash and
 ![Background](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/24aba20d-bc42-4ba0-9855-8ecb1601ad45)
 
 
-## 4.2 Scenes
+## 4.2 Scenes (270 x 480 pixel)
 ### Start screen
 
 **Idle:** (60 Frames)

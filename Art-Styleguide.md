@@ -43,13 +43,13 @@ The cats main mechanics are moving and digging, it can however also take damage 
 **Side-View:**
 
 **Moving** (Up, Down, Left, Right): 4 Frames per direction
-![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/4b8e2a64-efd3-486e-bc67-c21079878cd5)
+![walk](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/f03ea6cf-efdb-4d2d-ae23-bc255fddcbaa)
 
     
 **Digging** (Up, Down, Left, Right): 9 Frames per direction
 
 Shows the cat making a digging-movement with its front paw
-![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/b718687b-1317-4129-9d18-109a9b9b4bb7)
+![dig](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/b3385cc8-71fc-4c02-9974-2b2ac81e1996)
 
     
 **Idle** (Left):
@@ -61,41 +61,39 @@ Can be split into 6 parts in the following order; Sitting down (5 frames), waggi
 **Damage Taken** (Up, Down, Left, Right): 5 frames per direction
 
 Shows the cat being startled. The red color indicates that the cat took a hit.
-![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/549deae6-2043-41be-a938-d46d6ea8d1e5)
+![damage](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/1b55c805-4ac8-44d6-acb8-03b3b2b515c1)
 
     
 **Death** (Front, Left, Right): 23 frames for the left and right side, 18 frames for the front side
 
 Shows the cat laying down, turning gold and fading away into tiny particles to indicate that she ceases to exist.
-![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/7d6b128c-b352-4613-a594-debfaf0c08c0)
-
+![death](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/b7d78967-12c1-46b3-9a75-6801c5dcbfcc)
    
 
 **Top-down:**
 
 **Moving** (Up, Down, Left, Right): 4 frames per direction
-![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/8234852f-cc56-4cf9-baaa-112428555368)
+![walk](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/df4e4819-c3f8-4fc4-91d4-6ebc873f808d)
 
     
 **Idle** (Left):
 Can be split into 3 parts; sitting down (5 frames), laying down (5 frames), sleeping (2 frames)
-![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/35206bcc-97d0-4480-aa44-36670edba5d7)
-
+![idle left](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/fbf387e1-b617-4171-923e-372aea74d8e7)
 
    
 **Idle** (Right):
 Can be split into 3 parts; sitting down (5 frames), laying down (5 frames), sleeping (2 frames)
-![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/61467f06-023d-451a-abfc-650922473596)
+![idle right](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/305f2ded-914e-40fe-8a37-66d8110c1f5b)
 
    
 
 ## 2.2 Enemies
 The enemies are not only an obstacle for the player, but also a visual representation of negative memories that must be avoided. Their appearance is reminiscent of blazing flames that burn anyone who dares to come near them. Because of Paws of Memories being a puzzle game, it was avoided to make the enemies look too scary by giving them creepy features or by making them look absurd - That’s why they both have round features. However, don’t be mistaken! The sharp and pointy edges communicate clearly that you should not mess with them. 
 
-### Red Spirit – Negative Memory (24 x 24 pixel)
+### Orange Spirit – Negative Memory (24 x 24 pixel)
 This unamused looking spirit embodies negative memories while making it harder for the player to navigate through the puzzle. While the warm colors might make one think of it as friendly, its facial expression is telling otherwise. Since this enemy can be defeated, it has an additional death animation, showing the spirit passing calmly since the cat made peace with a negative memory.
 
-![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/524f21f0-ed1f-462c-8f5e-cdd94748e5ad)
+![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/234f841a-4073-4f8d-a494-28b5ab28f30a)
 
 
 **Moving** (Up, Down, Left, Right): 9 frames per direction
@@ -108,7 +106,8 @@ This unamused looking spirit embodies negative memories while making it harder f
 ### Purple Spirit – Traumatic Memory (24 x 24 Pixel)
 This enemytype is like the more feisy, older brother of the red spirit. It encapulates traumatic memories, thus not being able to be beaten. The purple flames indicate a flame that’s hotter than its red partner, making him look more dangerous. In comparison to the red spirit, this one also has a more grumpy-looking facial expression as well as a  bigger sprite overall.
 
-![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/5c6de2c0-194f-4f11-a739-095e57620dbd)
+![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/01cbcea6-6a42-45e9-80cb-3065ea9dcc64)
+
 
 
 **Moving** (Up, Down, Left, Right): 9 Frames per direction

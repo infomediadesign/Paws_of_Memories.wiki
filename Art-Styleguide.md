@@ -4,7 +4,7 @@
 # 1. Finding a Style
 Due to _Paws of Memories_ being a puzzle/ comfort game, the style is kept simple and cute to enhance the comforting character. Yet, the optics are kept semi-naturalistic rather than cartoony, exaggerated or humoresque, since the game deals with more serious topics such as the passing of a loved one. In addition, a sharp-edged design language is avoided to make the appearance more friendly and inviting.
 
-Moodboard/ Inspiration:
+**Moodboard/ Inspiration:**
 
 Inspiration throughout the creative process was strongly taken from the games _Stardew Valley_ and _Boulder Dash_ as well as other pastel pixelart.
   
@@ -170,7 +170,7 @@ A self-confident middle-aged lady who is beginning to show her first white hairs
  
 ![CloseupTalking_Colorful](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/11a2f5e6-3c0c-433c-b77f-88ce5cc1888b)
 
-### Teenager
+### Young Teenager
 An adventorous, young child that likes to roam around in the woods. Her youthness is conveyed by her large, blue eyes, red cheeks and short, cheecky hair. Other than that, she has no accessoires on her that could disturb her while playing.
 
 **Sprite + Idle:** 2 Frames
@@ -261,15 +261,19 @@ Paws of Memories is a story-driven game, which requires a setting that allows th
 ## 4.1 Backgrounds
 ### Hub (270 x 480 Pixel)
 
-As the hub acts like a safe space for the player, a living room was chosen to help with the association of feeling relaxed and comfortable.
+As the hub acts like a safe space for the player, a living room was chosen to help with the association of feeling relaxed and comfortable. Here, the player can also enter the individual levels. The floor is diagonally diamond-shaped to bring contrast into the room in terms of the rectangular objects. At the corners of the room are decorative objects that one might find in an old woman's living room. Interactable objects such as the gallery-book are highlighted when the player approaches to attract attention. In addition, a rug was placed under the table with the gallery-book to catch the players eye, making it clear that there is more than just decoration. The use of green tones is mainly used for the doors to make them clearly recognisable to the player.
 
 ![hub](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/69a128e2-a14a-429c-99a9-559dd4ab5aab)
 
 **Assets:** Door and unlit signs
 
+The locked door and unlit signs signal to the player that they are not able to enter those levels yet.
+
 ![Assets](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/fd1899b4-86fc-4340-b4ef-6e2178c0154a)
 
 **Open Gallery: 54 x 46 Pixel** (7 Frames)
+
+Plays if the player interacts with the gallery in the hub.
 
 ![gallery tiny](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/f084981f-3081-49d0-ba10-369d8489d433)
 
@@ -283,20 +287,28 @@ As the hub acts like a safe space for the player, a living room was chosen to he
 
 ### Room- Grandmother (169 x 209 Pixel)
 
+In the first room, the player is in the present and finds the woman in an old, sickly state. In keeping with the story, the environment was decorated similarly to a hospital room. The floor, wall and objects have been coloured in cooler colours here, to make it look more onerous. In addition, this room is the largest, as the player has access to two levels instead of one.
+
 ![room 1](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/e755685b-887a-437a-a14a-bc717386d0cf)
 
 
 ### Room- Adult (185 x 209 Pixel)
 
+The second room represents the adult woman's room. The room is furnished with items that the woman might need to work, such as an alarm clock, keys and boots. As she just moved in, she hadn't had the time yet to think about decor too much.
+
 ![room 2](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/59622a92-0edb-46f2-8a78-de82ec2857be)
 
 
-### Room- Teenager (169 x 209 Pixel)
+### Room- Young Teenager (169 x 209 Pixel)
+
+In the last room, the player meets the woman as a little girl. The surroundings were also decorated accordingly. Above all, pink tones were used to indicate stereotypical preferences. The wall is a reference from the film "Toy Story", in which the main character has the same wallpaper. All three rooms include the cat's pillow to represent the relationship between the cat and the woman.
 
 ![room 3](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/f2aa03a6-7a7d-4085-9ba5-0288db28bdee)
 
 
 ### Puzzle-Levels (270 x 480 Pixel)
+
+A calm, neutral and not too clustered background was chosen for the puzzle-levels to not distract the player. Stars are a reocurring theme that symbolize the otherwordliness and the wish to accomplish something magical.
 
 ![Background](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/24aba20d-bc42-4ba0-9855-8ecb1601ad45)
 
@@ -338,7 +350,7 @@ Once the player walks through a door after finishing a level, the level transfer
 ![Erinnerung2](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/7a5d17b9-2337-4d31-af30-d32748435671)
 ![Erinnerung2](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/6a6346b7-df16-4406-bb45-af87e1f7f6f0)
 
-**Memory 3- Teenager**
+**Memory 3- Young Teenager**
 
 ![Erinnerung3BuchOffen](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/489f629e-c377-4d12-8d5b-80cdbce8db7d)
 ![Erinnerung3](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/1c050e71-49ff-4b47-9bf8-d5df19605291)
@@ -346,17 +358,23 @@ Once the player walks through a door after finishing a level, the level transfer
 
 ### Opening Gallery (16 Frames)
 
+Plays if the player opens the gallery either via the menu or the hub. As you can only open the gallery once you collected the first memory, the animation contains said memory. The backgound used is the same one used in the [level-transfer animation](https://github.com/infomediadesign/Paws_of_Memories/wiki/Art-Styleguide#level-transfer-52-frames).
+
 ![Sprite-0001](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/8d8c1948-0629-46dc-9a8c-e63fef63750a)
 
 ### Turning Pages (16 Frames)
 
+Plays if the player turns the pages in the gallery via the arrows. As there are many different states of the gallery (Only Memory 1/ Memory 1+2/ Memory 1+2+3), there are 10 different animations containing each memory in total. Shown is the base-animation containing no memories at all. 
+
 **Animation Base: Turning Page Forward**
 
 ![Pageturn_forward_blank](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/4c32d4f2-1749-4053-ae72-5df318eb39d0)
+![pageturn forward](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/5cd88a96-6412-4428-aee7-61980892e9b4)
 
 **Animation Base: Turning Page Backward**
 
 ![Pageturn_backward_blank](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/66d5a8c7-518c-4ec8-9f00-e7d67dbc1366)
+![pageturn backward](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/f9e5c1a5-4a7f-4443-af72-8821eb8ce819)
 
 
 ### Intro
@@ -445,10 +463,11 @@ The graphic below displays the art pipeline and shows, how the art-department wo
 -	https://www.pinterest.de/pin/617626536415064146/
 -	https://diabolicalrabbit.com/cat-on-the-rooftop-pixel-art-and-animation-by-jaebum-joo/
 
-**Games mentioned:**
+**Media mentioned:**
 
 * First Star Software, Mirrorsoft: “_Boulder Dash_”, Available for: Android, iOS, Acorn Electron, Atari Home Computer and 16 MORE; First Publication: 1984
 * ConcernedApe, Chucklefish: “_Stardew Valley_”, Available for: Android, iOS, Linux, macOS and 5 MORE; First Publication: 2016
+* Lasseter, J. (Guggenheim , R., Arnold, B.) (1995): "_Toy Story_", USA: Pixar Animation Studios
 
 
 Almost all graphics shown in this styleguide are either upscaled or downscaled and do not match their true size. The main reason for this is to have a better visual representation.

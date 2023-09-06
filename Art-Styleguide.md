@@ -340,6 +340,8 @@ Once the player walks through a door after finishing a level, the level transfer
 
 ### Collecting a Polaroid (36 Frames)
 
+Once the player finished a set of levels, they collect memory in the form of a Polaroid. Since the game is about collecting beautiful moments, these Polaroids reflect not only a crucial part of the game, but moreover core memories that formed the strong bound between the grandmother and the cat. These memories are symbolized by photos, since they have the ability to communicate wordlessly. The appearance is reminiscent of old, faded sepia photographs to heighten the nostalgic effect and illustrate the long time the two souls have spent together. Hence, a limited, warm color scheme was used. Finally, the photos were given a typical instant photo frame to increase the association with old pictures. In the animation, the Polaroid float into the book and reflects a light that shows its subject. So, all three memories have the same basic animation up to the point of light reflection. Also, they all have the cats pawprint and unreadable writing on the frame to show, that they are neatly signed.
+
 **Memory 1- Grandmother**
 
 ![Erinnerung1](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/ddb926c4-913b-402c-84cd-2feea07530e1)
@@ -393,6 +395,8 @@ Plays if the player turns the pages in the gallery via the arrows. As there are 
 ### Compass
 
 ## 5.2 Menu
+
+## 5.3 Game Over
 
 
 ***

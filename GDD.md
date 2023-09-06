@@ -149,7 +149,13 @@ The following diagram shows the global game state. It illustrates how to progres
 ## 3.2 Screens
 
 ### 3.2.1 Start screen
-The start screen is an animated image of the landscape around the country house in the evening sun. There is a small breeze and an empty swing sways slightly. The scenery and the accompanying music are intended to set the player in the melancholic, calming mood of the game. The player can watch/listen to the image and the music for as long as he or she likes. When he presses "Space", the camera moves up into the evening sky and the screen is changed.
+The start screen is an animated image of the landscape around the country house in the evening sun. There is a small breeze and an empty swing sways slightly. The scenery and the accompanying music are intended to set the player in the melancholic, calming mood of the game.
+
+![Start_Screen_black_background](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/79a1fe49-3035-4665-81c4-ae047a2e5bcd)
+
+The player can watch/listen to the image and the music for as long as he or she likes. When he presses "Space", the camera moves up into the evening sky and the screen is changed.
+
+![Start_Screen_switch_animation](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/c416a76f-c2fd-4254-aa74-6768ddc68987)
 
 ### 3.2.2 Intro
 ### 3.2.3 Start menu
@@ -266,9 +272,8 @@ Three different types of memory polariods which are shown after each levle is ac
 
 ## 5.2 Layout
 
-![HUB and Level overview](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/861927f6-0b20-46a6-8bbd-fe4de04aa090)
-
 ### 5.2.1 Level progression and dramatugy
+*obstical Planung*
 
 ![Start screen](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/8c63695a-e059-46cd-be89-5d916b4fbc29)
 

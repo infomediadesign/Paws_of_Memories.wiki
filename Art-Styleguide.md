@@ -255,8 +255,13 @@ Shows the jelly moving after the player slid them, which causes it to squash and
 ***
 
 # 4. Backgrounds and Scenes
+
+Paws of Memories is a story-driven game, which requires a setting that allows the player to experience the story accordingly. Creating backgrounds and scenes that allow that is a crucial part of achieving this goal. An important aspect while making the following assets was “show, don’t tell”, so that the player can figure the story out by themselves via hints, which makes playing more interesting. Whereas backgrounds describe what they are, scenes consist mostly of animations that are played at designated areas and times in the game.
+
 ## 4.1 Backgrounds
 ### Hub (270 x 480 Pixel)
+
+As the hub acts like a safe space for the player, a living room was chosen to help with the association of feeling relaxed and comfortable.
 
 ![hub](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/69a128e2-a14a-429c-99a9-559dd4ab5aab)
 
@@ -301,10 +306,14 @@ Shows the jelly moving after the player slid them, which causes it to squash and
 
 **Idle:** (60 Frames)
 
+As the player starts the game, they are greeted by an idyllic and nostalgic scene, which shows the silhouette of a house’s backyard. The fence looks old and as if it has been around for quite some time. The swing in the tree on the left sways peacefully in the wind, as does the gras. The player should feel at ease when looking at this scene, which is a direct reference to the house the cat and grandmother live in and bought, when the now old lady was younger. The back shows a sunset and sparkling star. The composition is kept very easy to further underline the calmness of the scene. 
+
 ![Start_Screen_black_background](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/65e1f152-49b9-420a-a5f5-d2d3faca2c51)
 
 
 **Switch:** (25 Frames)
+
+Once the player pressed “space” to continue (see chapter 6.2), the camera pans upwards, showing the sunset only and revealing the logo. From there on, the player can choose whether they want to start or exit the game or to look at the gallery. The sky is shown as a reference to the puzzle-levels while also making a clear cut, as the game is about to begin.
 
 ![Start_Screen_switch_animation](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/a163638f-db77-4044-9602-c38d8d15ba9d)
 
@@ -400,7 +409,7 @@ The following products were created for potential marketability.
 
 ## Poster
 
-Since a poster is supposed to attract the viewer's attention, simple elements were used; The poster can be divided into thirds for better readability. The focal point is the cat in the middle, and the Polaroids refer to content and story in the game. The use of complimentary colors provides ambiguity, a limited color palette shows simplicity.
+Since a poster is supposed to attract the viewer's attention, simple elements were used; The poster can be divided into thirds for better readability. The focal point is the cat in the middle, and the Polaroids refer to content and story in the game. The use of complimentary colors provides ambiguity, a limited color palette shows simplicity. The size is 29,7 x 42 cm.
 
 ![Poster_done](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/e4cec289-187b-49bd-8e06-95109d51d291)
 
@@ -434,10 +443,10 @@ The graphic below displays the art pipeline and shows, how the art-department wo
 -	https://www.pinterest.de/pin/617626536415064146/
 -	https://diabolicalrabbit.com/cat-on-the-rooftop-pixel-art-and-animation-by-jaebum-joo/
 
-**Games m entioned:**
+**Games mentioned:**
 
 * First Star Software, Mirrorsoft: “_Boulder Dash_”, Available for: Android, iOS, Acorn Electron, Atari Home Computer and 16 MORE; First Publication: 1984
 * ConcernedApe, Chucklefish: “_Stardew Valley_”, Available for: Android, iOS, Linux, macOS and 5 MORE; First Publication: 2016
 
 
-Almost all graphics shown in this styleguide are upscaled and do not match their true size. The main reason for this is to have a better visual representation.
+Almost all graphics shown in this styleguide are either upscaled or downscaled and do not match their true size. The main reason for this is to have a better visual representation.

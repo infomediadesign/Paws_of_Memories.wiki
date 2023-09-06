@@ -111,6 +111,8 @@ From the Player Experience:
 
 ## 3.1 Game state diagram
 
+![global_game_state](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/1b422348-cfd5-48bd-9f08-9f6af9ffb52f)
+
 ## 3.2 Screens
 
 ### 3.2.1 Start screen
@@ -135,10 +137,17 @@ Within the Level the rooms are also connected but still seperated through doors.
 ## 4.2 Main character
 
 ### 4.2.1 State diagram
+
+![HK_movement](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/0a8ba80a-c054-4146-a85e-15612d2cb382)
+
+![HK_life](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/d9faf26c-956d-4d9b-b342-2ad53ebeae9e)
+
 ### 4.2.2 Mechanics
 **Movement**
 
 ## 4.3 NPCs
+
+![NPC](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/adb22904-7fcf-496f-b64a-70ea29b4578e)
 
 ### 4.3.1 Types and mechanics
 
@@ -147,6 +156,10 @@ Within the Level the rooms are also connected but still seperated through doors.
 ## 4.4 Enemies
 (story und Erklärung)
 ### 4.4.1 State diagram
+
+![gEnemy](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/d19dd9cc-ae53-4f32-9d4f-9d37e6fa21ec)
+
+![lEnemy](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/31c5c70f-3021-4a95-bfab-b3216623e3c4)
 
 ### 4.4.2 Types and mechanics
 There are two diefferent types of enemies: the orange and the pink ghost. Both represent bad memories and harm the player when touching him. 
@@ -185,9 +198,14 @@ movement:
 
 **state diagram**
 
+![bubble](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/52e63ea6-88da-4e0e-93a4-e999d384e568)
+
 **types and mechanics**
 
 ### 4.5.2 bars
+
+![bars](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/60f7a738-c603-432f-b9fe-d3b17e9002de)
+
 **mechanics**
 
 ### 4.5.3 walls
@@ -196,17 +214,24 @@ movement:
 ## 4.6 Polaroids
 
 ### 4.6.1 Collectibles ingame
+
+![polaroids](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/9e16cea0-e96c-47cd-9983-5eb528cf7d6f)
+
 ### 4.6.2 Gallery Pictures
 
 Three different types of memory polariods which are shown after each levle is accomplished.
 
 # 5. Level Design
 
-## 5.1 Layout
+## 5.1 Level State Diagram
+
+![level_state](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f2dd445a-36f1-4ac4-a09d-4869d93ffc65)
+
+## 5.2 Layout
 
 ![HUB and Level overview](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/861927f6-0b20-46a6-8bbd-fe4de04aa090)
 
-### 5.1.1 Level progression and dramatugy
+### 5.2.1 Level progression and dramatugy
 
 ![Start screen](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/8c63695a-e059-46cd-be89-5d916b4fbc29)
 
@@ -240,15 +265,15 @@ The gallery sequence of level 2 is initiated and the player returns to the hub. 
 
 After completing the last level the game is won. A outro sequence is initiated to sum things up and complete the story. The start screen appears again (and the player is left alone with the music and athmosphere to cry their eyes out).
 
-### 5.1.2 Learning curve and familiarisation
+### 5.2.2 Learning curve and familiarisation
 
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f6e0bbb3-c250-490f-9ec8-f89bba0965ac)
 
-### 5.1.3 Arc of tension
+### 5.2.3 Arc of tension
 
-## 5.2 Level 0 (Tutorial)
+## 5.3 Level 0 (Tutorial)
 
-### 5.2.1 Greyboxing and layout
+### 5.3.1 Greyboxing and layout
 
 ![level_0_1_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/ab994e52-29e0-4a87-9bf3-4bc8296383ba)
 
@@ -256,7 +281,7 @@ After completing the last level the game is won. A outro sequence is initiated t
 
 ![level_0_3_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/8fda2099-540b-4aaf-a5bd-0f2458c4ed3a)
 
-### 5.2.2 Beatchart
+### 5.3.2 Beatchart
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -351,16 +376,16 @@ Colour mapping | cold sterile colors (life is   coming to an end) | bright colou
 </html>
 
 
-### 5.2.3 Obsticles
-### 5.2.4 Arc of tension
-### 5.2.5 Flow chart
-### 5.2.6 Story
-### 5.2.7 NPC directions
-### 5.2.8 Placement in dramatugy
+### 5.3.3 Obsticles
+### 5.3.4 Arc of tension
+### 5.3.5 Flow chart
+### 5.3.6 Story
+### 5.3.7 NPC directions
+### 5.3.8 Placement in dramatugy
 
-## 5.3 Level 1
+## 5.4 Level 1
 
-### 5.3.1 Greyboxing and layout
+### 5.4.1 Greyboxing and layout
 
 ![level_1_1_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/36f4f741-5023-4558-9865-b1d25692de9e)
 
@@ -368,7 +393,7 @@ Colour mapping | cold sterile colors (life is   coming to an end) | bright colou
 
 ![level_1_3_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/08418220-a410-4e06-a9b1-32ec815731bb)
 
-### 5.3.2 Beatchart
+### 5.4.2 Beatchart
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -470,22 +495,22 @@ Colour   mapping | cold sterile colors (life is   coming to an end) | warm, brig
 </html>
 
 
-### 5.3.3 Obsticles
-### 5.3.4 Arc of tension
-### 5.3.5 Flow chart
+### 5.4.3 Obsticles
+### 5.4.4 Arc of tension
+### 5.4.5 Flow chart
 
 The flow chart discribes every possible way the player could take to complete the level and its puzzles, including all consequences of his actions.
 
 [Flow Chart Level 1 version 2.pdf](https://github.com/infomediadesign/Paws_of_Memories/files/11715383/Flow.Chart.Level.1.version.2.pdf)
 
-### 5.3.6 Story
-### 5.3.7 NPC directions
-### 5.3.8 Placement in dramatugy
+### 5.4.6 Story
+### 5.4.7 NPC directions
+### 5.4.8 Placement in dramatugy
 
-## 5.4 Level 2
+## 5.5 Level 2
 
-### 5.4.1 Greyboxing and layout
-### 5.4.2 Beatchart
+### 5.5.1 Greyboxing and layout
+### 5.5.2 Beatchart
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -587,23 +612,23 @@ Colour   mapping | warm, soothing colors (life is   at its peek, stress needs co
 </html>
 
 
-### 5.4.3 Obsticles
-### 5.4.3 Arc of tension
-### 5.4.4 Flow chart
-### 5.4.5 Story
-### 5.4.6 NPC directions
-### 5.4.8 Placement in dramatugy
-
-## 5.5 Level 3
-
-### 5.5.1 Greyboxing and layout
-### 5.5.2 Beatchart
 ### 5.5.3 Obsticles
 ### 5.5.3 Arc of tension
 ### 5.5.4 Flow chart
 ### 5.5.5 Story
 ### 5.5.6 NPC directions
 ### 5.5.8 Placement in dramatugy
+
+## 5.6 Level 3
+
+### 5.6.1 Greyboxing and layout
+### 5.6.2 Beatchart
+### 5.6.3 Obsticles
+### 5.6.3 Arc of tension
+### 5.6.4 Flow chart
+### 5.6.5 Story
+### 5.6.6 NPC directions
+### 5.6.8 Placement in dramatugy
 
 # 6. Assets and style guide
 

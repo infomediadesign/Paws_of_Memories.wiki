@@ -383,6 +383,8 @@ Shows a shine-effect to make the logo look more interesting during the start-scr
 
 ## Poster
 
+Since a poster is supposed to attract the viewer's attention, simple elements were used; The poster can be divided into thirds for better readability. The focal point is the cat in the middle, and the Polaroids refer to content and story in the game. The use of complimentary colors provides ambiguity, a limited color palette shows simplicity.
+
 ![Poster_done](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/e4cec289-187b-49bd-8e06-95109d51d291)
 
 ## Art Bible
@@ -395,6 +397,8 @@ Shows a shine-effect to make the logo look more interesting during the start-scr
 ***
 
  # 8. Art Pipeline
+
+The graphic below displays the art pipeline and shows, how the art-department worked on the project. In addition to the reasons shown, assets can also be adjusted for reasons such as a change in game design etc.
 
 ![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/a2df766a-e4b0-4aa9-b752-9858e8fddbf1)
 

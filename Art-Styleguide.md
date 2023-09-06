@@ -344,15 +344,21 @@ Once the player finished a set of levels, they collect memory in the form of a P
 
 **Memory 1- Grandmother**
 
+The first memory is obtained after the grandmother levels. It shows the grandmother watching the sunset on a rocking chair together with the cat. Incidentally, this scene can also be found in the [start screen](https://github.com/infomediadesign/Paws_of_Memories/wiki/Art-Styleguide#start-screen).
+
 ![Erinnerung1](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/ddb926c4-913b-402c-84cd-2feea07530e1)
 ![Erinnerung1](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/aa53bafb-d0bd-45b8-bac4-435c1d70b785)
 
 **Memory 2- Adult**
 
+The scene of the second memory shows the woman, accompanied by the cat, standing proudly in front of her own newly bought house. She is ready to begin a new chapter of her life, which is made clear by her luggage, a single suitcase. The perspective foreshortening makes the house seem larger, which illustrates the great new challenge. Her proud pose, however, indicates that she feels up to the task.
+
 ![Erinnerung2](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/7a5d17b9-2337-4d31-af30-d32748435671)
 ![Erinnerung2](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/6a6346b7-df16-4406-bb45-af87e1f7f6f0)
 
 **Memory 3- Young Teenager**
+
+The third and thus last memory shows the lady in her childhood years. During one of her forest-explorations she found the cat alone in the forest, which marked the beginning of a long-lasting friendship. Her luminous tail induces that she is not a normal cat, however, this never bothered the girl. The focus in this scene is very much on the girl and the cat; As it is a moving and emotional scene, the shot is closer to the person than in the other memories. This way, the player can see her worried expression.
 
 ![Erinnerung3BuchOffen](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/489f629e-c377-4d12-8d5b-80cdbce8db7d)
 ![Erinnerung3](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/1c050e71-49ff-4b47-9bf8-d5df19605291)

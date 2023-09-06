@@ -10,6 +10,8 @@ Inspiration throughout the creative process was strongly taken from the games _S
   
 ![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/a59aa878-02b7-46a5-acfb-fac7ae8060f1)
 
+_(For source see notes)_
+
 
 ## 1.1 Colorpalette 
 The same comforting effect can be said about the color palette, which is kept warm, excluding colors such as grey, blue, or even white and black. Not only is this more soothing for the eyes, but it also helps the player feel more comfortable, which is what the game aims for. This is also accompanied by the usage of less saturated colors (example below).
@@ -381,6 +383,8 @@ Shows a shine-effect to make the logo look more interesting during the start-scr
 
 # 7. Advertising
 
+The following products were created for potential marketability.
+
 ## Poster
 
 Since a poster is supposed to attract the viewer's attention, simple elements were used; The poster can be divided into thirds for better readability. The focal point is the cat in the middle, and the Polaroids refer to content and story in the game. The use of complimentary colors provides ambiguity, a limited color palette shows simplicity.
@@ -389,7 +393,7 @@ Since a poster is supposed to attract the viewer's attention, simple elements we
 
 ## Art Bible
 
-(Please note that the Art Bible is not up do date, in German and contains content that is outdated and/ or not in the game)
+The Art Bible shows what a potential Art Book could look like, giving insight into rejected concepts and sketches.  To match the game, it was created in a similar style with the same color scheme (Please note that the Art Bible is not up do date, in German and contains content that is outdated and/ or not in the game).
 
 [Paws_Of_Memories_Art_Bible.pdf](https://github.com/infomediadesign/Paws_of_Memories/files/12528784/Paws_Of_Memories_Art_Bible.pdf)
 

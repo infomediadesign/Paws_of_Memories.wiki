@@ -510,6 +510,13 @@ The flow chart discribes every possible way the player could take to complete th
 ## 5.5 Level 2
 
 ### 5.5.1 Greyboxing and layout
+
+<img width="240" alt="level_2_1_gb" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/9ebf6e9a-1350-4e15-8659-dd98bb89b33d">
+
+<img width="240" alt="level_2_2_gb" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/30486e1b-db81-45b8-a301-5187e9f13d7e">
+
+<img width="240" alt="level_2_3_gb" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/27caa62d-8d47-48a4-b0e3-75850b901136">
+
 ### 5.5.2 Beatchart
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"

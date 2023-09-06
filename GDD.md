@@ -368,7 +368,7 @@ Colour mapping | cold sterile colors (life is   coming to an end) | bright colou
 
 ![level_1_3_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/08418220-a410-4e06-a9b1-32ec815731bb)
 
-### 5.3.2 Beat chart
+### 5.3.2 Beatchart
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -486,6 +486,107 @@ The flow chart discribes every possible way the player could take to complete th
 
 ### 5.4.1 Greyboxing and layout
 ### 5.4.2 Beatchart
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/tabea/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/tabea/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.79in .7in .79in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{vertical-align:top;
+	white-space:normal;}
+.xl66
+	{text-align:left;
+	vertical-align:top;
+	white-space:normal;}
+.xl67
+	{background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl68
+	{vertical-align:top;
+	background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl69
+	{mso-number-format:"dd\/\\ mmm";
+	background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+Element | 2.0 | 2.1. | 2.2. | 2.3.
+-- | -- | -- | -- | --
+Location | adult bedroom in farmhouse (Part   of the personality center of her mind) | night sky like, cloud castle,   part of memory center of woman's mind | night sky like, cloud castle,   part of memory center of woman's mind | night sky like, cloud castle,   deep part of memory center of woman's mind
+Gameplay | NPC interaction, walking | walking/ digging, moving bars,   dodging orange enemy, collecting polaroids | walking/ digging, doging/ using   bubbles, collecting polaroids, dodging/ killing orange enemy | walking/ digging, moving bars,   doging/ using bubbles, collecting polaroids, dodging/ killing orange enemy
+Objective | story and character input | orange enemy introduction | bubble, enemy combination;   orange enemies can/ must be killed in order to gain memories | merge of bars, all bubbles,   polaroids and orange enemies
+Story   beat | Tidier and more structured phase   of life. You notice that the woman is a bit stressed by work and life and   tries to manage everything in the best possible way. She talks about the   fears and dangers of life, which are very present in her phase of life. Nevertheless,   she has learned to deal with negative experiences and to see the positive in   life. This makes everything a lot easier. | The beginning of the memory   centre is still clear, but a new challenge appears. Negative memories have   crept into this part. The player should steer clear of these, because they   simply buzz around in the mind and should really not be collected by the cat.   After all, she doesn't want to remind her friend of the sad things in life   ... | Fears and sad experiences are   part of life. The trick is not to despair about them and to learn to deal   with them. You can do this, for example, by distracting yourself and looking   at things from a different perspective. Sometimes you can also see the good   things in them, what you have learned from them, or at least that you have   mastered them. | In this very deep area of   memories, everything comes at once and it is a challenge to manage the bad   memories with so much clutter and unimportant things. In addition, the number   of Polaroids shrinks again. There is not much more the cat can do for her friend   here. It is time to go.
+Item | - | - | - | -
+Enemies | - | 1x orange | 2x orange | 1x orange
+Mechanics | NPC dialouge | removeble clouds,  collectible polaroids, walking orange   enemies who can kill on contact, movble bars | removeble clouds, falling   bubbles, walking/killing orange enemies, collectible polaroids | moveble bars, removeble clouds,   falling bubbles, walking/ killing orange enemies, collectible polaroids
+NPC | adult woman | - | - | -
+Amount of   Collectibles | - | 1 | 1 + 4 from enemies= 5 | 2 + 2 from enemy= 4
+Memory | input about mental state and   obsticals in live | - | - | The purchase of the country   house is shown. This memory represents the feeling of success and fulfilled   dreams in this phase of life.
+Stage of   Life | middle age | middle age | middle age | middle age
+Style | tidy, practicable, but still   soothing | only bars and a lot of free   space -> structured and not overwhelming (good for better familiarsation   with enemy) | more complicated, a little   confusing -> you need to sort your mind in order to overcome bad memories | a lot is going on. Ist hard to   keep the overview, chaotic
+Colour   mapping | warm, soothing colors (life is   at its peek, stress needs comfort) | bright colours in translucent   bars infront of dark voidlike background, vibrant orange for enemy (and   bright colour for polaroid) | distinction between enviornment   and interactibles, enemies pop out because of their vibrant, solid colour | Chaotic mixture of everything,   still some distinction between enviornment and interacibles
+
+
+
+</body>
+
+</html>
+
+
 ### 5.4.3 Obsticles
 ### 5.4.3 Arc of tension
 ### 5.4.4 Flow chart

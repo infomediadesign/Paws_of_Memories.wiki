@@ -42,8 +42,9 @@ All mechanics that are not present in Boulder Dash are written in italics.
 - a room or level has to be completed before progressing to the next one
 - The player cannot go beyond the demarcated area
 - if stuck or killed the player has the oportunity to restart the room
-- when leaving the game all progress is deleated
+- when leaving the game all progress is deleted
 - after finishing level 3.3 the game is won but the player can return to all Level (except the tutorial)
+- when leaving a level (by going to the start menu), the room progress is deleted
 
 ## 1.3 Story
 
@@ -141,24 +142,30 @@ From the Player Experience:
 
 ## 3.1 Game state diagram
 
+The following diagram shows the global game state. It illustrates how to progress or navigate in the game and how the game operates.
+
 ![global_game_state](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/1b422348-cfd5-48bd-9f08-9f6af9ffb52f)
 
 ## 3.2 Screens
 
 ### 3.2.1 Start screen
-### 3.2.2 Start menu
-### 3.2.3 Ingame screen
-### 3.2.4 Pause menu
-### 3.2.5 Death screen
-### 3.2.6 Room transit screen
+The start screen is an animated image of the landscape around the country house in the evening sun. There is a small breeze and an empty swing sways slightly. The scenery and the accompanying music are intended to set the player in the melancholic, calming mood of the game. The player can watch/listen to the image and the music for as long as he or she likes. When he presses "Space", the camera moves up into the evening sky and the screen is changed.
+
+### 3.2.2 Intro
+### 3.2.3 Start menu
+### 3.2.4 Ingame screen
+### 3.2.5 Pause menu
+### 3.2.6 Death screen
+### 3.2.7 Room transit screen
 
 The Player always starts at the centre of the Game Hub. There he can choose which door/ level he wants to enter (if the door is open). The introduction rooms of all levels are connected to the Hub and can be entered freely after completing a levle. They optain the relating NPC with which the player can talk. To start a levle the player has to go through the other door in the introduction rooms. 
 
 Within the Level the rooms are also connected but still seperated through doors. Therefore, leaving one room results in loading the next one. When finishing the last room of a level and going through the exit door the player gets teleported into the Hub again.
 
-### 3.2.7 Gallery
-### 3.2.8 Hub
-### 3.2.9 Outro
+### 3.2.8 Gallery
+### 3.2.9 Glue-in Screen
+### 3.2.10 Hub
+### 3.2.11 Outro
 
 # 4. Game elements and mechanics
 

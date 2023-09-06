@@ -37,15 +37,16 @@ additional:
 All mechanics that are not present in Boulder Dash are written in italics.
 
 ## 1.5 Rules
-- In order to progress, clouds must first be removed
-- Trivial memories are objects that can be pushed and fall when clouds are removed from under them.
-- You must complete a level before you can progress to the next one.
-- You cannot return to any level
-- You cannot go beyond the demarcated area
-- If you are hit 3 times by an enemy you have to start again at the beginning of the level.
-- To complete a level, all mementos must be collected
+
+- in order to complete a room all polaroids must be collected
+- a room or level has to be completed before progressing to the next one
+- The player cannot go beyond the demarcated area
+- if stuck or killed the player has the oportunity to restart the room
+- when leaving the game all progress is deleated
+- after finishing level 3.3 the game is won but the player can return to all Level (except the tutorial)
 
 ## 1.3 Story
+
 The story of the game "Paws of Memories" is about the relationship and life of a dying old woman and a magical cat. One day, a kind-hearted, benevolent woman rescued a helpless, mysterious cat from a predicament and took it in. However, the cat was by no means a normal street cat, but rather an ancient, magical spirit creature with the ability to guide people's spirits and influence their memories. Full of gratitude, the cat stayed with the woman and accompanied her in the last years of her already advanced life. They shared many wonderful memories and took each other to their hearts. But as life would have it, the old woman's time was slowly coming to an end. When she was dying after a fulfilled life, the not-so-normal cat decided to help her old friend on the last metres to paradise and to remind her of all the beautiful things of her long life. Now arrived in the present of the game, the cat uses her abilities to enter the old woman's mind and uncover and piece together long-forgotten, beautiful memories. She navigates around trivial memories and avoids contact with negative and traumatic memories to remind her old friend only of the beauty of her life. After completing her mission and gathering all the beautiful memories together, the two old friends say goodbye and the woman embarks on her journey to the afterlife.
 
 ## 1.4 Setting

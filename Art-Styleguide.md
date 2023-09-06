@@ -394,15 +394,31 @@ Plays if the player turns the pages in the gallery via the arrows. As there are 
 
 # 5. UI- Design
 
+The following chapter shows assets that are used for UI design. Since UI design in Paws of Memories is mainly used to get information or make a selection in the menu (instead of e.g. changing different weapons or displaying a map), it is kept simple so as not to distract the player. This simplicity extends to the limited choice of colours as well as the appearance of design elements. Mainly a purple shade was used, as these are often found in the background in the game. This makes them fit better into the overall visual picture.
+
 ## 5.1 Hotbar
 
-### Display
+### Display (166 x 28 Pixel)
 
-### Compass
+This display is used in puzzle levels to inform the player about the current level (centre) and the area (right) in which he is currently located. In addition, the player can see how many collectibles still have to be collected in the form of polaroids (icon on the left). The numbers used can be found in chapter 6.2 about fonts. The display is at the top right of the screen. In order to see information as quickly as possible, it was decided not to embellish the display or use unnecessary text.
+
+![hotbar](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/5dc90be6-cdb6-42af-8f16-2e84612641f9)
+
+### Compass (28 x 28 Pixel)
+
+The compass helps the player navigate through the puzzle, as it shows the direction in which the bubbles will fall. As the design of the bubbles hints at the direction of fall itself, the compass is only used for an extra if the player is unsure. Once the player gets the compass handed over by the grandma, a shine- animation will play. This way, the player is introduced to the compass and knows where to find it on the screen; on the top left corner.
+
+![compass](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/68a70af0-0430-4d58-a392-237d3aaa7d50)
+
+**Shine:** 18 Frames
+
+![compass shinee](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/1a9952b6-7718-4b7d-a5ef-d25721fe019a)
 
 ## 5.2 Menu
 
-## 5.3 Game Over
+## 5.3 Dialogue UI
+
+## 5.4 Game Over
 
 
 ***

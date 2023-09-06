@@ -313,12 +313,14 @@ As the player starts the game, they are greeted by an idyllic and nostalgic scen
 
 **Switch:** (25 Frames)
 
-Once the player pressed “space” to continue (see chapter 6.2), the camera pans upwards, showing the sunset only and revealing the logo. From there on, the player can choose whether they want to start or exit the game or to look at the gallery. The sky is shown as a reference to the puzzle-levels while also making a clear cut, as the game is about to begin.
+Once the player pressed “space” to continue (see chapter [6.2 Fonts](https://github.com/infomediadesign/Paws_of_Memories/wiki/Art-Styleguide#62-fonts)), the camera pans upwards, showing the sunset only and revealing the logo. From there on, the player can choose whether they want to start or exit the game or to look at the gallery. The sky is shown as a reference to the puzzle-levels while also making a clear cut, as the game is about to begin.
 
 ![Start_Screen_switch_animation](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/a163638f-db77-4044-9602-c38d8d15ba9d)
 
 
 ### Level Transfer: (52 Frames)
+
+Once the player walks through a door after finishing a level, the level transfer scene plays. It shows pawprints moving from a dark to a bright corridor. The bright light should arouse curiosity, hinting at the unknown. The cat is also only hinted at by the pawprints, to keep a mysterious character. The background shows a starry night sky as a reference to the background in the puzzle-levels.
 
 ![Sprite-0001](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/3d99bf16-45f4-4480-ab3e-9604b8a677b2)
 

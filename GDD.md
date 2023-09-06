@@ -330,11 +330,11 @@ td
 
 Element | 0.0 | 0.1 | 0.2 | 0.3
 -- | -- | -- | -- | --
-Location | bedroom in farmhouse (Part of the   personality center of her mind) | night sky like, cloud castle,   part of memory center of woman's mind | night sky like, cloud castle,   part of memory center of woman's mind | night sky like, cloud castle,   part of memory center of woman's mind
+Location | hospital like bedroom in farmhouse (Part of the   personality center of her mind) | night sky like, cloud castle,   part of memory center of woman's mind | night sky like, cloud castle,   part of memory center of woman's mind | night sky like, cloud castle,   part of memory center of woman's mind
 Gameplay | NPC interaction, walking | walking, moving bars | walking/ digging close,   distance), doging bubbles (east) | walking/ digging, moving bars,   doging bubbles (east)
 Objective | story and character input | bar itroduction | east bubble introduction | merge of blocks and east bubbles
 Story beat | Cat meets grandma in her mind and   talks to her. Due to her old age she is clearly confused and choatic. She   can't explain certain things, but is still very happy to see her old friend. | Cat enters the old woman's   confusing mind and finds herself in a maze of unimportant, slowing down   memory clutter. | Cat voyages deeper into a more   befuddled area of the mind and finds the first bits of memory floating   around. However, these are inconsequential, distracting scraps that confuse   her on contact and end the mission. | The deeper she gets the more   chaotic the mind becomes. There are no memories to collect in this area, but   she has learned important things for her journey through the mind. She tries   to go.
-New Ability/ Item | - | - | - | -
+Item | - | - | - | -
 Enemies | - | - | - | -
 Mechanics | NPC dialouge | moveble bars (block each other,   have to be pushed in right directions -> horisontal, vertical (like rush   hour)) | removeble clouds, bubbles which   fall eastwise and kill when falling | moveble blocks, removeble clouds,   falling east bubbles
 NPC | old lady | - | - | -
@@ -369,6 +369,107 @@ Colour mapping | cold sterile colors (life is   coming to an end) | bright colou
 ![level_1_3_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/08418220-a410-4e06-a9b1-32ec815731bb)
 
 ### 5.3.2 Beat chart
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/tabea/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/tabea/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.79in .7in .79in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{vertical-align:top;
+	white-space:normal;}
+.xl66
+	{text-align:left;
+	vertical-align:top;
+	white-space:normal;}
+.xl67
+	{background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl68
+	{vertical-align:top;
+	background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl69
+	{mso-number-format:"dd\/\\ mmm";
+	background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+Element | 1.0 | 1.1. | 1.2. | 1.3.
+-- | -- | -- | -- | --
+Location | hospital like bedroom in   farmhouse (Part of the personality center of her mind) | night sky like, cloud castle,   part of memory center of woman's mind | night sky like, cloud castle,   part of memory center of woman's mind | night sky like, cloud castle,   deep part of memory center of woman's mind
+Gameplay | NPC interaction, walking | walking/ digging, doging/ using   bubbles (north, east), collecting polaroids | walking/ digging, doging/ using   east, south, west, north bubbles, collecting polaroids | walking/ digging, moving bars,   doging/ using bubbles
+Objective | story and character input; item   handover | north bubble and collectible   (polaroid) introduction | south and west bubble   introduction (combination of all bubble typs); introduction of polaroids, one   block away | merge of bars, all bubbles and   polaroids
+Story   beat | Old woman apologises for sending   the player to the wrong room. Tells them that she is having trouble finding   her way around and tells them about a trick to make it easier. She forgets   again at first, but then gives the compass for the directions of the bubbles. | The old woman was right. There   are more different, confusing memory bubbles in this area. But with the   compass and a bit of thinking, you can find your way around. There are also   important memories to collect here at last. | It is becoming more and more   difficult. Confusing thought bubbles fly in all directions and if you're not   careful, the mission is over sooner than you think. At the same time, the   yield of important memories is also higher here. (yellow Enemies are teased   here, but not interactible) | Deep inside the mind, the ratio   of important memories to dead weight and trivial memories decreases. It only   becomes more difficult and dangerous for the kitten. The haul of memory   pieces should be enough. It is time to go.
+Item | compas | - | - | -
+Enemies | - | - | - | -
+Mechanics | NPC dialouge | removeble clouds, north- and   eastwise falling bubbles, collectible polaroids | removeble clouds, bubbles for   all directions, collectible polaroids | moveble bars, removeble clouds,   falling bubbles, collectible polaroids
+NPC | old lady | - | - | -
+Amount of   Collectibles | - | 3 | 4 | 2
+Memory | input about mental state and   navigation through mind | - | - | The first great memory is one of   the newest. It shows the woman and the cat enjoying a sunset on the veranda   of their shared house. For the woman, this passage means a happy retirement.
+Stage of   Life | old age | old age | old age | old age
+Style | sterile, hospital like, empty,   calm | some free space for better   overview, a lot bubbles but still not overwhelming | less bubbles but more different   typs -> more chaotic, but still not overwelming | a little stuffed, overwhelming   and confusing
+Colour   mapping | cold sterile colors (life is   coming to an end) | warm, bright colours infront of   dark voidlike background -> cold tones for enviornment, warm for   interactibles | more variety of bright colours,   distinction between cold enviornment colours and bright interactible colours | Chaotic mixture of everything,   still some distinction between enviornment and interacibles
+
+
+
+</body>
+
+</html>
+
+
 ### 5.3.3 Obsticles
 ### 5.3.4 Arc of tension
 ### 5.3.5 Flow chart

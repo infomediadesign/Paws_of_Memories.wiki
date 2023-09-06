@@ -10,7 +10,7 @@ Inspiration throughout the creative process was strongly taken from the games _S
   
 ![grafik](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/a59aa878-02b7-46a5-acfb-fac7ae8060f1)
 
-_(For source see notes)_
+_(For sources please see notes)_
 
 
 ## 1.1 Colorpalette 
@@ -357,11 +357,21 @@ Shows the jelly moving after the player slid them, which causes it to squash and
 
 # 5. UI- Design
 
+## 5.1 Hotbar
+
+### Display
+
+### Compass
+
+## 5.2 Menu
+
 
 ***
 
 
 # 6. Logo and Fonts
+
+The logo for _Paws of Memories_ as well as the fonts and pixelated letterings and symbols used are explained below.
  
 ## 6.1 Logo (195 x 107 Pixel)
 As the logo represents the game, it was important that it was in line with the vision of the game. The name suggests that it is about an animal associated with memories. To make it look mystical, a serif font was chosen as the base (Fontleroy Brown), which was slightly altered to be more in tune with the character of the game. The shifted words in combination with the color transition make the logo look more dynamic. The border helps it standing out from the background and the stars as well as the purple colors are a direct reference to the starry background in the puzzle levels and the overall dreamy theme of _Paws of Memories_.
@@ -370,11 +380,14 @@ As the logo represents the game, it was important that it was in line with the v
 
 
 **Shine:** 9 Frames
+
 Shows a shine-effect to make the logo look more interesting during the start-screen. This effect is also a reference to the Polaroids.
 
 ![shine](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/da3ed337-bb19-47f1-b46e-f6ae04eb9cd6)
 
 ## 6.2 Fonts
+
+Shown below are the fonts and words used, pixelated. They are all used in UI Design. The arrows are for the gallery and symbolise to the player that the pages can be turned. The numbers 0-8 are for the hotbar display in puzzle levels. In addition, words like "Resume" or "Exit Game" have a normal and a highlighted version to show the player what they are selecting.
 
 ![font](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/fc8b59c6-581c-49bf-ade5-3cd257417e98)
 
@@ -415,16 +428,16 @@ The graphic below displays the art pipeline and shows, how the art-department wo
 **Moodboard Sources (From Left to Right, Top to Bottom)**
 
 -	https://www.pxfuel.com/en/desktop-wallpaper-epzob
--	Stardew Valley gameplay
--	Boulder Dash gameplay
+-	_Stardew Valley_ gameplay
+-	_Boulder Dash_ gameplay
 -	https://www.pxfuel.com/en/desktop-wallpaper-eylfg
 -	https://www.pinterest.de/pin/617626536415064146/
 -	https://diabolicalrabbit.com/cat-on-the-rooftop-pixel-art-and-animation-by-jaebum-joo/
 
-**Games Mentioned:**
+**Games m entioned:**
 
-* First Star Software, Mirrorsoft: “Boulder Dash”, Available for: Android, iOS, Acorn Electron, Atari Home Computer and 16 MORE; First Publication: 1984
-* ConcernedApe, Chucklefish: “Stardew Valley”, Available for: Android, iOS, Linux, macOS and 5 MORE; First Publication: 2016
+* First Star Software, Mirrorsoft: “_Boulder Dash_”, Available for: Android, iOS, Acorn Electron, Atari Home Computer and 16 MORE; First Publication: 1984
+* ConcernedApe, Chucklefish: “_Stardew Valley_”, Available for: Android, iOS, Linux, macOS and 5 MORE; First Publication: 2016
 
 
 Almost all graphics shown in this styleguide are upscaled and do not match their true size. The main reason for this is to have a better visual representation.

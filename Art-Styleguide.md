@@ -414,11 +414,28 @@ The compass helps the player navigate through the puzzle, as it shows the direct
 
 ![compass shinee](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/1a9952b6-7718-4b7d-a5ef-d25721fe019a)
 
-## 5.2 Menu
+## 5.2 Menu (192 x 167 Pixel)
 
-## 5.3 Dialogue UI
+The player has the possibility to go from the game to the ingame menu. Here he can continue the game, exit the game, or look at the gallery. The menu displays design is kept simplistic as well. By placing the “Menu” in the highlighted area, the player sees that he can only interact with the three lower options. To make the menu look a bit more interesting and refined, there are roundings towards the inside at the corners. At the top right, the cat sits on the menu with its back turned to the player and swishes its tail to make the menu-screen more fun to look at.
+
+![menu](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/6d43ef2b-bceb-4425-a1dc-60525dd547f3)
+
+**Swinging Tail:** 52 Frames
+
+![IngameFinal](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/03d72999-8a25-4686-9138-8e12127561c6)
+
+
+## 5.3 Dialogue UI (392 x 80 Pixel)
+
+Since dialogue is an essential part of the gameplay, it was important to make the design as readable as possible. Therefore, the dialogue window was kept clean and simple with the help of a clear layout. The design is reminiscent of Japanese RPG games; while there is space on the right for the portrait of the character you are talking to, the centre offers room for dialogue. Here, too, there are rounded corners facing inwards, similar to the menu display. The example picture includes the close-up shot of the grandmother when she was an adult.
+
+![Dialog](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/84acdc0a-7654-436e-a67f-9c21cb4b9142)
 
 ## 5.4 Game Over
+
+Since a game over does not evoke positive emotions amongst most players, the game over display aims to appear calm instead of presenting defeat. Thus, additional animations that indicate having lost were omitted. The cat slumbers on the “Game Over”-lettering. This is to show the player that a game over is not a bad thing, since they can continue to try.
+
+![Konzept](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/1d62e791-636c-42a2-b755-713e329f39fc)
 
 
 ***

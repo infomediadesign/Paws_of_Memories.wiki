@@ -52,6 +52,8 @@ The game "Paws of Memories" takes place in a cloud-covered and sheltering dream 
 
 The motivation to continue playing the game lies in the emotions that the game conveys. The music, colours and background story create an atmosphere that gives the player a warm, slightly melancholic feeling. In addition, the mementos that are gradually found give the incentive to find out more about the background story of the characters.
 
+
+
 ### 1.6.2 Pacing
 
 As Paws of Memories is a comfort game, the pace of the game is rather slow. It is more about engaging with the atmosphere and backstory of the characters than thrills. Nevertheless, the game does get a little faster and more exciting in phases with enemies, creating a change between slow and faster. There is no limiting time.
@@ -59,6 +61,27 @@ As Paws of Memories is a comfort game, the pace of the game is rather slow. It i
 ### 1.6.3 Interaction rate
 
 The player can use the arrow keys to move around a delimited area. In doing so, he can make clouds disappear in front of him, push trivial memories and make them fall, and collect nice memories. One type of enemy can be killed and one life is deducted from the player each time they come into contact with an enemy. Memories can be looked up afterwards in a photo album.
+
+### 1.6.4 Symetry
+
+The only opposing parties to the player are the Bubbles and the Enemies. The bubbles are more like traps than opponents. These two can prevent the player from winning the game and kill him. However, they do not have the same preconditions as the player, as I will show below:
+
+Player:
+- free movement on unoccupied tiles
+- free decision about actions
+- Possibility to interact with objects blocking the way
+
+Enemies:
+- systematic movement on unoccupied tiles (counter-clockwise), if not blocked
+- no decision-making power over movement or interaction
+- no interaction with objects (except polaroids)
+More detailed information in 4.4 Enemies.
+
+Bubbles:
+- "fall" in one of the 4 cardinal directions (depending on the type) if not blocked
+- no possibility of interaction
+
+Accordingly, _Paw of Memories_ is at best an asymmetrical game. However, since all actions of the opponents have to be triggered by the player and they do not actively react to the player's actions, but at best passively kill him, one **cannot really speak of an asymmetrical game**.
 
 ## 1.7 Player information
 

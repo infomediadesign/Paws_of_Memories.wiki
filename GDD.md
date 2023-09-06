@@ -328,21 +328,21 @@ td
 
 
 
-Element | Room 0 | Room 1 | Room 2 | Room 3
+Element | 0.0 | 0.1 | 0.2 | 0.3
 -- | -- | -- | -- | --
-Location | bedroom in farmhouse (Part of the   personality center of her mind) | night sky like, memory center of   woman's mind | night sky like, memory center of   woman's mind | night sky like, memory center of   woman's mind
-Gameplay | talking, walking | talking, walking, moving bars | walking/ digging, doging bubbles | walking/ digging, moving bars,   doging bubbles
-Objective | story and character input | bar itroduction | north bubble introduction | merge of blocks and north bubbles
-Story beat | Cat meets grandma in her mind and   talks to her. Due to her old age she is clearly confused and choatic. She   can't explain certain things, but is still very happy to see her old friend. | Cat enters the old woman's   confusing mind and finds herself in a maze of unimportant, slowing down   memory clutter. | Cat penetrates deeper into a more   befuddled area of the mind and finds the first bits of memory floating   around. However, these are inconsequential, distracting scraps that confuse   her on contact and end the mission. | The deeper she gets the more   chaotic the mind becomes. There are no memories to collect in this area, but   she has learned important things for her journey through the mind. She tries   to go.
+Location | bedroom in farmhouse (Part of the   personality center of her mind) | night sky like, cloud castle,   part of memory center of woman's mind | night sky like, cloud castle,   part of memory center of woman's mind | night sky like, cloud castle,   part of memory center of woman's mind
+Gameplay | NPC interaction, walking | walking, moving bars | walking/ digging close,   distance), doging bubbles (east) | walking/ digging, moving bars,   doging bubbles (east)
+Objective | story and character input | bar itroduction | east bubble introduction | merge of blocks and east bubbles
+Story beat | Cat meets grandma in her mind and   talks to her. Due to her old age she is clearly confused and choatic. She   can't explain certain things, but is still very happy to see her old friend. | Cat enters the old woman's   confusing mind and finds herself in a maze of unimportant, slowing down   memory clutter. | Cat voyages deeper into a more   befuddled area of the mind and finds the first bits of memory floating   around. However, these are inconsequential, distracting scraps that confuse   her on contact and end the mission. | The deeper she gets the more   chaotic the mind becomes. There are no memories to collect in this area, but   she has learned important things for her journey through the mind. She tries   to go.
 New Ability/ Item | - | - | - | -
 Enemies | - | - | - | -
-Mechanics | NPC dialouge | moveble bars (block each other,   have to be pushed in right directions (like rush hour)) | removeble clouds, bubbles which   fall northwise | moveble blocks, removeble clouds,   falling bubbles
+Mechanics | NPC dialouge | moveble bars (block each other,   have to be pushed in right directions -> horisontal, vertical (like rush   hour)) | removeble clouds, bubbles which   fall eastwise and kill when falling | moveble blocks, removeble clouds,   falling east bubbles
 NPC | old lady | - | - | -
 Amount of Collectibles | - | - | - | -
-Memory | talks a little bit about   relationship to cat and menatl state | - | - | -
+Memory | talks a little bit about   relationship to cat and mental state | - | - | -
 Stage of Life | old age | old age | old age | old age
-Style | sterile, hospital like, empty,   calm | chaotic but still clear | more chaotic, but still not   overwelming | a little demaged and confusing
-Colour mapping | cold sterile colors (life is   coming to an end) | bright colours infront of dark   voidlike background | more variety of bright colours | Chaotic mixture of everything
+Style | sterile, hospital like, empty,   calm | little bit maze like, yet   structured | more chaotic, but still not   overwelming | a little chaotic and confusing
+Colour mapping | cold sterile colors (life is   coming to an end) | bright colours in translucent   infront of dark voidlike background | Solid, monotonous, lighter   colours for the surrounding elements and bright splashes of colour to mark   the bubbles. | Chaotic mixture of everything,   distributed, not area-wide
 
 
 

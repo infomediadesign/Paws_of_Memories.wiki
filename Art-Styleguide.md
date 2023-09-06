@@ -229,7 +229,7 @@ Showing the fog-tile disappearing once the player walked on it. Animation has be
 
 
 ## 3.4 Bubble- Boulder (24 x 24 Pixel) 
-The bubbles represent one of the two core mechanics. Since they have four different predetermined directions in which they can fall, one color was chosen for each direction (which can also be found on the compass). That way, puzzle solving is more foreseeable which makes it less frustrating and more fun. Blue equals west, red equals north, yellow equals eats and pink equals south. Other than the color, the direction of fall is also indicated by the placement of the reflections on the bubble, to make it more intuitive.
+The bubbles represent one of the two core mechanics. Since they have four different predetermined directions in which they can fall, one color was chosen for each direction (which can also be found on the compass). That way, puzzle solving is more foreseeable which makes it less frustrating and more fun. Blue equals west, red equals north, yellow equals eats and pink equals south. Other than the color, the direction of fall is also indicated by the placement of the reflections on the bubble, to make it more intuitive. Colours such as green would have made it possible to distinguish the individual directions even more strongly, but as too many colours would make the game-screen look more confusing, it was decided not to use them. Bubbles (and Jelly) were chosen as stone-boulders or wooden boxes would not fit the lightness and dreaminess of the theme.
 
 ![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/3569260c-856f-4454-84cf-864510f43e4e)
 
@@ -412,4 +412,19 @@ The graphic below displays the art pipeline and shows, how the art-department wo
 
 # Notes
 
-- Almost all graphics shown in this styleguide are upscaled and do not match their true size. The main reason for this is to have a better visual representation.
+**Moodboard Sources (From Left to Right, Top to Bottom)**
+
+-	https://www.pxfuel.com/en/desktop-wallpaper-epzob
+-	Stardew Valley gameplay
+-	Boulder Dash gameplay
+-	https://www.pxfuel.com/en/desktop-wallpaper-eylfg
+-	https://www.pinterest.de/pin/617626536415064146/
+-	https://diabolicalrabbit.com/cat-on-the-rooftop-pixel-art-and-animation-by-jaebum-joo/
+
+**Games Mentioned:**
+
+* First Star Software, Mirrorsoft: “Boulder Dash”, Available for: Android, iOS, Acorn Electron, Atari Home Computer and 16 MORE; First Publication: 1984
+* ConcernedApe, Chucklefish: “Stardew Valley”, Available for: Android, iOS, Linux, macOS and 5 MORE; First Publication: 2016
+
+
+Almost all graphics shown in this styleguide are upscaled and do not match their true size. The main reason for this is to have a better visual representation.

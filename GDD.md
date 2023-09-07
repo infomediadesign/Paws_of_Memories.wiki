@@ -343,17 +343,19 @@ A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) 
 
 ## 4.5 Tiles
 
+There are some different types of tiles with different mechanics. This chapter lists the narrative and game design technical information. Art-specific information can be found in chapter [3. Puzzle-items and -objects](https://github.com/infomediadesign/Paws_of_Memories/wiki/Art-Styleguide/_edit#3-puzzle-items-and--objects) in the style guide.
+
 ### 4.5.1 Bubbles
 
 ![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/3569260c-856f-4454-84cf-864510f43e4e)
 
 Bubbles are trivial, distracting memories. They float around and have no real relevance for the mind. Therefore, they only disturb the cat on her mission. If she's prepared for them and touches them, she can simply decide not to collect them, but if the bubbles fall unexpectedly on the cat, they confuse her so much that she can't complete her mission. In the game, this means that the player can touch the static bubbles but will be killed by them when they fall.
 
-**types and mechanics**
+**Types**
 
 There are 4 different types of bubbles: one for each cardinal direction. Apart from the direction they fall, the only difference between the types is their appearance. The types can be distinguished by their colour and the position of the reflection. Before the beginning of level 1, when you are confronted with all the types, an NPC gives the player a compass, which assigns the colours to the cardinal directions. This serves as a cheat sheet if the correlation is forgotten.
 
-Mechanics:
+**Mechanics:**
 - are static when bocked with wall, polaroid or cloud
 - player und enemies are no blockade
 - are harmless when static
@@ -372,14 +374,23 @@ A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) 
 
 ![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/9edc396c-28f1-46fc-808f-af94f2963d1e)
 
+Bars are space-occupying, unnecessary clutter in the mind. They block access to the really important memories and cannot be removed. You can try to move them back and forth and use them for your own advantage, but they will always remain an annoying and complicating obstacle.
+
+**Mechanics**
+
+- can be moved in the direction they head by the curser (horrizontal or vertical)
+- They serve as a blockade for all moving objects
+- they can block each other
+- they are blocked by all occupied tiles
+- they cannot be dismantled or collected
+- if you release them with the mouse pointer, they remain in that place
+
 A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the Annex.
 
 ![bars](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/60f7a738-c603-432f-b9fe-d3b17e9002de)
 
-**mechanics**
-
-### 4.5.3 walls
-**mechanics**
+### 4.5.3 Walls
+**Mechanics**
 
 ## 4.6 Polaroids
 

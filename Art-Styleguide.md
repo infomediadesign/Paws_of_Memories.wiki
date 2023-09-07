@@ -36,8 +36,8 @@ The game has a top-down perspective (left) as well as a side-view perspective (r
 # 2. Characters
 The various characters that appear in _Paws of Memories_ are introduced and explained below. As they are important characters in the game, they all have a dark border to make them stand out against the background. In addition, each characters animations are shown.
 
-## 2.1 Cat – Playable Character (24 x 24 pixel)
-The cat is one of focal points of the story and thus forms one of the most important characters. For this reason, it has a relatively simple appearance to easily catch the eye of the player. It is strong in character, yet looks cute, which is why it has a large, round head and two dots on her forehead that look like drawn-together eyebrows. The blue fur on its tail shows that it is a supernatural creature, as blue has a mystical character that rarely occurs in nature. As the cat can be found in both, puzzle- and storyrooms, it is the only character that has spritesheets for the side-view (left) as well as the top-down perspective (right).
+## 2.1 Cat – Playable Character
+The cat is one of focal points of the story and thus forms one of the most important characters. For this reason, it has a relatively simple appearance to easily catch the eye of the player. It is strong in character, yet looks cute, which is why it has a large, round head and two dots on her forehead that look like drawn-together eyebrows. The blue fur on its tail shows that it is a supernatural creature, as blue has a mystical character that rarely occurs in nature. As the cat can be found in both, puzzle- and storyrooms, it is the only character that has spritesheets for the side-view (left) as well as the top-down perspective (right). Size: 24 x 24 pixel.
 
 ![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/385c5337-c1d3-4a17-86ee-8a8f07366cb0)
 
@@ -99,8 +99,8 @@ Can be split into 3 parts; sitting down (5 frames), laying down (5 frames), slee
 ## 2.2 Enemies
 The enemies are not only an obstacle for the player, but also a visual representation of negative memories that must be avoided. Their appearance is reminiscent of blazing flames that burn anyone who dares to come near them. Because of Paws of Memories being a puzzle game, it was avoided to make the enemies look too scary by giving them creepy features or by making them look absurd - That’s why they both have round features. However, don’t be mistaken! The sharp and pointy edges communicate clearly that you should not mess with them. Also, in comparison to other characters/ objects, these foes have a dark red outline, rather than a purple one, to easier identify them as a thread. 
 
-### Orange Spirit – Negative Memory (24 x 24 pixel)
-This unamused looking spirit embodies negative memories while making it harder for the player to navigate through the puzzle. While the warm colors might make one think of it as friendly, its facial expression is telling otherwise. Since this enemy can be defeated, it has an additional death animation, showing the spirit passing calmly since the cat made peace with a negative memory.
+### Orange Spirit – Negative Memory
+This unamused looking spirit embodies negative memories while making it harder for the player to navigate through the puzzle. While the warm colors might make one think of it as friendly, its facial expression is telling otherwise. Since this enemy can be defeated, it has an additional death animation, showing the spirit passing calmly since the cat made peace with a negative memory. Size: 24 x 24 pixel.
 
 ![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/234f841a-4073-4f8d-a494-28b5ab28f30a)
 
@@ -117,8 +117,8 @@ This unamused looking spirit embodies negative memories while making it harder f
  
 ![death](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/3df3ac35-af9f-4d48-94bd-2b88167582d0)
 
-### Purple Spirit – Traumatic Memory (24 x 24 Pixel)
-This enemytype is like the more feisy, older brother of the red spirit. It encapulates traumatic memories, thus not being able to be beaten. The purple flames indicate a flame that’s hotter than its red partner, making him look more dangerous. In comparison to the red spirit, this one also has a more grumpy-looking facial expression as well as a  bigger sprite overall.
+### Purple Spirit – Traumatic Memory
+This enemytype is like the more feisy, older brother of the red spirit. It encapulates traumatic memories, thus not being able to be beaten. The purple flames indicate a flame that’s hotter than its red partner, making him look more dangerous. In comparison to the red spirit, this one also has a more grumpy-looking facial expression as well as a  bigger sprite overall. Size: 24 x 24 pixel.
 
 ![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/01cbcea6-6a42-45e9-80cb-3065ea9dcc64)
 
@@ -193,8 +193,8 @@ An adventorous, young child that likes to roam around in the woods. Her youthnes
 # 3. Puzzle-items and -objects
 During the game, the player encounters many obstacles that have to be overcome and which, together with the collectibles, form the puzzle levels. These objects as well as the animations are shown below.
 
-## 3.1 Polaroid (24 x 24 Pixel)- Collectible
-Since _Paws of Memories_ is about reminiscing about old and meaningful memories one last time, they are symbolized by a warm colored, faded Polaroid-photo. To make it look more dynamic, the photo is shown at a slight angle. 
+## 3.1 Polaroid - Collectible
+Since _Paws of Memories_ is about reminiscing about old and meaningful memories one last time, they are symbolized by a warm colored, faded Polaroid-photo. To make it look more dynamic, the photo is shown at a slight angle. Size: 24 x 24 pixel.
 
 ![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/842d7b91-b117-4c79-a3be-da36406fbec0)
 
@@ -204,8 +204,8 @@ Shows the Polaroid with a shine-effect. This way, it is easier to catch the eye 
 
 ![shinyyy](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/4014edb6-9ff8-4116-a629-80eab5f7b790)
 
-## 3.2 Wall (24 x 24 Pixel each)
-Since the wall is indestructible, it is represented with large bricks. This also ensures that the screen is easier to read for the player because there is less detail. There are two different versions of the wall for greater variety, as well as a door through which the player passes to reach the next level. As a color, a cool toned purple was chosen as the walls shouldn’t stand out too much from the background, while also having a calming, yet mysterious effect. The round, warm door looks inviting and stands out from the cooler walls.
+## 3.2 Wall
+Since the wall is indestructible, it is represented with large bricks. This also ensures that the screen is easier to read for the player because there is less detail. There are two different versions of the wall for greater variety, as well as a door through which the player passes to reach the next level. As a color, a cool toned purple was chosen as the walls shouldn’t stand out too much from the background, while also having a calming, yet mysterious effect. The round, warm door looks inviting and stands out from the cooler walls. Size: 24 x 24 pixel each.
   
 ![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/fc639807-1755-472b-a8ec-fee9d160de6d)
 
@@ -228,8 +228,8 @@ Showing the fog-tile disappearing once the player walked on it. Animation has be
 ![byebye](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/2639cc78-65bd-4039-92d0-df0e5f51f549)
 
 
-## 3.4 Bubble- Boulder (24 x 24 Pixel) 
-The bubbles represent one of the two core mechanics. Since they have four different predetermined directions in which they can fall, one color was chosen for each direction (which can also be found on the compass). That way, puzzle solving is more foreseeable which makes it less frustrating and more fun. Blue equals west, red equals north, yellow equals eats and pink equals south. Other than the color, the direction of fall is also indicated by the placement of the reflections on the bubble, to make it more intuitive. Colours such as green would have made it possible to distinguish the individual directions even more strongly, but as too many colours would make the game-screen look more confusing, it was decided not to use them. Bubbles (and Jelly) were chosen as stone-boulders or wooden boxes would not fit the lightness and dreaminess of the theme.
+## 3.4 Bubble- Boulder
+The bubbles represent one of the two core mechanics. Since they have four different predetermined directions in which they can fall, one color was chosen for each direction (which can also be found on the compass). That way, puzzle solving is more foreseeable which makes it less frustrating and more fun. Blue equals west, red equals north, yellow equals eats and pink equals south. Other than the color, the direction of fall is also indicated by the placement of the reflections on the bubble, to make it more intuitive. Colours such as green would have made it possible to distinguish the individual directions even more strongly, but as too many colours would make the game-screen look more confusing, it was decided not to use them. Bubbles (and Jelly) were chosen as stone-boulders or wooden boxes would not fit the lightness and dreaminess of the theme. Size: 24 x 24 pixel.
 
 ![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/3569260c-856f-4454-84cf-864510f43e4e)
 
@@ -240,8 +240,8 @@ Shows the bubble falling, which causes it to get squashed.
 ![falling](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/475b2f43-56e9-4ffe-a734-579391626400)
   
 
-## 3.4 Jelly (Base: 24 x 72 / 72 x 24 Pixel, Adjustable Size)
-The jellies form the second core mechanic alongside the boulders. They can be controlled by the player so that the path is free for them to walk on. This asset consists of three base-tiles, however, you can make them longer/shorter at will by extending/leaving out the tile in the middle. Like with the boulder, the direction in which they can be slid is hinted at by the color.
+## 3.4 Jelly
+The jellies form the second core mechanic alongside the boulders. They can be controlled by the player so that the path is free for them to walk on. This asset consists of three base-tiles, however, you can make them longer/shorter at will by extending/leaving out the tile in the middle. Like with the boulder, the direction in which they can be slid is hinted at by the color. Size Base: 24 x 72 / 72 x 24 pixel, Adjustable Size.
 
 ![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/9edc396c-28f1-46fc-808f-af94f2963d1e)
 
@@ -259,9 +259,9 @@ Shows the jelly moving after the player slid them, which causes it to squash and
 Paws of Memories is a story-driven game, which requires a setting that allows the player to experience the story accordingly. Creating backgrounds and scenes that allow that is a crucial part of achieving this goal. An important aspect while making the following assets was “show, don’t tell”, so that the player can figure the story out by themselves via hints, which makes playing more interesting. Whereas backgrounds describe what they are, scenes consist mostly of animations that are played at designated areas and times in the game.
 
 ## 4.1 Backgrounds
-### Hub (270 x 480 Pixel)
+### Hub
 
-As the hub acts like a safe space for the player, a living room was chosen to help with the association of feeling relaxed and comfortable. Here, the player can also enter the individual levels. The floor is diagonally diamond-shaped to bring contrast into the room in terms of the rectangular objects. At the corners of the room are decorative objects that one might find in an old woman's living room. Interactable objects such as the gallery-book are highlighted when the player approaches to attract attention. In addition, a rug was placed under the table with the gallery-book to catch the players eye, making it clear that there is more than just decoration. The use of green tones is mainly used for the doors to make them clearly recognisable to the player.
+As the hub acts like a safe space for the player, a living room was chosen to help with the association of feeling relaxed and comfortable. Here, the player can also enter the individual levels. The floor is diagonally diamond-shaped to bring contrast into the room in terms of the rectangular objects. At the corners of the room are decorative objects that one might find in an old woman's living room. Interactable objects such as the gallery-book are highlighted when the player approaches to attract attention. In addition, a rug was placed under the table with the gallery-book to catch the players eye, making it clear that there is more than just decoration. The use of green tones is mainly used for the doors to make them clearly recognisable to the player. Size: 270 x 480 pixel.
 
 ![hub](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/69a128e2-a14a-429c-99a9-559dd4ab5aab)
 
@@ -285,30 +285,30 @@ Plays if the player interacts with the gallery in the hub.
 
 ![door2](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/eb972162-2c9c-45cf-a829-4f2c5fedd0ad)
 
-### Room- Grandmother (169 x 209 Pixel)
+### Room- Grandmother
 
-In the first room, the player is in the present and finds the woman in an old, sickly state. In keeping with the story, the environment was decorated similarly to a hospital room. The floor, wall and objects have been coloured in cooler colours here, to make it look more onerous. In addition, this room is the largest, as the player has access to two levels instead of one.
+In the first room, the player is in the present and finds the woman in an old, sickly state. In keeping with the story, the environment was decorated similarly to a hospital room. The floor, wall and objects have been coloured in cooler colours here, to make it look more onerous. In addition, this room is the largest, as the player has access to two levels instead of one. Size: 185 x 209 pixel.
 
 ![room 1](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/e755685b-887a-437a-a14a-bc717386d0cf)
 
 
-### Room- Adult (185 x 209 Pixel)
+### Room- Adult
 
-The second room represents the adult woman's room. The room is furnished with items that the woman might need to work, such as an alarm clock, keys and boots. As she just moved in, she hadn't had the time yet to think about decor too much.
+The second room represents the adult woman's room. The room is furnished with items that the woman might need to work, such as an alarm clock, keys and boots. As she just moved in, she hadn't had the time yet to think about decor too much. Size: 169 x 209 pixel.
 
 ![room 2](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/59622a92-0edb-46f2-8a78-de82ec2857be)
 
 
-### Room- Young Teenager (169 x 209 Pixel)
+### Room- Young Teenager
 
-In the last room, the player meets the woman as a little girl. The surroundings were also decorated accordingly. Above all, pink tones were used to indicate stereotypical preferences. The wall is a reference from the film "Toy Story", in which the main character has the same wallpaper. All three rooms include the cat's pillow to represent the relationship between the cat and the woman.
+In the last room, the player meets the woman as a little girl. The surroundings were also decorated accordingly. Above all, pink tones were used to indicate stereotypical preferences. The wall is a reference from the film "Toy Story", in which the main character has the same wallpaper. All three rooms include the cat's pillow to represent the relationship between the cat and the woman. Size: 169 x 209 pixel.
 
 ![room 3](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/f2aa03a6-7a7d-4085-9ba5-0288db28bdee)
 
 
-### Puzzle-Levels (270 x 480 Pixel)
+### Puzzle-Levels
 
-A calm, neutral and not too clustered background was chosen for the puzzle-levels to not distract the player. Stars are a reocurring theme that symbolize the otherwordliness and the wish to accomplish something magical.
+A calm, neutral and not too clustered background was chosen for the puzzle-levels to not distract the player. Stars are a reocurring theme that symbolize the otherwordliness and the wish to accomplish something magical. Size: 270 x 480 pixel.
 
 ![Background](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/24aba20d-bc42-4ba0-9855-8ecb1601ad45)
 
@@ -398,15 +398,15 @@ The following chapter shows assets that are used for UI design. Since UI design 
 
 ## 5.1 Hotbar
 
-### Display (166 x 28 Pixel)
+### Display
 
-This display is used in puzzle levels to inform the player about the current level (centre) and the area (right) in which he is currently located. In addition, the player can see how many collectibles still have to be collected in the form of polaroids (icon on the left). The numbers used can be found in chapter 6.2 about fonts. The display is at the top right of the screen. In order to see information as quickly as possible, it was decided not to embellish the display or use unnecessary text.
+This display is used in puzzle levels to inform the player about the current level (centre) and the area (right) in which he is currently located. In addition, the player can see how many collectibles still have to be collected in the form of polaroids (icon on the left). The numbers used can be found in chapter 6.2 about fonts. The display is at the top right of the screen. In order to see information as quickly as possible, it was decided not to embellish the display or use unnecessary text. Size: 166 x 28 pixel.
 
 ![hotbar](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/5dc90be6-cdb6-42af-8f16-2e84612641f9)
 
-### Compass (28 x 28 Pixel)
+### Compass
 
-The compass helps the player navigate through the puzzle, as it shows the direction in which the bubbles will fall. As the design of the bubbles hints at the direction of fall itself, the compass is only used for an extra if the player is unsure. Once the player gets the compass handed over by the grandma, a shine- animation will play. This way, the player is introduced to the compass and knows where to find it on the screen; on the top left corner.
+The compass helps the player navigate through the puzzle, as it shows the direction in which the bubbles will fall. As the design of the bubbles hints at the direction of fall itself, the compass is only used for an extra if the player is unsure. Once the player gets the compass handed over by the grandma, a shine- animation will play. This way, the player is introduced to the compass and knows where to find it on the screen; on the top left corner. Size: 28 x 28 pixel.
 
 ![compass](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/68a70af0-0430-4d58-a392-237d3aaa7d50)
 
@@ -414,9 +414,9 @@ The compass helps the player navigate through the puzzle, as it shows the direct
 
 ![compass shinee](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/1a9952b6-7718-4b7d-a5ef-d25721fe019a)
 
-## 5.2 Menu (192 x 167 Pixel)
+## 5.2 Menu
 
-The player has the possibility to go from the game to the ingame menu. Here he can continue the game, exit the game, or look at the gallery. The menu displays design is kept simplistic as well. By placing the “Menu” in the highlighted area, the player sees that he can only interact with the three lower options. To make the menu look a bit more interesting and refined, there are roundings towards the inside at the corners. At the top right, the cat sits on the menu with its back turned to the player and swishes its tail to make the menu-screen more fun to look at.
+The player has the possibility to go from the game to the ingame menu. Here he can continue the game, exit the game, or look at the gallery. The menu displays design is kept simplistic as well. By placing the “Menu” in the highlighted area, the player sees that he can only interact with the three lower options. To make the menu look a bit more interesting and refined, there are roundings towards the inside at the corners. At the top right, the cat sits on the menu with its back turned to the player and swishes its tail to make the menu-screen more fun to look at. Size: 192 x 167 pixel.
 
 ![menu](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/6d43ef2b-bceb-4425-a1dc-60525dd547f3)
 
@@ -425,9 +425,9 @@ The player has the possibility to go from the game to the ingame menu. Here he c
 ![IngameFinal](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/03d72999-8a25-4686-9138-8e12127561c6)
 
 
-## 5.3 Dialogue UI (392 x 80 Pixel)
+## 5.3 Dialogue UI
 
-Since dialogue is an essential part of the gameplay, it was important to make the design as readable as possible. Therefore, the dialogue window was kept clean and simple with the help of a clear layout. The design is reminiscent of Japanese RPG games; while there is space on the left for the portrait of the character you are talking to, the centre offers room for dialogue. Here, too, there are rounded corners facing inwards, similar to the menu display. The example picture includes the close-up shot of the grandmother when she was an adult.
+Since dialogue is an essential part of the gameplay, it was important to make the design as readable as possible. Therefore, the dialogue window was kept clean and simple with the help of a clear layout. The design is reminiscent of Japanese RPG games; while there is space on the left for the portrait of the character you are talking to, the centre offers room for dialogue. Here, too, there are rounded corners facing inwards, similar to the menu display. The example picture includes the close-up shot of the grandmother when she was an adult. Size: 392 x 80 pixel.
 
 ![Dialog](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/84acdc0a-7654-436e-a67f-9c21cb4b9142)
 
@@ -445,8 +445,8 @@ Since a game over does not evoke positive emotions amongst most players, the gam
 
 The logo for _Paws of Memories_ as well as the fonts and pixelated letterings and symbols used are explained below.
  
-## 6.1 Logo (195 x 107 Pixel)
-As the logo represents the game, it was important that it was in line with the vision of the game. The name suggests that it is about an animal associated with memories. To make it look mystical, a serif font was chosen as the base (Fontleroy Brown), which was slightly altered to be more in tune with the character of the game. The shifted words in combination with the color transition make the logo look more dynamic. The border helps it standing out from the background and the stars as well as the purple colors are a direct reference to the [background in the puzzle-levels](https://github.com/infomediadesign/Paws_of_Memories/wiki/Art-Styleguide#puzzle-levels-270-x-480-pixel) and the overall dreamy theme of _Paws of Memories_.
+## 6.1 Logo
+As the logo represents the game, it was important that it was in line with the vision of the game. The name suggests that it is about an animal associated with memories. To make it look mystical, a serif font was chosen as the base (Fontleroy Brown), which was slightly altered to be more in tune with the character of the game. The shifted words in combination with the color transition make the logo look more dynamic. The border helps it standing out from the background and the stars as well as the purple colors are a direct reference to the [background in the puzzle-levels](https://github.com/infomediadesign/Paws_of_Memories/wiki/Art-Styleguide#puzzle-levels-270-x-480-pixel) and the overall dreamy theme of _Paws of Memories_. Size: 195 x 107 pixel.
  
 ![sprite ee](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/8dd3e563-c2a8-4953-9de6-c6cc3d73d350)
 

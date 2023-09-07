@@ -524,40 +524,55 @@ In addition, the general difficulty of the puzzles in the levels is shown with a
 
 The **green graph** is the average of the other two graphs and represents the course of challenge for the player. It describes a slightly fluctuating but steadily rising curve, which indicates a pleasant game experience; not too boring, but not too exciting either.
 
-![Dramatugie](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/46238bc0-6ad8-4af2-86e0-0aee0b0d8a55)
+independently of the green graph, the **red graph** shows the presence of the enemies and how difficult they are to defeat. It is noticeable that it increases the difficulty of the levels (yellow graph) despite decreasing learning effort (blue graph). Thus, in the later course of the game, it is no longer the learning of new mechanics that is decisive for the difficulty of the levels, but the number and type of enemies.
+
+![WhatsApp Image 2023-09-08 at 01 38 21](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/3935e577-339b-4a44-93bb-ed172e212792)
 
 - **BS:** back story of the game; the life of the woman and the cat with is shown in the collected gallery pictures
 - **AP:** the woman is laying on her death bed and the cat decides to help her die a peacefull death -> she enters the womans mind
 - **PP1:** the cat has passed the tutorial for the basic mechanics and is given the compas to navigate by herself and find the lost memories -> Will she be able to find all the memories?
--** MP:** the cat has found the first gallery picture and is hopefull to find the rest aswell; she now enters a area with enemies
+- **MP:** the cat has found the first gallery picture and is hopefull to find the rest aswell; she now enters a area with enemies
 - **HP:** the pink enemy apears; this is the hardest obsticle, the final challenge to test her abilities
 - **PP2:** the cat passed level 3 and mastered the hardest puzzels with the pink enemies and collected all memories -> the game is won
--** E:** The cat managed to find all memories and reminds her friend of the beautyful life she had; the woman dies peacfully with her lifelong companion accompaning her
+- **E:** The cat managed to find all memories and reminds her friend of the beautyful life she had; the woman dies peacfully with her lifelong companion accompaning her
 
-I (Initiation): Level 0 - 1; the cat learns everything about the enviornment of the womans mind and gets to know the different stages of her mind -> at the end of level 1 all environmental mechanics are mastered
+**I (Initiation): Level 0 - 1**; the cat learns everything about the enviornment of the womans mind and gets to know the different stages of her mind -> at the end of level 1 all environmental mechanics are mastered
 
-II (Konfrontation): Level 2; the first type of enemy appears and the cat has to combine her knowlege to overcome this obsticle and collect the memories by killing the new enemy
+**II (Konfrontation): Level 2 - 3**; the first type of enemy appears and the cat has to combine her knowlege to overcome this obsticle and collect the memories by killing the new enemy
 
-III (Resolution): Level 3 + Outro; the cat surpasses level 3 and manages to master all obsticles and finds all memories -> she accomplished her mission
+**III (Resolution): Outro**; the cat passes level 3 and finds all memories -> she accomplished her mission and gets to help her friend
 
 ## 5.3 Level 0 (Tutorial)
 
 ### 5.3.1 Greyboxing and layout
 
-![level_0_1_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/ab994e52-29e0-4a87-9bf3-4bc8296383ba)
+The sketch shows the finished level in its raw form. Based on this, the greyboxing was created in Tiled. Only the colour palette was used as placeholder tiles. A [legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) for the greyboxing can be found in the annex.
+
+Overall, the sketch is much clearer and was therefore used as a template for creating the actual level file. Another reason to use the sketch as a template and not the greyboxing is the error rate when copying another intermediate step. A [legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) for the sketches can be found in the annex.
+
+**Level 0.1:**
 
 ![level 0 1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/de08513f-15fb-4851-95f5-bd6bd8d93eaf)
 
+![level_0_1_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/ab994e52-29e0-4a87-9bf3-4bc8296383ba)
 
-![level_0_2_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/9a0812d6-768a-4b83-9782-98dcc9a06aa9)
+<img width="240" alt="level_0_1" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/3b60d547-12d3-4612-9335-9e86a8d1da91">
+
+**Level 0.2:**
 
 ![level 0 2](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f261cf94-6992-4bd7-ab66-40648755df89)
 
+![level_0_2_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/9a0812d6-768a-4b83-9782-98dcc9a06aa9)
 
-![level_0_3_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/8fda2099-540b-4aaf-a5bd-0f2458c4ed3a)
+![level_0_2](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/5ccefde2-8472-45a1-ae2b-fcc8b25cc153)
+
+**Level 0.3:**
 
 ![level 0 3](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/5f15942d-f1b9-4668-8692-345974856bda)
 
+![level_0_3_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/8fda2099-540b-4aaf-a5bd-0f2458c4ed3a)
+
+![level_0_3](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/17e50fa1-51c4-4217-85ff-ed2e2ad8dd91)
 
 ### 5.3.2 Beatchart
 
@@ -653,13 +668,10 @@ Colour mapping | cold sterile colors (life is   coming to an end) | bright colou
 
 </html>
 
-
-### 5.3.3 Obsticles
-### 5.3.4 Arc of tension
-### 5.3.5 Flow chart
-### 5.3.6 Story
-### 5.3.7 NPC directions
-### 5.3.8 Placement in dramatugy
+### 5.3.3 Placement in dramatugy
+### 5.3.4 Level Progression
+### 5.3.5 Story
+### 5.3.6 NPC directions
 
 ## 5.4 Level 1
 
@@ -773,11 +785,10 @@ Colour   mapping | cold sterile colors (life is   coming to an end) | warm, brig
 </html>
 
 
-### 5.4.3 Placement in dramatugy and Obsticles
-### 5.4.4 Progression
+### 5.4.3 Placement in dramatugy
+### 5.4.4 Level Progression
 ### 5.4.5 Story
-### 5.4.6 Arc of tension
-### 5.4.7 NPC directions
+### 5.4.6 NPC directions
 
 
 ## 5.5 Level 2
@@ -892,11 +903,10 @@ Colour   mapping | warm, soothing colors (life is   at its peek, stress needs co
 </html>
 
 
-### 5.5.3 Placement in dramatugy and Obsticles
-### 5.5.4 Progression
+### 5.5.3 Placement in dramatugy
+### 5.5.4 Level Progression
 ### 5.5.5 Story
-### 5.5.6 Arc of tension
-### 5.5.7 NPC directions
+### 5.5.6 NPC directions
 
 
 ## 5.6 Level 3
@@ -1011,11 +1021,10 @@ Colour   mapping | wild mixture of bright colours   (life is colourfull and craz
 </html>
 
 
-### 5.6.3 Placement in dramatugy and Obsticles
-### 5.6.4 Progression
+### 5.6.3 Placement in dramatugy
+### 5.6.4 Level Progression
 ### 5.6.5 Story
-### 5.6.6 Arc of tension
-### 5.6.7 NPC directions
+### 5.6.6 NPC directions
 
 # 6. Assets and style guide
 
@@ -1122,4 +1131,6 @@ As some team members learn about new tools during game development, knowledge of
 
 ![Legende schrift](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/7a160199-81f0-4c03-a601-686949e00122)
 
+**Sketch:**
 
+![Skizze legende](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f7ef8404-bf31-4b00-b336-e206adb0e9b6)

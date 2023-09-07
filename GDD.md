@@ -148,6 +148,8 @@ The following diagram shows the global game state. It illustrates how to progres
 
 ## 3.2 Screens
 
+Further art-specific information can be found in Chapter [ 4. Backgrounds and Scenes](https://github.com/infomediadesign/Paws_of_Memories/wiki/Art-Styleguide#4-backgrounds-and-scenes) in the Stylguide.
+
 ### 3.2.1 Start screen
 The start screen is an animated image of the landscape around the country house in the evening sun. There is a small breeze and an empty swing sways slightly. The scenery and the accompanying music are intended to set the player in the melancholic, calming mood of the game.
 
@@ -220,7 +222,7 @@ The glue-in screen is always played after completing the third room of a level (
 
 ![Erinnerung3BuchOffen](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/489f629e-c377-4d12-8d5b-80cdbce8db7d)
 
-In level 1 and 2, the player is automatically redirected to the hub after the animation is completed. In level 3, however, the outro is played afterwards because the game has been completed.
+In level 1 and 2, the player is automatically redirected to the hub after the animation is completed. In level 3, however, the [outro](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#3211-outro) is played afterwards because the game has been completed.
 
 ### 3.2.10 Hub
 

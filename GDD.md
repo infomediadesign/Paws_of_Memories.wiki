@@ -205,8 +205,35 @@ Within the Level the differnet rooms are connected but still seperated through d
 When finishing the last room of a level and going through the exit door the player gets teleported into the Hub again.
 
 ### 3.2.8 Gallery
+
+The Gallery is a place where you can view all the [Polaroid pictures](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#462-gallery-pictures) you have collected. Since Polaroid pictures give input about the background story of the game and the characters, the Gallery allows the player to dive deeper into the game and possibly build a stronger bond with the characters. In addition, the gallery serves as a kind of reward, as it shows the achievements (Polaroids) of the completed levels.
+
+The Gallery is presented in the form of a photo book in which the Polaroids are glued. The pages as well as the photos are slightly yellowed, which can be explained by the long time period in which the photos were taken.
+
+![Erinnerung1](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/aa53bafb-d0bd-45b8-bac4-435c1d70b785)
+
+The Gallery can be accessed from different screens. You can access the Gallery from the Start menu, the Hub and the Pause menu. When you leave the Gallery, you return to the specific screens. Within the gallery, you navigate with A, D or <, >. (Navigation illustrated in the [global game state diagram](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#31-game-state-diagram))
+
 ### 3.2.9 Glue-in Screen
+
+The glue-in screen is always played after completing the third room of a level (except in the tutorial). It is more of an animation in which the Polaroid won is glued into the gallery. However, this screen does not remain open for long. Therefore, the player doesn't have much time to look at the picture and is tempted to look in the gallery to find out more about the entirety of Stroy. 
+
+![Erinnerung3BuchOffen](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/489f629e-c377-4d12-8d5b-80cdbce8db7d)
+
+In level 1 and 2, the player is automatically redirected to the hub after the animation is completed. In level 3, however, the outro is played afterwards because the game has been completed.
+
 ### 3.2.10 Hub
+
+After each completed level, the player spawns in the centre of the hub. The hub serves as a transitional space between the different levels. In the hub there are 3 doors with the inscriptions Level I -III and a photo book as the entrance to the [gallery](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#328-gallery).
+
+The hub represents the interior of the woman's country house and the story rooms represent her bedroom for the different phases of her life. The representation as a house is meant to reinforce the feeling of peace, safety and comfort that a home provides. The player should feel at home.
+
+![hub1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e78af489-4af4-4232-b83d-61026ad93c4a)
+
+Behind the doors are the story rooms of the different levels. In these, the player is told more about the story by [NPCs](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#43-npcs) from the various phases of the old woman's life. In addition, they can be used to enter the respective level.
+
+![raum1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/afc4bc85-6198-4974-aa7f-8587cd98d7e0)
+
 ### 3.2.11 Outro
 
 # 4. Game elements and mechanics

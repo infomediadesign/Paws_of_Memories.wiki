@@ -20,27 +20,27 @@ The aim of the game is to touch the player emotionally. As a spirit cat, the pla
 
 general:
 - The player can move vertically and horizonally
-- polaroids must be collected
+- [polaroids](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#46-polaroids) must be collected
 - all objects including the player funktion as blockades (if they are not killed or killing)
 - Clouds can be digged
 - player can dig by walking on clouds (or Polaroids), or by mining them from one tile away
 - falling bubbles kill the player on contact
-- Enemies kill the player on contact
-- _horizonal bars can be moved horrizontally by the curser_
+- [Enemies](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#44-enemies) kill the player on contact
+- _horizonal [bars](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#452-bars) can be moved horrizontally by the curser_
 - _vertical bars can be moved vertically by the curser_
 
 additional:
-- _bubbles fall in 4 direction (depending on typ) when they arn´t blocked_
+- _[bubbles](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#451-bubbles) fall in 4 direction (depending on typ) when they arn´t blocked_
 - orange Enemies can be destroyed by bubbles and drop two polaroids
 - _pink Enemies are immoratl and transform into orange Enemies when consuming polaroids_
 
-All mechanics that are not present in Boulder Dash are written in italics.
+All mechanics that are not present in Boulder Dash are written in _italics_.
 
 ## 1.5 Rules
 
 - in order to complete a room all polaroids must be collected
 - a room or level has to be completed before progressing to the next one
-- The player cannot go beyond the demarcated area
+- The player cannot go beyond the [demarcated area](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#324-ingame-screen)
 - if stuck or killed the player has the oportunity to restart the room
 - when leaving the game all progress is deleted
 - after finishing level 3.3 the game is won but the player can return to all Level (except the tutorial)
@@ -83,9 +83,9 @@ Enemies:
 - systematic movement on unoccupied tiles (counter-clockwise), if not blocked
 - no decision-making power over movement or interaction
 - no interaction with objects (except polaroids)
-More detailed information in 4.4 Enemies.
+More detailed information in [4.4 Enemies](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#44-enemies).
 
-Bubbles:
+[Bubbles](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#451-bubbles):
 - "fall" in one of the 4 cardinal directions (depending on the type) if not blocked
 - no possibility of interaction
 
@@ -162,7 +162,7 @@ The player can watch/listen to the image and the music for as long as he or she 
 
 The transition animation from the start screen makes the start menu look as if it is hovering just above the house in the evening sky. The player gets the feeling of diving further into the night sky. This already introduces the theme of the night sky in the level.
 
-In the menu, the player can choose between "Start Game", "Gallery" and "Exit Game". The navigation is illustrated above in the global game state diagram.
+In the menu, the player can choose between "Start Game", "Gallery" and "Exit Game". The navigation is illustrated above in the [global game state diagram](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#31-game-state-diagram).
 
 <img width="672" alt="start menu buttons" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/69090845-9203-4c1e-a802-a15278f79aec">
 
@@ -174,9 +174,9 @@ The **background** keeps to the theme of the night sky, which is introduced by t
 
 ![ingame background](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/c33e93d8-7a9c-4adf-af32-06e4e8ccd982)
 
-The actual **level overlay** is 20x10 tiles and contains different types of tiles. However, each level has a barrier of 1 tile walls around the edges. This leads to a reduction of the level size to 18x8 tiles. The different types of tiles used can be found in chapter 4.5 Tiles. However, all levels have in common that they have an entrance and an exit, as well as a spwanpoint for the character.
+The actual **level overlay** is 20x10 tiles and contains different types of tiles. However, each level has a barrier of 1 tile walls around the edges. This leads to a reduction of the level size to 18x8 tiles. The different types of tiles used can be found in chapter [4.5 Tiles](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#45-tiles). However, all levels have in common that they have an entrance and an exit, as well as a spwanpoint for the character.
 
-Here as an example Level 1.1.
+Here as an example [Level 1.1](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#54-level-1).
 
 <img width="673" alt="ingame" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/853e11ec-a087-4ff1-a53e-1e4c87d3fca6">
 
@@ -184,7 +184,7 @@ The **horbar** also consists of several parts. In the upper right-hand corner th
 
 ### 3.2.5 Pause menu
 
-The pause menu is an overlay to the ingame screen. It covers the centre of the ingame screen with a square label, on the upper right corner of which sits an animated cat looking into the level. In the menu you can choose between "Resume", "Gallery" and "Menu". (The navigation is illustrated in the global game state diagram.) If the player is in the pause menu, the level is frozen in the background.
+The pause menu is an overlay to the ingame screen. It covers the centre of the ingame screen with a square label, on the upper right corner of which sits an animated cat looking into the level. In the menu you can choose between "Resume", "Gallery" and "Menu". (The navigation is illustrated in the [global game state diagram](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#31-game-state-diagram).) If the player is in the pause menu, the level is frozen in the background.
 
 <img width="671" alt="pause menu" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/02e236ed-430c-465f-a4bb-58b098027592">
 

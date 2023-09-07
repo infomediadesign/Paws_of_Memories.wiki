@@ -216,8 +216,8 @@ Showing the door opening once the player reached it and interacted with it.
  
 ![door opening](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/dd191ff5-6e93-405f-a373-eb02682681a2)
 
-## 3.3 Fog (Each tile: 24 x 24 Pixel, Adjustable Size)
-The fog acts similarly to a wall, but the player can walk through it, which explains the same color association with cool lilac. It has been given a light, fluffy appearance with round elements to make it look softer. Depending on the area, the fog changes its appearance to look more coherent. 
+## 3.3 Fog
+The fog acts similarly to a wall, but the player can walk through it, which explains the same color association with cool lilac. It has been given a light, fluffy appearance with round elements to make it look softer. Depending on the area, the fog changes its appearance to look more coherent. Size each tile: 24 x 24 Pixel, Adjustable Size
 
 ![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/fcc0777b-5e25-4631-9f49-2ebeba3f9cf3)
 

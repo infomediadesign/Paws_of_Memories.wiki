@@ -386,6 +386,10 @@ Plays if the player turns the pages in the gallery via the arrows. As there are 
 
 
 ### Intro
+
+![intro](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/e5085772-3f8c-4093-8382-15357b54d520)
+
+
 ### Outro
 
 

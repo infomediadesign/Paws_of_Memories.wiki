@@ -271,7 +271,11 @@ From all these states it is possible for the character to collect polaroids. How
 The player character can be killed by falling bubbles of any kind and contact with enemies. This is possible from all movement states and leads to a reset of the level. This diagram refers to the movement diagram above. 
 
 ### 4.2.2 Mechanics
-**Movement**
+
+- can run horizontally and vertically
+- can´t pass through walls, bars and bubbles
+- can interact with polaroids and clouds by walking on them or from one tile distance (digging/collecting)
+- dies on contact with falling bubbles or enemies
 
 ## 4.3 NPCs
 
@@ -281,20 +285,21 @@ A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) 
 
 ### 4.3.1 Types and mechanics
 
-### 4.3.2 ingame
-
 ## 4.4 Enemies
-(story und Erklärung)
-### 4.4.1 State diagram
 
-A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the Annex.
+![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/234f841a-4073-4f8d-a494-28b5ab28f30a)
+![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/01cbcea6-6a42-45e9-80cb-3065ea9dcc64)
 
-![gEnemy](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/d19dd9cc-ae53-4f32-9d4f-9d37e6fa21ec)
+Besides the beautiful memories in life (Polaroids), there are of course also not so beautiful or even traumatic memories. These are part of life and are represented in this game in the form of orange and pink ghosts. 
 
-![lEnemy](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/31c5c70f-3021-4a95-bfab-b3216623e3c4)
+The aim of the game is firstly not to remind the woman of the negative memories, i.e. not to touch the enemies, and secondly to help her overcome these negative memories so that she can make peace with them. Overcoming the memories, i.e. defeating the enemies, is different for the two ghosts. 
 
-### 4.4.2 Types and mechanics
-There are two diefferent types of enemies: the orange and the pink ghost. Both represent bad memories and harm the player when touching him. 
+The orange ghost can be defeated with falling bubbles. In real life, negative experiences can be overcome by distraction with trivial things and the new perspective created by the distance. The mechanic of killing the enemies with bubbles alludes to this method.
+
+Pink ghosts are traumatic memories. They cannot be overcome simply by distraction. These memories have to be dealt with more deeply. Sometimes you manage to put the sad memories into perspective with beautiful memories, even if it is only the achievement of finally being able to come to deal with them. It works similarly in our game. The pink ghosts first have to collect Polaroids in order to transform into orange enemies and thus become defeatable.
+
+### 4.4.1 Types and mechanics
+There are two diefferent types of enemies: the orange and the pink ghost. Both represent bad memories and kill the player when touching him. 
 
 **orange ghost**
 
@@ -302,11 +307,11 @@ mechanics:
 
 - can´t pass clouds, walls, bars, bubbles, collectibles
 - can be killed by falling bubbles
-- dropps one collectible when dead
+- dropps two collectible when dead
 
 movement:
 
-- moves through free space contra clockwise
+- moves counterclockwise through unoccupied tiles along occupied tiles
 - moves horizontally and vertically
 - moves slower than the player
 
@@ -320,9 +325,21 @@ mechanics:
 
 movement:
 
-- moves through free space contra clockwise
+- moves counterclockwise through unoccupied tiles along occupied tiles
 - moves horizontally and vertically
 - moves as fast as the player
+
+### 4.4.2 State diagram
+
+A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the Annex.
+
+**Orange Ghost:**
+
+![gEnemy](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/d19dd9cc-ae53-4f32-9d4f-9d37e6fa21ec)
+
+**Pink Ghost:**
+
+![lEnemy](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/31c5c70f-3021-4a95-bfab-b3216623e3c4)
 
 ## 4.5 Tiles
 

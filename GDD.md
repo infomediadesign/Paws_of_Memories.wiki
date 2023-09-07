@@ -159,6 +159,9 @@ The player can watch/listen to the image and the music for as long as he or she 
 
 ### 3.2.2 Intro
 ### 3.2.3 Start menu
+
+
+
 ### 3.2.4 Ingame screen
 ### 3.2.5 Pause menu
 ### 3.2.6 Death screen

@@ -427,7 +427,7 @@ The player has the possibility to go from the game to the ingame menu. Here he c
 
 ## 5.3 Dialogue UI (392 x 80 Pixel)
 
-Since dialogue is an essential part of the gameplay, it was important to make the design as readable as possible. Therefore, the dialogue window was kept clean and simple with the help of a clear layout. The design is reminiscent of Japanese RPG games; while there is space on the right for the portrait of the character you are talking to, the centre offers room for dialogue. Here, too, there are rounded corners facing inwards, similar to the menu display. The example picture includes the close-up shot of the grandmother when she was an adult.
+Since dialogue is an essential part of the gameplay, it was important to make the design as readable as possible. Therefore, the dialogue window was kept clean and simple with the help of a clear layout. The design is reminiscent of Japanese RPG games; while there is space on the left for the portrait of the character you are talking to, the centre offers room for dialogue. Here, too, there are rounded corners facing inwards, similar to the menu display. The example picture includes the close-up shot of the grandmother when she was an adult.
 
 ![Dialog](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/84acdc0a-7654-436e-a67f-9c21cb4b9142)
 

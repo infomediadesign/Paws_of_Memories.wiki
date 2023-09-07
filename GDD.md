@@ -184,11 +184,18 @@ The **horbar** also consists of several parts. In the upper right-hand corner th
 
 ### 3.2.5 Pause menu
 
-The pause menu is an overlay to the ingame screen. It covers the centre of the ingame screen with a square label, on the upper right corner of which sits an animated cat looking into the level. In the menu you can choose between "Resume", "Gallery" and "Menu". (The navigation is illustrated in the [global game state diagram](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#31-game-state-diagram).) If the player is in the pause menu, the level is frozen in the background.
+The pause menu is an overlay to the ingame screen. It covers the centre of the ingame screen with a square label, on the upper right corner of which sits an animated cat looking into the level. In the menu you can choose between "Resume", "Gallery" and "Menu". (The navigation is illustrated in the [global game state diagram](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#31-game-state-diagram).) If the player is in the pause menu, the **level is frozen** in the background.
 
 <img width="671" alt="pause menu" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/02e236ed-430c-465f-a4bb-58b098027592">
 
 ### 3.2.6 Death screen
+
+When the player dies, the death animation is played and then the death screen is displayed. It consists of the same background as the ingame screen and a menu with the heading "Game Over". Overall, the player should not be frustrated or stressed by the death in the level. That is why the music and the images of the scarfing cat in the death screen are kept in a calm mood. It's about puzzling and not about winning. Death is not so bad ...
+
+The player can now choose between "Restart Game" and "Exit". (Navigation in the [game state diagram](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#31-game-state-diagram))
+
+<img width="673" alt="death screen" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/26ff54a9-6ce6-4d41-a103-92660e07f220">
+
 ### 3.2.7 Room transit screen
 
 The Player always starts at the centre of the Game Hub. There he can choose which door/ level he wants to enter (if the door is open). The introduction rooms of all levels are connected to the Hub and can be entered freely after completing a levle. They optain the relating NPC with which the player can talk. To start a levle the player has to go through the other door in the introduction rooms. 

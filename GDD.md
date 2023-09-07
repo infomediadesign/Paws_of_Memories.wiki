@@ -345,15 +345,32 @@ A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) 
 
 ### 4.5.1 Bubbles
 
+![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/3569260c-856f-4454-84cf-864510f43e4e)
+
+Bubbles are trivial, distracting memories. They float around and have no real relevance for the mind. Therefore, they only disturb the cat on her mission. If she's prepared for them and touches them, she can simply decide not to collect them, but if the bubbles fall unexpectedly on the cat, they confuse her so much that she can't complete her mission. In the game, this means that the player can touch the static bubbles but will be killed by them when they fall.
+
+**types and mechanics**
+
+There are 4 different types of bubbles: one for each cardinal direction. Apart from the direction they fall, the only difference between the types is their appearance. The types can be distinguished by their colour and the position of the reflection. Before the beginning of level 1, when you are confronted with all the types, an NPC gives the player a compass, which assigns the colours to the cardinal directions. This serves as a cheat sheet if the correlation is forgotten.
+
+Mechanics:
+- are static when bocked with wall, polaroid or cloud
+- player und enemies are no blockade
+- are harmless when static
+- fall in spezific direction when not blocked until they are blocked again
+- kill player and enemies on contact in falling state
+
+![compass](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/68a70af0-0430-4d58-a392-237d3aaa7d50)
+
 **state diagram**
 
 A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the Annex.
 
 ![bubble](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/52e63ea6-88da-4e0e-93a4-e999d384e568)
 
-**types and mechanics**
-
 ### 4.5.2 bars
+
+![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/9edc396c-28f1-46fc-808f-af94f2963d1e)
 
 A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the Annex.
 

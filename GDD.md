@@ -307,7 +307,7 @@ mechanics:
 
 - can´t pass clouds, walls, bars, bubbles, collectibles
 - can be killed by falling bubbles
-- dropps two collectible when dead
+- drops two collectibles randomly in the 9 surrounding unoccupied tiles when dead
 
 movement:
 
@@ -390,13 +390,27 @@ A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) 
 ![bars](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/60f7a738-c603-432f-b9fe-d3b17e9002de)
 
 ### 4.5.3 Walls
-**Mechanics**
 
 ### 4.5.4 Clouds
 
 ## 4.6 Polaroids
 
+Collecting the Polaroids is the overall goal of the game. There are two objects called Polaroids: the ingame collectibles and the gallery pictures. Actually, the ingame collectibles are just many small pieces of the individual gallery pictures. Therefore there are many ingame collectibles in the rooms but only one gallery picture per level. (There are neither in the tutorial).
+
 ### 4.6.1 Collectibles ingame
+
+![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/842d7b91-b117-4c79-a3be-da36406fbec0)
+
+The collectibles ingame can be found in almost all rooms (the exact number can be found in the [beatcharts](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#542-beatchart)). Either they are already lying around somewhere, or they have to be obtained by killing orange enemies. They can be collected by the player as well as by pink enemies. They are necessary to complete the level and open the door to the next room (with the exception of the turorial).
+
+Collectibles represent the beautiful memories the cat wants to remind the woman of. They are represented as small yellowed Polaroids to illustrate the nostalgic value of these "old" photos/memories.
+
+**Mechanics:**
+
+- must be collected to complete the room
+- can be collected by players and pink enemies
+- are a blockade for bubbles, bars and orange enemies
+- they can either lie around or be dropped by dead orange Enemies
 
 A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the Annex.
 
@@ -404,7 +418,27 @@ A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) 
 
 ### 4.6.2 Gallery Pictures
 
-Three different types of memory polariods which are shown after each levle is accomplished.
+Always after the 3rd room of level 1-3 an animation is played, which shows the Gallery Polaroid won in the level. These Polaroids are always an elaborated artwork of the phase of life of the woman the level is about. For example, the first polaroids shows the old woman and the cat sitting on the veranda of the country house. 
+
+These polaroids tell a little about the background story of the game and the life of the woman, her most important moments in life. These memories are the reason why the cat pokes around in the woman's mind.
+
+**Level 1: old age**
+
+![Erinnerung1](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/aa53bafb-d0bd-45b8-bac4-435c1d70b785)
+
+The first great memory is one of the leatest. It shows the woman and the cat enjoying a sunset on the veranda of their shared house. For the woman, this passage means a happy retirement and no regerts in life.
+
+**Level 2: adult**
+
+![Erinnerung2](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/6a6346b7-df16-4406-bb45-af87e1f7f6f0)
+
+The secound polaroids shows the purchase of the country house the game takes place in. This memory represents the feeling of success and fulfilled dreams in this phase of life. 
+
+**Level 3: teenage**
+
+![Erinnerung3](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/1c050e71-49ff-4b47-9bf8-d5df19605291)
+
+The last polaroid pictures the first time the cat and the woman met in the middle of the forrest. This is one of her oldest and dearest memories, because on this day she found her best friend. With this memory, the game is finished and the woman can die peacefully.
 
 # 5. Level Design
 

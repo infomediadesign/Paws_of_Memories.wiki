@@ -160,10 +160,34 @@ The player can watch/listen to the image and the music for as long as he or she 
 ### 3.2.2 Intro
 ### 3.2.3 Start menu
 
+The transition animation from the start screen makes the start menu look as if it is hovering just above the house in the evening sky. The player gets the feeling of diving further into the night sky. This already introduces the theme of the night sky in the level.
 
+In the menu, the player can choose between "Start Game", "Gallery" and "Exit Game". The navigation is illustrated above in the global game state diagram.
+
+<img width="672" alt="start menu buttons" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/69090845-9203-4c1e-a802-a15278f79aec">
 
 ### 3.2.4 Ingame screen
+
+The ingame screen consists of three parts: the background, the actual level and the hotbar.
+
+The **background** keeps to the theme of the night sky, which is introduced by the start screens. It consists of a dark blue to purple night sky with some animated twinkling stars. There is no moon, as this would distract from the level content.
+
+![ingame background](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/c33e93d8-7a9c-4adf-af32-06e4e8ccd982)
+
+The actual **level overlay** is 20x10 tiles and contains different types of tiles. However, each level has a barrier of 1 tile walls around the edges. This leads to a reduction of the level size to 18x8 tiles. The different types of tiles used can be found in chapter 4.5 Tiles. However, all levels have in common that they have an entrance and an exit, as well as a spwanpoint for the character.
+
+Here as an example Level 1.1.
+
+<img width="673" alt="ingame" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/853e11ec-a087-4ff1-a53e-1e4c87d3fca6">
+
+The **horbar** also consists of several parts. In the upper right-hand corner there is a display showing the number of Polaroids already collected and those still to be collected, which level you are in out of how many levels, and the room you are in. In the centre above the level overlay is the name of the game and in the left corner, from level 1.1 onwards, there is a compass for better understanding of the bubbles. (The FPS number as shown in the screenshot is not visible in the final level).
+
 ### 3.2.5 Pause menu
+
+The pause menu is an overlay to the ingame screen. It covers the centre of the ingame screen with a square label, on the upper right corner of which sits an animated cat looking into the level. In the menu you can choose between "Resume", "Gallery" and "Menu". (The navigation is illustrated in the global game state diagram.) If the player is in the pause menu, the level is frozen in the background.
+
+<img width="671" alt="pause menu" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/02e236ed-430c-465f-a4bb-58b098027592">
+
 ### 3.2.6 Death screen
 ### 3.2.7 Room transit screen
 

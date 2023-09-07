@@ -192,15 +192,17 @@ The pause menu is an overlay to the ingame screen. It covers the centre of the i
 
 When the player dies, the death animation is played and then the death screen is displayed. It consists of the same background as the ingame screen and a menu with the heading "Game Over". Overall, the player should not be frustrated or stressed by the death in the level. That is why the music and the images of the scarfing cat in the death screen are kept in a calm mood. It's about puzzling and not about winning. Death is not so bad ...
 
-The player can now choose between "Restart Game" and "Exit". (Navigation in the [game state diagram](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#31-game-state-diagram))
+The player can now choose between "Restart Game" and "Menu". (Navigation in the [game state diagram](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#31-game-state-diagram))
 
 <img width="673" alt="death screen" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/26ff54a9-6ce6-4d41-a103-92660e07f220">
 
 ### 3.2.7 Room transit screen
 
-The Player always starts at the centre of the Game Hub. There he can choose which door/ level he wants to enter (if the door is open). The introduction rooms of all levels are connected to the Hub and can be entered freely after completing a levle. They optain the relating NPC with which the player can talk. To start a levle the player has to go through the other door in the introduction rooms. 
+Within the Level the differnet rooms are connected but still seperated through doors. Therefore, leaving one room results in loading the next one. During the loading process, the level transit screen is displayed. It consists of two archways floating in the night sky. An animation is played depicting cat paws running from one archway to the other and thus into the entrance door of the next level. This reinforces the player's feeling that he really has to fight his way through a labyrinth of interconnected rooms. 
 
-Within the Level the rooms are also connected but still seperated through doors. Therefore, leaving one room results in loading the next one. When finishing the last room of a level and going through the exit door the player gets teleported into the Hub again.
+![Sprite-0001](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/3d99bf16-45f4-4480-ab3e-9604b8a677b2)
+
+When finishing the last room of a level and going through the exit door the player gets teleported into the Hub again.
 
 ### 3.2.8 Gallery
 ### 3.2.9 Glue-in Screen
@@ -305,6 +307,8 @@ Three different types of memory polariods which are shown after each levle is ac
 ![level_state](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f2dd445a-36f1-4ac4-a09d-4869d93ffc65)
 
 ## 5.2 Layout
+
+The Player always starts at the centre of the Game Hub. There he can choose which door/ level he wants to enter (if the door is open). The introduction rooms of all levels are connected to the Hub and can be entered freely after completing a levle. They optain the relating NPC with which the player can talk. To start a levle the player has to go through the other door in the introduction rooms. 
 
 ### 5.2.1 Level progression and dramatugy
 *obstical Planung*

@@ -355,14 +355,14 @@ Bubbles are trivial, distracting memories. They float around and have no real re
 
 There are 4 different types of bubbles: one for each cardinal direction. Apart from the direction they fall, the only difference between the types is their appearance. The types can be distinguished by their colour and the position of the reflection. Before the beginning of level 1, when you are confronted with all the types, an NPC gives the player a compass, which assigns the colours to the cardinal directions. This serves as a cheat sheet if the correlation is forgotten.
 
+![compass](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/68a70af0-0430-4d58-a392-237d3aaa7d50)
+
 **Mechanics:**
 - are static when bocked with wall, polaroid or cloud
 - player und enemies are no blockade
 - are harmless when static
 - fall in spezific direction when not blocked until they are blocked again
 - kill player and enemies on contact in falling state
-
-![compass](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/68a70af0-0430-4d58-a392-237d3aaa7d50)
 
 **state diagram**
 
@@ -391,6 +391,8 @@ A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) 
 
 ### 4.5.3 Walls
 **Mechanics**
+
+### 4.5.4 Clouds
 
 ## 4.6 Polaroids
 
@@ -463,9 +465,18 @@ After completing the last level the game is won. A outro sequence is initiated t
 
 ![level_0_1_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/ab994e52-29e0-4a87-9bf3-4bc8296383ba)
 
+![level 0 1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/de08513f-15fb-4851-95f5-bd6bd8d93eaf)
+
+
 ![level_0_2_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/9a0812d6-768a-4b83-9782-98dcc9a06aa9)
 
+![level 0 2](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f261cf94-6992-4bd7-ab66-40648755df89)
+
+
 ![level_0_3_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/8fda2099-540b-4aaf-a5bd-0f2458c4ed3a)
+
+![level 0 3](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/5f15942d-f1b9-4668-8692-345974856bda)
+
 
 ### 5.3.2 Beatchart
 
@@ -681,17 +692,12 @@ Colour   mapping | cold sterile colors (life is   coming to an end) | warm, brig
 </html>
 
 
-### 5.4.3 Obsticles
-### 5.4.4 Arc of tension
-### 5.4.5 Flow chart
-
-The flow chart discribes every possible way the player could take to complete the level and its puzzles, including all consequences of his actions.
-
-[Flow Chart Level 1 version 2.pdf](https://github.com/infomediadesign/Paws_of_Memories/files/11715383/Flow.Chart.Level.1.version.2.pdf)
-
-### 5.4.6 Story
+### 5.4.3 Placement in dramatugy and Obsticles
+### 5.4.4 Progression
+### 5.4.5 Story
+### 5.4.6 Arc of tension
 ### 5.4.7 NPC directions
-### 5.4.8 Placement in dramatugy
+
 
 ## 5.5 Level 2
 
@@ -805,23 +811,130 @@ Colour   mapping | warm, soothing colors (life is   at its peek, stress needs co
 </html>
 
 
-### 5.5.3 Obsticles
-### 5.5.3 Arc of tension
-### 5.5.4 Flow chart
+### 5.5.3 Placement in dramatugy and Obsticles
+### 5.5.4 Progression
 ### 5.5.5 Story
-### 5.5.6 NPC directions
-### 5.5.8 Placement in dramatugy
+### 5.5.6 Arc of tension
+### 5.5.7 NPC directions
+
 
 ## 5.6 Level 3
 
 ### 5.6.1 Greyboxing and layout
+
+<img width="240" alt="level_3_1_gb" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/9545d6ed-39a8-4d38-bd78-6b5c1584b116">
+
+<img width="240" alt="level_3_2_gb" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e7980e5e-08a2-4944-9b91-d76f4d217c32">
+
+<img width="240" alt="level_3_3_gb" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f7be1492-ba47-4b3b-a071-cd568ae68a1a">
+
 ### 5.6.2 Beatchart
-### 5.6.3 Obsticles
-### 5.6.3 Arc of tension
-### 5.6.4 Flow chart
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/tabea/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/tabea/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.79in .7in .79in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{vertical-align:top;
+	white-space:normal;}
+.xl64
+	{text-align:left;
+	vertical-align:top;
+	white-space:normal;}
+.xl65
+	{background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl66
+	{vertical-align:top;
+	background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl67
+	{mso-number-format:"dd\/\\ mmm";
+	background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+Element | 3.0 | 3.1. | 3.2. | 3.3.
+-- | -- | -- | -- | --
+Location | Children's room (Part of the   personality center of her mind) | night sky like, cloud castle,   part of memory center of woman's mind | night sky like, cloud castle,   part of memory center of woman's mind | night sky like, cloud castle,   deep part of memory center of woman's mind
+Gameplay | NPC interaction, walking | walking/ digging, moving bars,   dodging/ killing orange enemy, dodging pink enemies, collecting polaroids | walking/ digging, moving bars,   dodging/ killing orange enemy, dodging pink enemies, collecting polaroids | walking/ digging, moving bars,   dodging/ killing orange enemy, dodging pink enemies, collecting polaroids
+Objective | story and character input | pink enemy introduction   (importality, transformation to orange mortal enemy when consuming polaroids) | everything is included, now it   just gets harder | everything is included, now it   just gets harder
+Story   beat | In childhood, everything is so   much more colourful and crazy than in the rest of life. So the teenage woman   is much more energetic, but also much more sensitive. The smallest things can   be the most beautiful, but the more drastic are bad experiences. These wounds   may never heal properly again ... | Traumatic memories cannot be   overcome simply by distraction. It takes a little more than that. However, if   you deal with them and perhaps find a few good memories in them, even if it   is only the people who supported you, they may seem more bearable over time.   It is not easy, but the success of overcoming them is a beautiful memory that   is worth working for. | the old woman is on the edge of   dying and everything comes together. It get’s harder and harder to navigate   through her mind as she slowly begins to die. | Her life is comming to an end.   Her mind is falling a part. A lot of structure just disapears and only the   different memories remain. But they are vanising aswell. The cat doesn´t have   a lot time to collect the last memories. She hast to return back to reality   after collecting this last precious memory.
+Item | - | - | - | -
+Enemies | - | 2x pink | 1x pink | 2x pink
+Mechanics | NPC dialouge | removeble clouds,  collectible polaroids, walking pink enemies   who can kill on contact, cannot be killed and transform into mortal orange   enemies in contact with polartoids, movble bars, falling bubbles | removeble clouds, falling   bubbles, walking/killing orange enemies, collectible polaroids | moveble bars, removeble clouds,   falling bubbles, walking/ killing orange enemies, collectible polaroids
+NPC | teenage woman | - | - | -
+Amount of   Collectibles | - | 2 + 4 from enemies= 6 | 2 + 2 from enemies= 4 | 2 + 4 from enemy= 6
+Memory | input about mental state and   obsticals in live | - | - | The first time the cat and the   woman met in the middle of the forrest is the last memory the old woman sees   before she dies.
+Stage of   Life | young age | young age | young age | young age
+Style | colourfull, untidy, childlike | relating to the life phase,   colourfull and chaotic, hard to keep the overview | more complicated, a little   confusing | clearer, no structure anymore
+Colour   mapping | wild mixture of bright colours   (life is colourfull and crazy with the fantasy of a child) | bright colours infront of dark   voidlike background, vibrant pink (orange) for enemy (and bright colour for   polaroid) | bright colours infront of dark   voidlike background, vibrant pink (orange) for enemy (and bright colour for   polaroid) | bright colours infront of dark   voidlike background, vibrant pink (orange) for enemy (and bright colour for   polaroid)
+
+
+
+</body>
+
+</html>
+
+
+### 5.6.3 Placement in dramatugy and Obsticles
+### 5.6.4 Progression
 ### 5.6.5 Story
-### 5.6.6 NPC directions
-### 5.6.8 Placement in dramatugy
+### 5.6.6 Arc of tension
+### 5.6.7 NPC directions
 
 # 6. Assets and style guide
 

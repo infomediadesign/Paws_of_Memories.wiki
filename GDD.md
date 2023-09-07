@@ -8,8 +8,8 @@ Welcome to the Game Deisgn Document of our game "Paws of Memories". It is a rein
 * Konstantin Meyer: Lead Programming
 * Tabea Lunze: Lead Game Design, Management & Art
 * Nicole Schaffner: Programming & Art
-* Szabolcs Szilagyi: Art & Programming
-* Till Reske: Programming, Game Design & Management
+* Szabolcs Szilagyi: Art, Programming & Sound
+* Till Reske: Programming, Game Design
 
 # 1. Gerneal Information
 
@@ -246,9 +246,21 @@ Behind the doors are the story rooms of the different levels. In these, the play
 
 ### 4.2.1 State diagram
 
+A Legend can be found in the Annex.
+
+**Movement:**
+
 ![HK_movement](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/0a8ba80a-c054-4146-a85e-15612d2cb382)
 
-![HK_life](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/d9faf26c-956d-4d9b-b342-2ad53ebeae9e)
+The movement of the main character is divided into 3 states:
+- One is a static state in which no controls are pressed and the character is in a loop of idle animation
+- As well as 2 dynamic states, in which he either simply runs and removes or collects objects, or removes or collects objects within one tile
+
+From all these states it is possible for the character to collect polaroids. However, this does not change the movement state of the player. The special feature here is the static state, as this can only happen if an enemy dies in the player's range and the dropped Polaroids have no other option than to spawn directly on the player.
+
+**Life:**
+
+![HK_lifecircle](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/13597d10-17b6-43b0-b232-14cb68db6ca9)
 
 ### 4.2.2 Mechanics
 **Movement**
@@ -838,3 +850,9 @@ Of course, technical complications can also lead to difficulties, such as the fa
 
 4) Knowledge and skills
 As some team members learn about new tools during game development, knowledge of their use is limited, especially in the early stages. This can lead to team members having unequal levels of knowledge in the same field (e.g. programming), which in turn can make communication difficult. It also makes it difficult to estimate the time required. This can also lead to the problem during the development phase that some ideas cannot be implemented or can only be implemented with difficulty because the amount of work required was underestimated and one's own abilities were overestimated.
+
+# Annex
+
+## Legend
+
+![Legende](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/77315b79-7c14-45c9-acc3-221027323591)

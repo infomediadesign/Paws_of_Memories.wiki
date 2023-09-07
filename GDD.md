@@ -444,54 +444,101 @@ The last polaroid pictures the first time the cat and the woman met in the middl
 
 ## 5.1 Level State Diagram
 
+The core mechanic of the game is collecting the Polaroids. To do this, you have to solve the riddles in the levels, which contain a lot of other mechanics. Broken down, the game state diagram is as follows:
+
 A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the Annex.
 
-![level_state](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f2dd445a-36f1-4ac4-a09d-4869d93ffc65)
+![level_state](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/75cb45e0-958e-4f84-a75e-b6d6f859d72a)
+
+When the player enters a room in level 1-3, he does not yet have any Polaroids. Therefore, the door is closed. If he now tries to leave the room, he will not succeed. First, all the Polaroids in the room must be collected so that the door opens. If the player reaches the door, he can leave the room and is automatically directed to the next room or, when the level is over, teleported back to the hub.
+
+Level 0, i.e. the tutorial, is an exception. There are no Polaroids in this level, so the level is in the HavePolaroids state from the start. The door is open and the player can leave the room after solving the puzzle. This serves as a slow introduction to the mechanics.
 
 ## 5.2 Layout
 
-The Player always starts at the centre of the Game Hub. There he can choose which door/ level he wants to enter (if the door is open). The introduction rooms of all levels are connected to the Hub and can be entered freely after completing a levle. They optain the relating NPC with which the player can talk. To start a levle the player has to go through the other door in the introduction rooms. 
+There are 4 levels (level 0-3) with 3 connected rooms each. The rooms must be mastered one after the other. The level is completed after room three. The levels can only be unlocked in ascending order, but once unlocked they can always be reached via the hub. Level 0 is an exception, which cannot be played again after completion. After completing level 3, the game ends and the outro is initiated.
 
-### 5.2.1 Level progression and dramatugy
-*obstical Planung*
+### 5.2.1 Level progression and obstical design
 
-![Start screen](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/8c63695a-e059-46cd-be89-5d916b4fbc29)
+**Progression:**
+
+![Hub new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/ef5fe676-89d3-4e06-9afd-9a8d5f135416)
+
+After the tutorial the Player always starts at the centre of the Game Hub. There he can choose which door/ level he wants to enter (if the door is open). The introduction rooms of all levels are connected to the Hub and can be entered freely after completing a levle. They optain the relating NPC with which the player can talk. To start a levle the player has to go through the other door in the introduction rooms. 
+
+![Start screen (2)](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/c3545238-a21e-4b18-8d6f-e6b9c7547b17)
 
 When entering the Game the first time the player spawns in room 1.0 (old lady story room),where he gets some narrative input. From there he continues to the tutorial through the door of the same name. 
+
+_Note: The difficulty values are in relation to the other levels and only serve as a guideline for the level design._
 
 **Tutorial:**
 - 0.1: bar introduction (easy) -> NPC: instructions on how to manipulate bars
 - 0.2: east bubble introduction (eazy)
-- 0.3: fusion of bars and north boulder (easy - medium)
+- 0.3: fusion of bars and east bubbles (easy - medium)
 
-After the player passes the last door of the tutorial, he gets teleported into the center of the Hub where he gets intercepted by the old lady nad has another conversation with her. He optains a compas for later use and gains some more character inside. Now he has the opportunity to explore the hub or start level I. When passing the door for level 1, he finds himself inside room 1.0 yet again. But this time the tutorial door is locked and level 1 is open. Before entering the level he has a last smal conversation with the old lady for more narrative input.
+After the player passes the last door of the tutorial, he gets teleported into the center of the Hub. Now he has the opportunity to explore the hub or start level I. When passing the door for level I, he finds himself inside room 1.0 yet again. But this time the tutorial door is locked and level I is open. Before entering the level he has a last smal conversation with the old lady for more narrative input. He optains a compas from her for later use.
 
 **Level 1:**
 - 1.1: east and west bubble + 3 Polaroids (easy) -> NPC: hint about the connection between the compas and bubble colours
-- 1.2: all bubbles + 3 Polaroids (easy - medium)
-- 1.3: fusion of all learned obsticles (medium)
+- 1.2: all bubbles + 4 Polaroids (easy - medium)
+- 1.3: fusion of all learned obsticles + 2 Polaroids (medium)
 
-After completing level 1 the player gets to see the first memory he collected in that game. Before spawning the the hub a gallery animation is initiated in which the polaroid picture gets glued into a photo album. When clicking ENTER the player gets yet again teleported into the hub, where he can choose to start level 2. Now the photo album on the desk is unlocked. In the story room of level 2 (2.0) the player meets the adult version of the NPC. This version is more concentrated and clear than the old lady. The player gets more story and character inside.
+After completing level I the player gets to see the first memory he collected in that game. Before spawning in the hub a gallery animation is initiated in which the polaroid picture gets glued into a photo album. After that the player gets yet again automaticly teleported into the hub, where he can choose to start level II. Now the photo album on the desk is unlocked. In the story room of level II (2.0) the player meets the adult version of the NPC. This version is more concentrated and clear than the old lady. The player gets more story and character inside.
 
 **Level 2:**
-- 2.1: bars + yellow Enemy + 2 Polaroids (easy - medium) -> NPC: warning on the opponent's deadly tendencies
-- 2.2: bubbles + yellow Enemy + 2 Polaroids (medium - hard)
-- 2.3: fusion of all learned obsticals + 2 Polaroids (medium - hard)
+- 2.1: bars + orange Enemy + 1 Polaroids (easy - medium) -> NPC: warning on the opponent's deadly tendencies
+- 2.2: bubbles + orange Enemy + 5 Polaroids (medium - hard)
+- 2.3: fusion of all learned obsticals + 4 Polaroids (medium - hard)
 
-The gallery sequence of level 2 is initiated and the player returns to the hub. entering the story room of level 3 he meets the teen version of the old lady, with which he has another conversation for narrativ input.
+The gallery sequence of level 2 is initiated and the player returns to the hub. entering the story room of level 3 he meets the teen version of the NPC, with which he has another conversation for narrativ input.
 
 **Level 3:**
-- 3.1: Bubbles + bars + pink Enemy (medium)
-- 3.2: Bubbles + bars + pink Enemy + 3 Polaroids (medium - hard) -> NPC: Warning on the shape-shifting tendencies of the enemy
-- 3.3: everything together + 3 Polaroids (hard)
+- 3.1: bubbles + bars + pink Enemy + 6 Polaroids (medium) -> NPC: Warning on the shape-shifting tendencies of the enemy
+- 3.2: bubbles + bars + pink Enemy + 4 Polaroids (medium - hard)
+- 3.3: everything together + 6 Polaroids (hard)
 
 After completing the last level the game is won. A outro sequence is initiated to sum things up and complete the story. The start screen appears again (and the player is left alone with the music and athmosphere to cry their eyes out).
 
-### 5.2.2 Learning curve and familiarisation
+**Obstical Design:**
 
-![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f6e0bbb3-c250-490f-9ec8-f89bba0965ac)
+The levels are structured in such a way that the player is first taught the basic mechanics. With each room, a new challenge/mechanic is added. Except for level 3, in which the levels just get harder until the end.
 
-### 5.2.3 Arc of tension
+In the **tutorial**, the player learns how to move **bars** and use **bubbles**. To test the matter, both mechanics are brought together at the end of the level.
+
+In **level 1**, the mechanics of the bubbles are deepened and all **4 different types** are added. In addition, the actual core mechanics of the **collectibles** are added. At the end of this level, the player should have understood the basic mechanics of the bubbles and bars.
+
+Because in **level 2**, the **orange enemy** is introduced. He has to be killed by using the bubble mechanics to get the necessary polaroids and blocked with bars so that he does not kill the player.
+
+In **level 3**, the orange enemy is replaced by the **pink enem**y. These new mechanics that also require interaction with Polaroids. Due to the transformation ability of the enemy, the player can still use what he has learned in level 3. Level 3 thus contains **all the mechnaics learned** in the previous levels.
+
+Overall, the levels build on each other in their introduction to the mechanics and in their challenges.
+
+### 5.2.2 Dramatugy
+
+The diagram is divided into three graphs, with the "tension" graph resulting from the other two.
+
+Firstly, the learning process is shown as a **blue graph**. This illustrates the learning performance on new mechanics and the difficulty of these. For example, learning a new mechanism is more difficult than combining two known ones.
+
+In addition, the general difficulty of the puzzles in the levels is shown with a **yellow graph**. However, these are only approximate values, as each player perceives the difficulty differently.
+
+The **green graph** is the average of the other two graphs and represents the course of challenge for the player. It describes a slightly fluctuating but steadily rising curve, which indicates a pleasant game experience; not too boring, but not too exciting either.
+
+![Dramatugie](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/46238bc0-6ad8-4af2-86e0-0aee0b0d8a55)
+
+- **BS:** back story of the game; the life of the woman and the cat with is shown in the collected gallery pictures
+- **AP:** the woman is laying on her death bed and the cat decides to help her die a peacefull death -> she enters the womans mind
+- **PP1:** the cat has passed the tutorial for the basic mechanics and is given the compas to navigate by herself and find the lost memories -> Will she be able to find all the memories?
+-** MP:** the cat has found the first gallery picture and is hopefull to find the rest aswell; she now enters a area with enemies
+- **HP:** the pink enemy apears; this is the hardest obsticle, the final challenge to test her abilities
+- **PP2:** the cat passed level 3 and mastered the hardest puzzels with the pink enemies and collected all memories -> the game is won
+-** E:** The cat managed to find all memories and reminds her friend of the beautyful life she had; the woman dies peacfully with her lifelong companion accompaning her
+
+I (Initiation): Level 0 - 1; the cat learns everything about the enviornment of the womans mind and gets to know the different stages of her mind -> at the end of level 1 all environmental mechanics are mastered
+
+II (Konfrontation): Level 2; the first type of enemy appears and the cat has to combine her knowlege to overcome this obsticle and collect the memories by killing the new enemy
+
+III (Resolution): Level 3 + Outro; the cat surpasses level 3 and manages to master all obsticles and finds all memories -> she accomplished her mission
 
 ## 5.3 Level 0 (Tutorial)
 
@@ -1067,5 +1114,12 @@ As some team members learn about new tools during game development, knowledge of
 
 ## Legend
 
+**State diagram:**
+
 ![Lgend](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/0fd847db-6f1d-48ca-a417-2d456773ad03)
+
+**Greyboxing:**
+
+![Legende schrift](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/7a160199-81f0-4c03-a601-686949e00122)
+
 

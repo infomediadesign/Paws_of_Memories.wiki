@@ -144,6 +144,8 @@ From the Player Experience:
 
 The following diagram shows the global game state. It illustrates how to progress or navigate in the game and how the game operates.
 
+A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the Annex.
+
 ![global_game_state](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/1b422348-cfd5-48bd-9f08-9f6af9ffb52f)
 
 ## 3.2 Screens
@@ -244,9 +246,13 @@ Behind the doors are the story rooms of the different levels. In these, the play
 
 ## 4.2 Main character
 
+The player plays the little cat and companion of the woman. 
+
+![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/385c5337-c1d3-4a17-86ee-8a8f07366cb0)
+
 ### 4.2.1 State diagram
 
-A Legend can be found in the Annex.
+A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the Annex.
 
 **Movement:**
 
@@ -258,14 +264,18 @@ The movement of the main character is divided into 3 states:
 
 From all these states it is possible for the character to collect polaroids. However, this does not change the movement state of the player. The special feature here is the static state, as this can only happen if an enemy dies in the player's range and the dropped Polaroids have no other option than to spawn directly on the player.
 
-**Life:**
+**Life cycle:**
 
 ![HK_lifecircle](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/13597d10-17b6-43b0-b232-14cb68db6ca9)
+
+The player character can be killed by falling bubbles of any kind and contact with enemies. This is possible from all movement states and leads to a reset of the level. This diagram refers to the movement diagram above. 
 
 ### 4.2.2 Mechanics
 **Movement**
 
 ## 4.3 NPCs
+
+A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the Annex.
 
 ![NPC](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/adb22904-7fcf-496f-b64a-70ea29b4578e)
 
@@ -276,6 +286,8 @@ From all these states it is possible for the character to collect polaroids. How
 ## 4.4 Enemies
 (story und Erklärung)
 ### 4.4.1 State diagram
+
+A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the Annex.
 
 ![gEnemy](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/d19dd9cc-ae53-4f32-9d4f-9d37e6fa21ec)
 
@@ -318,11 +330,15 @@ movement:
 
 **state diagram**
 
+A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the Annex.
+
 ![bubble](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/52e63ea6-88da-4e0e-93a4-e999d384e568)
 
 **types and mechanics**
 
 ### 4.5.2 bars
+
+A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the Annex.
 
 ![bars](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/60f7a738-c603-432f-b9fe-d3b17e9002de)
 
@@ -335,6 +351,8 @@ movement:
 
 ### 4.6.1 Collectibles ingame
 
+A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the Annex.
+
 ![polaroids](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/9e16cea0-e96c-47cd-9983-5eb528cf7d6f)
 
 ### 4.6.2 Gallery Pictures
@@ -344,6 +362,8 @@ Three different types of memory polariods which are shown after each levle is ac
 # 5. Level Design
 
 ## 5.1 Level State Diagram
+
+A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the Annex.
 
 ![level_state](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f2dd445a-36f1-4ac4-a09d-4869d93ffc65)
 
@@ -855,4 +875,5 @@ As some team members learn about new tools during game development, knowledge of
 
 ## Legend
 
-![Legende](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/77315b79-7c14-45c9-acc3-221027323591)
+![Lgend](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/0fd847db-6f1d-48ca-a417-2d456773ad03)
+

@@ -2,7 +2,8 @@
 ![headbanner2](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/118be3a2-6b1b-419c-b98d-f5074ef551a4)
 
 # 1. Finding a Style
-Due to _Paws of Memories_ being a puzzle/ comfort game, the style is kept simple and cute to enhance the comforting character. Yet, the optics are kept semi-naturalistic rather than cartoony, exaggerated or humoresque, since the game deals with more serious topics such as the passing of a loved one. In addition, a sharp-edged design language is avoided to make the appearance more [friendly and inviting](https://github.com/infomediadesign/Paws_of_Memories/wiki/Art-Styleguide#51-hotbar)
+Due to _Paws of Memories_ being a puzzle/ comfort game, the style is kept simple and cute to enhance the comforting character. Yet, the optics are kept semi-naturalistic rather than cartoony, exaggerated or humoresque, since the game deals with more serious topics such as the passing of a loved one. In addition, a sharp-edged design language is avoided to make the appearance more friendly and inviting.
+
 **Moodboard/ Inspiration:**
 
 Inspiration throughout the creative process was strongly taken from the games _Stardew Valley_ and _Boulder Dash_ as well as other pastel pixelart.

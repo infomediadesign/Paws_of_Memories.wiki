@@ -13,12 +13,11 @@ Welcome to the Game Deisgn Document of our game "Paws of Memories". It is a rein
 
 # 1. Gerneal Information
 
-## 1.1 Conflict discription
-
 Skillfully navigating past moving thought bubbles and negative memory ghosts, a mystical cat traverses the confused mind of her dying friend. Haunted by unprocessed, traumatic memories, her mission is to collect precious memories to remind the old woman one last time of only the most beautiful moments of her life.
 
-The aim of the game is to touch the player emotionally. As a spirit cat, the player roams the forgetful mind of his dying owner, trying to show him the most important memories once again before his journey to the afterlife and help him make peace with the bad ones. The ghost cat gathers up the most important memories while avoiding irrelevant ones and fighting off memory-eating parasites to make all the memories accessible to the dying person once more before saying goodbye.
+## 1.1 Vision Statement
 
+Paws of Memories is a comfort game in the top to bottom view. As a mystical cat, the player's goal is to search the ghost of an old, dying woman for her most beautiful life memories and solve various riddles in the process. The music, artwork and topic create a melancholic, touching atmosphere and build up an emotional connection between the player and the story and the characters.
 ## 1.2 Core Mechanics
 
 general:
@@ -51,11 +50,11 @@ All mechanics that are not present in Boulder Dash are written in _italics_.
 
 ## 1.3 Story
 
-The story of the game "Paws of Memories" is about the relationship and life of a dying old woman and a magical cat. One day, a kind-hearted, benevolent woman rescued a helpless, mysterious cat from a predicament and took it in. However, the cat was by no means a normal street cat, but rather an ancient, magical spirit creature with the ability to guide people's spirits and influence their memories. Full of gratitude, the cat stayed with the woman and accompanied her in the last years of her already advanced life. They shared many wonderful memories and took each other to their hearts. But as life would have it, the old woman's time was slowly coming to an end. When she was dying after a fulfilled life, the not-so-normal cat decided to help her old friend on the last metres to paradise and to remind her of all the beautiful things of her long life. Now arrived in the present of the game, the cat uses her abilities to enter the old woman's mind and uncover and piece together long-forgotten, beautiful memories. She navigates around trivial memories and avoids contact with negative and traumatic memories to remind her old friend only of the beauty of her life. After completing her mission and gathering all the beautiful memories together, the two old friends say goodbye and the woman embarks on her journey to the afterlife.
+The game is about a woman and her Mystic Cat who have spent their lives together as best friends and have always been there for another. Now that the old woman is dying, the cat wants to do her one last favour and remind her of her core memories. To do this, she uses her abilities and fights her way through her friend's chaotic mind. 
 
 ## 1.4 Setting
-The game "Paws of Memories" takes place in a cloud-covered and sheltering dream world, which is supposed to represent the mind of a human. The player controls a mystical dream cat, which has made it its task to collect the most beautiful memories of this ghost and help him to remember them again. In addition to the dense clouds, through which the player must dig in order to progress, one encounters fragments of important memories of this spirit in this world, which must be collected and reassembled. However, there are also obstacles to be considered. For example, the player must avoid and push around incidental, confusing memories of the ghost and not be crushed or distracted by them when they fall on him. In addition, roving negative memories and traumas lurk as two different enemy types in the man's mind to thwart the player's mission. However, in doing so, the negative memorie
-(enemy type) are destructible by the movable trivial memories (equivalent to boulder), thereby exposing beautiful memories (equivalent to diamonds) hidden behind them.
+
+The game takes place in a cloud-covered dream world, which is supposed to represent the woman's memory centre. In addition, there is the general mind of the woman in the form of a country house and various areas of the personality centre, which are represented as bedrooms. In addition to the mind of the old woman, there is also reality, which takes place in the woman's real home.
 
 ## 1.6 Game Flow
 
@@ -63,15 +62,13 @@ The game "Paws of Memories" takes place in a cloud-covered and sheltering dream 
 
 The motivation to continue playing the game lies in the emotions that the game conveys. The music, colours and background story create an atmosphere that gives the player a warm, slightly melancholic feeling. In addition, the mementos that are gradually found give the incentive to find out more about the background story of the characters.
 
-
-
 ### 1.6.2 Pacing
 
-As Paws of Memories is a comfort game, the pace of the game is rather slow. It is more about engaging with the atmosphere and backstory of the characters than thrills. Nevertheless, the game does get a little faster and more exciting in phases with enemies, creating a change between slow and faster. There is no limiting time.
+As Paws of Memories is a comfort game, the pace of the game is rather slow. It is more about engaging with the atmosphere and backstory of the characters than thrills. Nevertheless, the game does get a little faster and more exciting in phases with enemies, creating a balanced speed. There is no limiting time.
 
 ### 1.6.3 Interaction rate
 
-The player can use the arrow keys to move around a delimited area. In doing so, he can make clouds disappear in front of him, push trivial memories and make them fall, and collect nice memories. One type of enemy can be killed and one life is deducted from the player each time they come into contact with an enemy. Memories can be looked up afterwards in a photo album.
+The player can use W, A, S, D to move around a delimited area. The player can interact with coulds and polaroids activly and with Bubbles and enemies passivly. The bars are special because they are moved by the curser. For detailed informationen reed [chapter 4.](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#4-game-elements-and-mechanics)
 
 ### 1.6.4 Symetry
 
@@ -98,38 +95,41 @@ Accordingly, _Paw of Memories_ is at best an asymmetrical game. However, since a
 
 ### 1.7.1 Target groups
 
-As our game "Paws of Memories" is a comfort game with a rather calm and slow gameplay, the game has no minimum requirements for computer game experience. Our game focuses on emotional support and the rediscovery of feelings of happiness, which should be easily accessible to everyone through simple game mechanics. Therefore, theoretically, anyone who is interested in the game can try it out. However, our main target groups can be limited to the following: young adults, comfort gamers and grieving people.
-Nowadays, many young adults have a lot of stress due to school, university, job, being self-employed and more, which mixed with other social experiences can make for tense nerves. In this context, our game is meant to help people relax and help them remember the enjoyable experiences in their lives.
+As our game "Paws of Memories" is a comfort game with a rather calm and slow gamepla but compex puzzles. Our game focuses on emotional support and the rediscovery of feelings of happiness and the joy of life. However, our main target groups can be limited to the following: **young adults, comfort gamers and grieving people**. A little playtesting revealed that the game is very difficult for puzzle novices. Therefore, we limit our target group to **experienced puzzle players**. Puzzle newcomers can also play the game, but they must have fun solving difficult problems.
 
-For Comfort Gamers, the rationale is similar. Our game is a comfort game, which naturally appeals to comfort gamers. In addition, the gameplay is rather slow and there is no game-over condition. You have 3 lives, and if you lose them, the level starts over instead of you having to repeat all the levels. The mechanics of the game are also straightforward, which keeps the effort for players low.
+Nowadays, many** young adults** have a lot of stress due to school, university, job, being self-employed and more, which mixed with other social experiences can make for tense nerves. In this context, our game is meant to help people relax and help them remember the enjoyable experiences in their lives.
 
-For grieving people, the focus is on the atmosphere as well as the story of the game. The game is about recovering beautiful core memories, which appeals to grieving people. While the setting is rather dark and melancholic, which is consistent with the current mood of grieving people, it is also meant to be symbolic. Because even in a dark mind, there are beautiful parts that everyone has inside of us. We want to use simple game mechanics to ensure that everyone can experience these feelings.
+For **Comfort Gamers**, the rationale is similar. Our game is a comfort game, which naturally appeals to comfort gamers. In addition, the gameplay is rather slow and there is no game-over condition. Through the music, the artwork and the theme, the game is more about puzzling out riddles and exploring the story than it is about showing off one's skills.
+
+For **grieving people**, the focus is on the atmosphere as well as the story of the game. The game is about recovering beautiful core memories, which appeals to grieving people. While the setting is rather dark and melancholic, which is consistent with the current mood of grieving people, it is also meant to be symbolic. Because even in a dark mind, there are beautiful parts that everyone has inside of us. We want to use simple game mechanics to ensure that everyone can experience these feelings.
 
 ### 1.7.2 Intended goals and scope
 
-**By design:**
-**- Planned four levels**
-**- One artwork as background, modified versions of colours**
-**- Artwork for characters and in-game elements like diamonds, boulder, enemies**
-**- After completion of a level, a cutscene will be shown, introducing the player to the owner and the cat's past.**
-**- Sound design**
-**- Gallery**
-**- Successful implementation of the modified mechanics**
+**scope:**
 
-From the Player Experience:
-- Comfort Game -> The game should be calm
-- Calm feeling also conveyed by art
-- Not much prior knowledge required, therefore as broad a target group as possible
-- Emotional ending
-- Casual game
+- 4 Levels with 3 Rooms (12 Level in overall)
+- a Hub which connects all levels and serves as a safe space
+- 3 polished Artworks of the backstory of the game (gallery pictures)
+- a gallery in which the artworks can be seen
+- one intro and autro for storytelling and emotional deepness of the game
+- iconic ingame and menu music
+
+**Intended impact:**
+
+Every phase of life has its ups and downs. There are beautiful and also bad memories in life. The question is how you deal with them. In the end, it is the people you could rely on and the most beautiful memories you remember.
 
 # 2. World (???)
 
 ## 2.1 Setting
 
+The game "Paws of Memories" takes place in a cloud-covered and sheltering dream world, which is supposed to represent the mind of a human. The player controls a mystical dream cat, which has made it its task to collect the most beautiful memories of this ghost and help him to remember them again. In addition to the dense clouds, through which the player must dig in order to progress, one encounters fragments of important memories of this spirit in this world, which must be collected and reassembled. However, there are also obstacles to be considered. For example, the player must avoid and push around incidental, confusing memories of the ghost and not be crushed or distracted by them when they fall on him. In addition, roving negative memories and traumas lurk as two different enemy types in the man's mind to thwart the player's mission. However, in doing so, the negative memorie
+(enemy type) are destructible by the movable trivial memories (equivalent to boulder), thereby exposing beautiful memories (equivalent to diamonds) hidden behind them.
+
 ## 2.2 Lore
 
 ## 2.3 Story
+
+The story of the game "Paws of Memories" is about the relationship and life of a dying old woman and a magical cat. One day, a kind-hearted, benevolent woman rescued a helpless, mysterious cat from a predicament and took it in. However, the cat was by no means a normal street cat, but rather an ancient, magical spirit creature with the ability to guide people's spirits and influence their memories. Full of gratitude, the cat stayed with the woman and accompanied her in the last years of her already advanced life. They shared many wonderful memories and took each other to their hearts. But as life would have it, the old woman's time was slowly coming to an end. When she was dying after a fulfilled life, the not-so-normal cat decided to help her old friend on the last metres to paradise and to remind her of all the beautiful things of her long life. Now arrived in the present of the game, the cat uses her abilities to enter the old woman's mind and uncover and piece together long-forgotten, beautiful memories. She navigates around trivial memories and avoids contact with negative and traumatic memories to remind her old friend only of the beauty of her life. After completing her mission and gathering all the beautiful memories together, the two old friends say goodbye and the woman embarks on her journey to the afterlife.
 
 ## 2.4 Character
 

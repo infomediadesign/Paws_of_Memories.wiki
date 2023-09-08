@@ -308,9 +308,15 @@ In the last room, the player meets the woman as a little girl. The surroundings 
 
 ### Puzzle-Levels
 
-A calm, neutral and not too clustered background was chosen for the puzzle-levels to not distract the player. Stars are a reocurring theme that symbolize the otherwordliness and the wish to accomplish something magical. Size: 270 x 480 pixel.
+A calm, neutral and not too clustered background was chosen for the puzzle-levels to not distract the player. Stars are a reocurring theme that symbolize the otherwordliness and the wish to accomplish something magical. Dark clouds also pass over this background.
+
+**Background: ** 270 x 480 pixel
 
 ![Background](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/24aba20d-bc42-4ba0-9855-8ecb1601ad45)
+
+**Clouds: ** 270 x 960 pixel
+
+![Clouds2](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/a8bc3111-2e41-4d7d-a75e-812cd39f1639)
 
 
 ## 4.2 Scenes (270 x 480 Pixel)

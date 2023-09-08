@@ -1278,7 +1278,7 @@ Level 3.1 contains **bars, alle bubbles, pink enemies**, as well as **polaroids*
 
 Level 3.2 contains all types of **bubbles, bars, pink enemies and polaroids**.
 
-![level 3 2](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/c76a1a33-bb7d-410f-98a6-0cd2c830c6e2)
+![level 3 2 new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/dbc40120-d6ee-4693-809b-9ecbdb315416)
 
 ![level_3_2_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e7980e5e-08a2-4944-9b91-d76f4d217c32)
 

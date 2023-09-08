@@ -1410,80 +1410,74 @@ This level is also divided into 2 parts from right to left: The confrontation wi
 
 # 6. Assets and style guide
 
-The Asset List helps organising the assets and tasks for the artists.
+[Assetlist.xlsx](https://github.com/infomediadesign/Paws_of_Memories/files/12561931/Assetlist.xlsx)
 
-[Assetlist.xlsx](https://github.com/infomediadesign/Paws_of_Memories/files/11715388/Assetlist.xlsx)
+The asset list is used for communication between artits and designer. It is structured as follows:
+
+**group:** the superordinate group of assets to be created (serves as an overview).
+
+**asset:** the name of the asset
+
+**side:** sometimes several animations or pixel arts have the same name, but have to be drawn from different sides. This is what this column is for.
+
+**Appearance:** a rough to exact description of the appearance of the asset and its mood (often there is also further background information which helps to imagine the desired asset better). If there is no or very little information about the appearance, it is up to the artists to choose. (generally, the description serves to convey the vision rather than slavishly replicating it).
+
+**Function:** What is this asset needed for? (left blank if function is self-explanatory)
+
+**Processed by:** Assignment of responsibility (for colour code see legend)
+
+**Conzeptart existing:** is there a conceptart that the artist can refer to?
+
+**Size:** size of the asset (serves to estimate the amount of work)
+
+**Difficulty:** demand on the artistic skills (serves to estimate the amount of work)
+
+**Status:** is it finished, is it processed, or does it still need to be done? (serves as an overview of the time schedule)
+
+**Proirity:** How important is the completion of this asset? (for numercode see legend)
+
+**deadline:** by when must it be completed? (free if it is already completed)
 
 # 7. Workflow
 
 ## 7.1 Timetable
 
-1) Time periods
-21.04 - 21.07 Main period
-21.07 - 27.08 Holidays
-28.08 - 22.09 Polishen
-Exceptions:
-06.05 - 12.05 Basics Examination
-15.07 - 21.07 Submission/Examinations GD & Prog.
+**Milestones:**
 
-2) Sub-objectives aimed at or central questions to be worked on
-1. Movable character 1
-2. degradable sand and functioning boulder 1
-3. level limitation (walls) and level transit 1
-4. implementation of enemy types and collectable resources 3
-5. level building implementation of the story, background 3
-6. menu, option, gallery, sound design? 3
+Firstly, the project is divided into different **intermediate objectives** or deadlines. These milestones serve as a **framework for time management** during the project. In this way, it is always possible to keep track of the tasks to be completed and by when the task package must be finished. The smaller sub-goals within the milestones are roughly defined before the start of a milestone and refined in the Monday meetings. 
 
+1. [Moveable Character](https://github.com/infomediadesign/Paws_of_Memories/milestone/2) (- 01.05)
+1. [Level layout and transit](https://github.com/infomediadesign/Paws_of_Memories/milestone/4) (- 05.05)
+1. [Interactive Objects](https://github.com/infomediadesign/Paws_of_Memories/milestone/3) (- 07.05)
+1. [Art Bible](https://github.com/infomediadesign/Paws_of_Memories/milestone/1) (- 14.05)
+1. [enemies and resources](https://github.com/infomediadesign/Paws_of_Memories/milestone/5) (- 28.05)
+1. [Level Design](https://github.com/infomediadesign/Paws_of_Memories/milestone/6) (- 30.06)
+1. [Tech Demo](https://github.com/infomediadesign/Paws_of_Memories/milestone/10) (- 09.07)
+1. [UI, Sound Design and Cut Scenes](https://github.com/infomediadesign/Paws_of_Memories/milestone/7) (- 14.07)
+1. [After Tech Demo Bug fixing](https://github.com/infomediadesign/Paws_of_Memories/milestone/11) (- 31.07)
+1. [Summer Break sprint](https://github.com/infomediadesign/Paws_of_Memories/milestone/12) (- 28.08)
+1. [Polishing](https://github.com/infomediadesign/Paws_of_Memories/milestone/13) (- 15.09)
+1. [Finalisation and Presentation](https://github.com/infomediadesign/Paws_of_Memories/milestone/8) (- 22.09)
 
-3) Division of the available time into rough work packages
-17.04 - 21.04: Goal 1
-24.04 - 28.04: Goal 2
-01.05 - 05.05: Goal 3
-08.05 - 12.05:
-15.05 - 19.05:
-22.05 - 26.05: 			Phase 4
-29.05 - 02.06: target 4
-05.06 - 09.06:
-12.06 - 16.06:			Phase 5
-19.06 - 23.06: target 5
-26.06 - 30.06:
-03.07 - 07.07: 			Phase 6
-10.07 - 14.07: target 6
-17.07 - 21.07
-28.08 - 01.09
-04.09 - 08.09			polish Phase
-11.09 - 15.09
-18.09 - 22.09
+In addition, a [project view](https://github.com/orgs/infomediadesign/projects/25/views/2) is created in GitHub that shows the exact time slots of the individual issues. In this view (as in all other views concerning issues), you can filter by assignee to see the specific tasks.
 
-4) Division of the available time into individual work phases
-
-Artist
-Phase 1,2,3,4: Completion of standard assets
-Phase 5: Background and story design
-Phase 6: Polishing & possibly menu design
-
-Programmer
-Phase 1,2,3,4: Boulder Dash replicated with other assets
-Phase 5: Level progression and cutscene programming
-Phase 6: possible menu design and sound implementation
-
-Sound
-Whenever there is time during a phase.
+In addition, a view for the [status](https://github.com/orgs/infomediadesign/projects/25/views/3) of the tasks and one for the [overview](https://github.com/orgs/infomediadesign/projects/25/views/1) are also created. All these views serve to clearly display the issues and the task management.
 
 ## 7.2 Tool Pipelines
 
-The programmers use CLion (for programming) and GitHub for data exchange and accessibility. CLion is used because we have already used it in class and in connection with GitHub. Konstantin already has experience with programming games (jump and runs), but in Java. However, the basic principles of programming should still be there, just with different commands.
+The **programmers** use CLion (for programming) and GitHub for data exchange and accessibility. CLion is used because we have already used it in class and in connection with GitHub.
 
-The artists use the drawing programme Clip Studio Paint to create concepts, as it offers a variety of tools and brushes, allows easy revision and is a familiar programme for Diana, speeding up the work process. Pixelling is done via Aseprite. As the graphics are made digitally, a laptop and digital drawing tablet are used. Krita is used for quick sketches because Nicole is familiar with the programme and can work quickly with it. Krita has many brushes, including a Pixel Brush.
+The **artists** use the drawing programme Clip Studio Paint to create concepts, as it offers a variety of tools and brushes, allows easy revision and is a familiar programme for Diana, speeding up the work process. Pixelling is done via Aseprite. As the graphics are made digitally, a laptop and digital drawing tablet are used.
 
-For sound design we use Cubase and Studio 1, which are digital audio workstation applications used for the sounds in our game. They are optimal for creating soundtracks.
-The designers use the programmes Affinity Designer, Photoshop and Aseprite. Affinity Designer is a drawing programme that is easy to use, has a good interface as well as many tutorials. In addition, it is only a one-time payment.
+For **sound design** we use Cubase and Studio 1, which are digital audio workstation applications used for the sounds in our game. They are optimal for creating soundtracks.
 
-Photoshop is not sure yet if it will be used, because of price and if it is necessary.
-For management we use Timetree, Whatsapp, Discord, Good notes, Word, Trello & GitHub. Timetree is a common shared calendar which simplifies scheduling. Whatsapp and Discord are used for communication. Word is used for minutes and writing down other necessary documents. Trello is used for work sharing, and GitHub for data exchange and accessibility.
+The **designers** use the programmes Tiled for level maps and greyboxing, Goodnotes for conzepts and diagrams and Excel for charts and other tables.
+
+For **management** we use Timetree, Whatsapp, Word & GitHub. Timetree is a common shared calendar which simplifies scheduling. Whatsapp is used for communication. Word is used for protokol and writing down other necessary documents. GitHub is used for data exchange, task management and time management.
+
 Moodle is used to provide a binary distribution, including a Windows installer and quick start guide. Furthermore, an itch.io project page with text, download option, images and game trailer, as well as art book(s) will be created.
 
-The press material will probably be published on Instagram and possibly TikTok. These are the most popular social media, especially for our targeted age group. Also often used by influencers, which is beneficial for spreading information of our game. These press materials include: at least 2 social media posts, a short report (about 2,500 characters including spaces), visuals and trailer.
+The **press material** will probably be published on Redit and LinkedIn. LinkedIn in particular is used to showcase one's qualifications and achievements in the world of work. The post on this page serves our portfolio. Reddit is chosen to generate reach. These press materials include: at least 2 social media posts, a short report (about 2,500 characters including spaces), visuals and trailer.
 
 ## 7.3 Possible difficulties
 
@@ -1516,3 +1510,8 @@ As some team members learn about new tools during game development, knowledge of
 **Sketch:**
 
 ![Skizze legende](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f7ef8404-bf31-4b00-b336-e206adb0e9b6)
+
+**Level Progress:**
+
+![progress legend](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e86bee42-5c03-482f-a357-6596db5e44aa)
+

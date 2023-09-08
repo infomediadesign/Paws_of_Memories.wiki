@@ -550,31 +550,53 @@ The sketch shows the finished level in its raw form. Based on this, the greyboxi
 
 Overall, the sketch is much clearer and was therefore used as a template for creating the actual level file. Another reason to use the sketch as a template and not the greyboxing is the error rate when copying another intermediate step. A [legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) for the sketches can be found in the annex.
 
+**Level 1.0:**
+
+This is just the instroduction room for **story input** and vague hints for puzzle solving.
+
+![raum1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/d3348163-bf42-4ea7-a444-a42d602d53c1)
+
+
+
 **Level 0.1:**
 
-![level 0 1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/de08513f-15fb-4851-95f5-bd6bd8d93eaf)
+Level 0.1 is relatively clear and contains only one mechanism: **the bars**.
+
+![level 0 1 new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/b3fb3d83-afd5-4742-b6ec-e15df5799146)
 
 ![level_0_1_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/ab994e52-29e0-4a87-9bf3-4bc8296383ba)
 
-<img width="240" alt="level_0_1" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/3b60d547-12d3-4612-9335-9e86a8d1da91">
+![level_0_1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/3b60d547-12d3-4612-9335-9e86a8d1da91)
+
+
 
 **Level 0.2:**
 
-![level 0 2](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f261cf94-6992-4bd7-ab66-40648755df89)
+Level 0.2 has a little more filled space, but still only one new mechanic: the **east bubbles**.
+
+![level 0 2 new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/d8d87c60-bf23-4e27-aa96-d55376e13b53)
 
 ![level_0_2_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/9a0812d6-768a-4b83-9782-98dcc9a06aa9)
 
 ![level_0_2](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/5ccefde2-8472-45a1-ae2b-fcc8b25cc153)
 
+
+
 **Level 0.3:**
 
-![level 0 3](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/5f15942d-f1b9-4668-8692-345974856bda)
+Level 0.3 contains the combination of both mechanics: **bars and bubbles**.
+
+![level 0 3 new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/59f64eaa-56d8-41af-8b61-341befa85b64)
 
 ![level_0_3_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/8fda2099-540b-4aaf-a5bd-0f2458c4ed3a)
 
 ![level_0_3](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/17e50fa1-51c4-4217-85ff-ed2e2ad8dd91)
 
+
+
 ### 5.3.2 Beatchart
+
+A beatchart is a good tool to get a quick overview of the most important things of a level. More detailed information about some of the topics can be found under the respective headings.
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -650,16 +672,16 @@ Element | 0.0 | 0.1 | 0.2 | 0.3
 -- | -- | -- | -- | --
 Location | hospital like bedroom in farmhouse (Part of the   personality center of her mind) | night sky like, cloud castle,   part of memory center of woman's mind | night sky like, cloud castle,   part of memory center of woman's mind | night sky like, cloud castle,   part of memory center of woman's mind
 Gameplay | NPC interaction, walking | walking, moving bars | walking/ digging close,   distance), doging bubbles (east) | walking/ digging, moving bars,   doging bubbles (east)
-Objective | story and character input | bar itroduction | east bubble introduction | merge of blocks and east bubbles
-Story beat | Cat meets grandma in her mind and   talks to her. Due to her old age she is clearly confused and choatic. She   can't explain certain things, but is still very happy to see her old friend. | Cat enters the old woman's   confusing mind and finds herself in a maze of unimportant, slowing down   memory clutter. | Cat voyages deeper into a more   befuddled area of the mind and finds the first bits of memory floating   around. However, these are inconsequential, distracting scraps that confuse   her on contact and end the mission. | The deeper she gets the more   chaotic the mind becomes. There are no memories to collect in this area, but   she has learned important things for her journey through the mind. She tries   to go.
+[Objective](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#533-placement-in-dramatugy) | story and character input | bar itroduction | east bubble introduction | merge of blocks and east bubbles
+[Story beat](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#535-story) | Cat meets grandma in her mind and   talks to her. Due to her old age she is clearly confused and choatic. She   can't explain certain things, but is still very happy to see her old friend. | Cat enters the old woman's   confusing mind and finds herself in a maze of unimportant, slowing down   memory clutter. | Cat voyages deeper into a more   befuddled area of the mind and finds the first bits of memory floating   around. However, these are inconsequential, distracting scraps that confuse   her on contact and end the mission. | The deeper she gets the more   chaotic the mind becomes. There are no memories to collect in this area, but   she has learned important things for her journey through the mind. She tries   to go.
 Item | - | - | - | -
-Enemies | - | - | - | -
-Mechanics | NPC dialouge | moveble bars (block each other,   have to be pushed in right directions -> horisontal, vertical (like rush   hour)) | removeble clouds, bubbles which   fall eastwise and kill when falling | moveble blocks, removeble clouds,   falling east bubbles
-NPC | old lady | - | - | -
-Amount of Collectibles | - | - | - | -
-Memory | talks a little bit about   relationship to cat and mental state | - | - | -
+[Enemies](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#44-enemies) | - | - | - | -
+[Mechanics](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#4-game-elements-and-mechanics) | NPC dialouge | moveble bars (block each other,   have to be pushed in right directions -> horisontal, vertical (like rush   hour)) | removeble clouds, bubbles which   fall eastwise and kill when falling | moveble blocks, removeble clouds,   falling east bubbles
+[NPC](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#43-npcs) | old lady | - | - | -
+Amount of [Collectibles](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#461-collectibles-ingame) | - | - | - | -
+[Memory](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#462-gallery-pictures) | talks a little bit about   relationship to cat and mental state | - | - | -
 Stage of Life | old age | old age | old age | old age
-Style | sterile, hospital like, empty,   calm | little bit maze like, yet   structured | more chaotic, but still not   overwelming | a little chaotic and confusing
+[Style](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#537-layout-design) | sterile, hospital like, empty,   calm | little bit maze like, yet   structured | more chaotic, but still not   overwelming | a little chaotic and confusing
 Colour mapping | cold sterile colors (life is   coming to an end) | bright colours in translucent   infront of dark voidlike background | Solid, monotonous, lighter   colours for the surrounding elements and bright splashes of colour to mark   the bubbles. | Chaotic mixture of everything,   distributed, not area-wide
 
 
@@ -669,19 +691,62 @@ Colour mapping | cold sterile colors (life is   coming to an end) | bright colou
 </html>
 
 ### 5.3.3 Placement in dramatugy
+
+![dramatugy level 0](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/8a0272b2-2393-4321-902c-baff1c4631cd)
+
+This image is an excerpt from the Dramatuy section. It shows the graphs of learning effort (blue), tension (green) and difficulty (yellow).
+
+Level 0, the tutorial, is designed to teach the player the basic mechanics of the bars and bubbles. The individual rooms are not really difficult yet and only one mechanic is taught at a time. At the end of the level, the player's skills are tested by connecting the two mechanics with each other, thus creating a different mode of operation. A transfer performance is required. 
+
+Thus, the level of difficulty per room increases, whereas the learning performance decreases after learning the bubble mechanics. Overall, the mechanics of the bubbles are more difficult to learn than those of the bars, which is why the blue graph is highest in level 0.2.
+
 ### 5.3.4 Level Progression
+
+In this chapter, the ideal solution path for the rooms is discussed. The rooms can also be solved in a more complicated way, but these instructions guarantee a smooth passage.
+
+**Level 0.1:**
 
 ![level 0 1 w](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/efa6f5c2-b98a-4dbf-aa04-ac3013699974)
 
-### 5.3.5 Story
-### 5.3.6 NPC directions
-### 5.3.7 Layout Design
+**Level 0.2:**
+
+**Level 0.3:**
+
+### 5.3.5 Story and narrativ
+
+Level 0 is all about **introductions and finding your way around**. In this level, the only story input is via the NPC in the story room and its directions ingame. 
+
+In the story room, the player **gets to know the old woman**, the **relationship** between her and the player character and the player's** mission** a little. The old woman is very happy to see her friend, but she doesn't really know how to help the player, because she herself, due to her old age, can no longer find her way around in her mind. Despite her seemingly incoherent statements, she actually gives the player hints about upcoming mechanics.
+
+In level 0.1, she speaks to the player out of her mind. She is not physically present. However, since this is her spirit, she is practically omnipresent and can communicate with the player at any time. In this case, she talks about seemingly trivial things, like memory clutter, which blocks the way and which she always pushes back and forth, but which does not go away. In this way, she indirectly **hints at the functioning of the bars** and their narrative basis.
+
+Level 0.1 forms a special feature, because in it the final challenge with the **pink enemies is foreshadowed**. A single pink enemy hovers in a demarcated area of the playing field without the player being able to interact with it.
+
+### 5.3.6 Layout Design
+
+In the level design, attention was paid to various design elements. In particular, however, the **golden section, the spiral and the golden rectangle** were taken into account in connection with the perception of filled and empty areas. The design rules are marked by blue guide lines in the level sketches.
+
+The path of almost all levels roughly follows the course of the spiral. The entrance is usually at the beginning of the spiral and the exit near the end. Especially in all 3rd rooms, the exit is exactly in the centre of the spiral. In addition, the rooms are usually divided into sections by the lines of the golden section.
 
 ![level 0 1 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/522394ee-4204-4684-922c-65767888d582)
 
+The space is divided into two halves: The left introduction area and the right continuation. The puzzle on the left side is relatively simple and quick to solve. It helps to understand the bars. The right side is not as obvious, but still easy to solve. 
+
+The path along the spiral is visible through the direction of the bars, the boundary of the walls and the empty space in the middle. The exit and thus the more difficult puzzle of the room is highlighted by the higher number of bars in this area.
+
 ![level 0 2 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/8c3367c2-abf7-4b06-ab55-e092fda2c580)
 
+This room is far more confusing, but here too there are 3 divided areas.
+
+On the left, the mechanics of the bubbles are introduced through trial and error. This is then deepened in the middle and tested on the right side.
+
+The bubbles are the most colourful thing in the level and thus ideal as signposts, as they stand out from the background. The path and intensity of the puzzle is illustrated by the position and number of bubbles.
+
 ![level 0 3 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/3a9e7fa0-d86f-47ec-a91b-9e6e58872735)
+
+Here again, there are three areas, which can be divided into introduction, continuation and examination from right to left. and are separated from each other by the golden section.
+
+The path is also illustrated here with the bubbles, although it deviates from the ideal line in the middle section.
 
 ## 5.4 Level 1
 

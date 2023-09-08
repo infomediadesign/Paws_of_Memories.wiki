@@ -922,7 +922,7 @@ In this chapter, the ideal solution path for the rooms is discussed. The rooms c
 
 ### 5.4.5 Story
 
-Level 1 is all about getting a **deeper understanding**. The player gets story input via the NPC in the story room and its directions ingame.
+Level 1 is all about getting a **deeper understanding**. The player gets story input via the NPC in the story room.
 
 In the story room, the old woman apologises for the choas in her head and for sending the player to the wrong room without memories. Now she actively tries to help and after a short time hands over the compass as a **navigation tool**. 
 
@@ -954,30 +954,48 @@ The line of sight in level 1.3 is mainly directed by filled and empty rooms. So 
 
 ### 5.5.1 Greyboxing and layout
 
-![level 2 1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/486ce2f7-1c03-43d1-86bf-2e15d6540495)
+The sketch shows the finished level in its raw form. Based on this, the greyboxing was created in Tiled. Only the colour palette was used as placeholder tiles. A [legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) for the greyboxing can be found in the annex. A [legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) for the sketches can be found in the annex.
 
-<img width="240" alt="level_2_1_gb" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e37b9365-5194-4326-b2f6-2c04e40788e5">
+**Level 2.0:**
 
-<img width="240" alt="level_2_1" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/945c4f7b-d0f1-4604-9a14-12caa1db18a0">
+Level 2.0 is the story room. Here the player gets to meet the [adult version](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#242-woman) of the woman.
 
+![raum2](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/848f65c3-4a7e-4769-8d0a-fd236696a49c)
 
+**Level 2.1:**
 
-![level 2 2](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/513f6640-1577-468a-a0f3-c05661dac961)
+Level 2.1 contains **bars, a orange enemy**, as well as **polaroids**.
 
-<img width="240" alt="level_2_2_gb" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/c1ee84e8-e2be-4d90-bca8-47a9222f557f">
+![level 2 1 new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/9229b918-bd26-4b96-a23d-56307c9492dd)
 
-<img width="240" alt="level_2_2" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/1ecb3198-4c03-481c-b02f-b9b5c67a0494">
+![level_2_1_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e37b9365-5194-4326-b2f6-2c04e40788e5)
 
+![level_2_1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/945c4f7b-d0f1-4604-9a14-12caa1db18a0)
 
+**Level 2.2:**
 
-![level 2 3](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/9631f53b-2a70-4280-b80c-581a1b3dfe46)
+Level 2.2 contains all types of **bubbles, orange enemies and polaroids**.
 
-<img width="240" alt="level_2_3_gb" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/2df53da2-a09b-4ff9-a723-7e605f0287d3">
+![level 2 2 new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/d72f1879-6812-49c5-8bae-cd331de16a5e)
 
-<img width="240" alt="level_2_3" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/b6342db0-d9a4-460f-b2ff-70f4db784391">
+![level_2_2_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/c1ee84e8-e2be-4d90-bca8-47a9222f557f)
+
+![level_2_2](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/1ecb3198-4c03-481c-b02f-b9b5c67a0494)
+
+**Level 2.3:**
+
+Level 1.3 is a combination of all the mechanics learned: **bars, all bubbles, orange enemies and polaroids**.
+
+![level 2 3 new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/0385b00b-3b90-40c0-815f-305576dfe527)
+
+![level_2_3_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/2df53da2-a09b-4ff9-a723-7e605f0287d3)
+
+![level_2_3](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/b6342db0-d9a4-460f-b2ff-70f4db784391)
 
 
 ### 5.5.2 Beatchart
+
+A beatchart is a good tool to get a quick overview of the most important things of a level. More detailed information about some of the topics can be found under the respective headings.
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -1060,16 +1078,16 @@ Element | 2.0 | 2.1. | 2.2. | 2.3.
 -- | -- | -- | -- | --
 Location | adult bedroom in farmhouse (Part   of the personality center of her mind) | night sky like, cloud castle,   part of memory center of woman's mind | night sky like, cloud castle,   part of memory center of woman's mind | night sky like, cloud castle,   deep part of memory center of woman's mind
 Gameplay | NPC interaction, walking | walking/ digging, moving bars,   dodging orange enemy, collecting polaroids | walking/ digging, doging/ using   bubbles, collecting polaroids, dodging/ killing orange enemy | walking/ digging, moving bars,   doging/ using bubbles, collecting polaroids, dodging/ killing orange enemy
-Objective | story and character input | orange enemy introduction | bubble, enemy combination;   orange enemies can/ must be killed in order to gain memories | merge of bars, all bubbles,   polaroids and orange enemies
-Story   beat | Tidier and more structured phase   of life. You notice that the woman is a bit stressed by work and life and   tries to manage everything in the best possible way. She talks about the   fears and dangers of life, which are very present in her phase of life. Nevertheless,   she has learned to deal with negative experiences and to see the positive in   life. This makes everything a lot easier. | The beginning of the memory   centre is still clear, but a new challenge appears. Negative memories have   crept into this part. The player should steer clear of these, because they   simply buzz around in the mind and should really not be collected by the cat.   After all, she doesn't want to remind her friend of the sad things in life   ... | Fears and sad experiences are   part of life. The trick is not to despair about them and to learn to deal   with them. You can do this, for example, by distracting yourself and looking   at things from a different perspective. Sometimes you can also see the good   things in them, what you have learned from them, or at least that you have   mastered them. | In this very deep area of   memories, everything comes at once and it is a challenge to manage the bad   memories with so much clutter and unimportant things. In addition, the number   of Polaroids shrinks again. There is not much more the cat can do for her friend   here. It is time to go.
+[Objective](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#553-placement-in-dramatugy) | story and character input | orange enemy introduction | bubble, enemy combination;   orange enemies can/ must be killed in order to gain memories | merge of bars, all bubbles,   polaroids and orange enemies
+[Story   beat](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#555-story) | Tidier and more structured phase   of life. You notice that the woman is a bit stressed by work and life and   tries to manage everything in the best possible way. She talks about the   fears and dangers of life, which are very present in her phase of life. Nevertheless,   she has learned to deal with negative experiences and to see the positive in   life. This makes everything a lot easier. | The beginning of the memory   centre is still clear, but a new challenge appears. Negative memories have   crept into this part. The player should steer clear of these, because they   simply buzz around in the mind and should really not be collected by the cat.   After all, she doesn't want to remind her friend of the sad things in life   ... | Fears and sad experiences are   part of life. The trick is not to despair about them and to learn to deal   with them. You can do this, for example, by distracting yourself and looking   at things from a different perspective. Sometimes you can also see the good   things in them, what you have learned from them, or at least that you have   mastered them. | In this very deep area of   memories, everything comes at once and it is a challenge to manage the bad   memories with so much clutter and unimportant things. In addition, the number   of Polaroids shrinks again. There is not much more the cat can do for her friend   here. It is time to go.
 Item | - | - | - | -
-Enemies | - | 1x orange | 2x orange | 1x orange
-Mechanics | NPC dialouge | removeble clouds,  collectible polaroids, walking orange   enemies who can kill on contact, movble bars | removeble clouds, falling   bubbles, walking/killing orange enemies, collectible polaroids | moveble bars, removeble clouds,   falling bubbles, walking/ killing orange enemies, collectible polaroids
-NPC | adult woman | - | - | -
-Amount of   Collectibles | - | 1 | 1 + 4 from enemies= 5 | 2 + 2 from enemy= 4
-Memory | input about mental state and   obsticals in live | - | - | The purchase of the country   house is shown. This memory represents the feeling of success and fulfilled   dreams in this phase of life.
+[Enemies](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#44-enemies) | - | 1x orange | 2x orange | 1x orange
+[Mechanics](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#4-game-elements-and-mechanics) | NPC dialouge | removeble clouds,  collectible polaroids, walking orange   enemies who can kill on contact, movble bars | removeble clouds, falling   bubbles, walking/killing orange enemies, collectible polaroids | moveble bars, removeble clouds,   falling bubbles, walking/ killing orange enemies, collectible polaroids
+[NPC](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#43-npcs) | adult woman | - | - | -
+Amount of   [Collectibles](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#461-collectibles-ingame) | - | 1 | 1 + 4 from enemies= 5 | 2 + 2 from enemy= 4
+[Memory](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#462-gallery-pictures) | input about mental state and   obsticals in live | - | - | The purchase of the country   house is shown. This memory represents the feeling of success and fulfilled   dreams in this phase of life.
 Stage of   Life | middle age | middle age | middle age | middle age
-Style | tidy, practicable, but still   soothing | only bars and a lot of free   space -> structured and not overwhelming (good for better familiarsation   with enemy) | more complicated, a little   confusing -> you need to sort your mind in order to overcome bad memories | a lot is going on. Ist hard to   keep the overview, chaotic
+[Style](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#557-layout-design) | tidy, practicable, but still   soothing | only bars and a lot of free   space -> structured and not overwhelming (good for better familiarsation   with enemy) | more complicated, a little   confusing -> you need to sort your mind in order to overcome bad memories | a lot is going on. Ist hard to   keep the overview, chaotic
 Colour   mapping | warm, soothing colors (life is   at its peek, stress needs comfort) | bright colours in translucent   bars infront of dark voidlike background, vibrant orange for enemy (and   bright colour for polaroid) | distinction between enviornment   and interactibles, enemies pop out because of their vibrant, solid colour | Chaotic mixture of everything,   still some distinction between enviornment and interacibles
 
 
@@ -1080,16 +1098,63 @@ Colour   mapping | warm, soothing colors (life is   at its peek, stress needs co
 
 
 ### 5.5.3 Placement in dramatugy
+
+![dramatugy level 2](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/8266ebc5-5932-4f97-b153-4c87eb422252)
+
+This image is an excerpt from the [Dramatuy](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#522-dramatugy) section. It shows the graphs of learning effort (blue), tension (green) and difficulty (yellow) of level 2.
+
+Level 2 is for the **introduction of the opponents**. The player has already passed the point of no return and must now face more difficult challenges than the basic mechanics. This level requires a talent for combination, because the orange enemies are introduced. Only one mechanic is added, but this requires that all previously learned mechanics have been mastered.
+
+Therefore, the learning curve (blue) is relatively low at the beginning of the level. The enemy can kill you and you have to be careful not to let him go, but this room is mainly based on understanding the basic mechanics.
+
+In room 2.2 the learning curve is the highest, because there you have to kill the enemy, which requires not only the understanding of the other mechanics, but also their implementation. However, the difficulty (yellow) of this level is not as high as the learning effort, because the complexity of the puzzles in relation to the enemies (red) is low.
+
+At the end of the level, all the learned mechanics appear again. There is no need to learn new ones, but the amount of mechanics increases the difficulty of the puzzles (yellow) and the killing of the enemies (red).
+
 ### 5.5.4 Level Progression
+
+In this chapter, the ideal solution path for the rooms is discussed. The rooms can also be solved in a more complicated way, but these instructions guarantee a smooth passage.
+
+**Level 2.1:**
+
+
+**Level 2.2:**
+
+
+**Level 2.3:**
+
+
 ### 5.5.5 Story
-### 5.5.6 NPC directions
-### 5.5.7 Layout design
+
+Level 2 is all about **challenge**. The player gets story input via the NPC in the story room and its directions ingame.
+
+In the story room, the player gets to know the adult version of the woman. This version is much clearer than the old woman. Nevertheless, the cat notices how stressed her friend actually is. In this room, the player learns more about the life phase of being an **adult with all its ups and downs**. In doing so, the NPC references good and bad memories in life. The NPC stops talking approptly.
+
+In-game, the NPC picks up exactly where he left off. It seems to the player that the woman was too stressed and therefore forgot to finish her story. The NPC explains how he has learned to **deal with bad experiences** and thus gives a direct hint on how to deal with orange enemies.
+
+### 5.5.6 Layout design
+
+In the level design, attention was paid to various design elements. In particular, however, **the golden section, the spiral and the golden rectangle** were taken into account in connection with the perception of filled and empty areas. The design rules are marked by **blue guide lines** in the level sketches.
+
+The path of almost all levels roughly follows the course of the spiral. The entrance is usually at the beginning of the spiral and the exit near the end. Especially in all 3rd rooms, the exit is exactly in the centre of the spiral. In addition, the rooms are usually divided into sections by the lines of the golden section.
 
 ![level 2 1 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/2941660a-9495-4a18-9ab2-c0b877827c94)
 
+Level 2.1 is visually clear to divide in half, as there is a large empty space in the middle. The first part serves as a recapitulation of how the bars work without bubbles and the second part is the actual puzzle with the enemy. 
+
+In this level, the solution is only roughly oriented on the spiral.
+
 ![level 2 2 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/b003c8d5-a45c-4f2b-ac85-50e7a7e1a4a9)
 
+Level 2.2 is again divided in a very exemplary way. Three sections from left to right can be seen: Introduction of the killing mechanics, Preparation and Challenge.
+
+The detailed path is roughly oriented to the spiral and generally very close to it. The bubbles as well as the single polaroid are arranged along the spiral to guide the line of sight. In addition, the area that is not touched by the spiral is rather uninteresting for the player, as it serves the movement of the enemy.
+
 ![level 2 3 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/bfb04ea1-b8b8-4463-b13c-f92e22c87fb4)
+
+In level 2.3, it is rather the clouds that are eye-guiding. All other elements are only roughly arranged along the spiral. The path to the solution does not follow the spiral either.
+
+Nevertheless, the level can be divided into two parts from right to left: The creation of a passage and the killing of the enemy. Part 1, however, takes up a lot of space.
 
 ## 5.6 Level 3
 

@@ -1313,6 +1313,10 @@ Colour   mapping | wild mixture of bright colours   (life is colourfull and craz
 
 This image is an excerpt from the [Dramatuy](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#522-dramatugy) section. It shows the graphs of learning effort (blue), tension (green) and difficulty (yellow) of level 3.
 
+Level 3 is about the **greatest challenge**. The player is at the climax of the action. The pink enemies are introduced. In this level there is no longer a step-by-step approach to the mechnaics, but only an increase in level difficulty.
+
+The graphs illustrate this well. The learning curve (blue) decreases steadily after it peaks in room 3.1. There are no more new mechanics to learn. Nevertheless, the puzzle difficulty (yellow) remains relatively high. This is influenced by the Enemy Graph (red). The killing of the enemies becomes increasingly difficult and so the difficulty of the puzzles also increases.
+
 ### 5.6.4 Level Progression
 
 In this chapter, the ideal solution path for the rooms is discussed. The rooms can also be solved in a more complicated way, but these instructions guarantee a smooth passage.
@@ -1328,7 +1332,11 @@ In this chapter, the ideal solution path for the rooms is discussed. The rooms c
 
 ### 5.6.5 Story
 
+Level 3 is all about the **final battle**. The player gets story input via the NPC in the story room and its directions ingame.
 
+In the story room, the player gets to know the teeage version of the woman. This phase of life is characterised by **colourful chaos and great emotions**. And the NPC is also like that: quirky and energetic. Negative experiences in this phase of life can quickly become huge, unfascinating problems and may mark the person forever. Such **traumatic memories** are in level 3. The NPC does not address them directly, because teenagers do not like to talk about their feelings. But in their conversation, the teenager mentions the burden such memories mean and that they are not easy to cope with.
+
+In-game, the NPC notices that the player has problems with the traumatic memories and tries to develop a plan to overcome them. In this way, the player learns together with the NPC how to **kill the pink enemies**.
 
 ### 5.6.6 Layout design
 
@@ -1336,11 +1344,23 @@ In the level design, attention was paid to various design elements. In particula
 
 The path of almost all levels roughly follows the course of the spiral. The entrance is usually at the beginning of the spiral and the exit near the end. Especially in all 3rd rooms, the exit is exactly in the centre of the spiral. In addition, the rooms are usually divided into sections by the lines of the golden section.
 
+The layout structure of level 3 is not as structured as the others because of the large number of interrelated mechanics.
+
 ![level 3 1 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f6e03f0e-91d4-4e66-9df0-1f6a2740391e)
+
+In level 3.1, design rules are almost not observed at all. Only the clouds are arranged along the spiral to guide the blcik direction a little. In addition, the last Polaroid to be collected lies in the centre of the spiral to make the goal visible.
+
+However, the level can be divided into 3 parts from left to right: Introduction of the pink enemies, preparation and challenge.
 
 ![level 3 2s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/0b5e06d0-c252-4605-8992-3c704b011a03)
 
+The same applies to level 3.2, which was simply not aligned with the rules.
+
 ![level 3 3 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/6c64f673-a1f0-46d0-8d83-3c22b103fbcb)
+
+Level 3.3, on the other hand, is a somewhat better example. Due to the decay of the woman's spirit, this level is relatively empty. The existing structures are in high density at the centre of the spiral, where the exit is located. In the far reaches of the spiral there are only a few objects. 
+
+This level is also divided into 2 parts from right to left: The confrontation with one enemy and the other.
 
 # 6. Assets and style guide
 

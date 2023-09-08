@@ -165,13 +165,19 @@ There are 3 different phases of the woman, which also have different worries and
 
 **teen**
 
+![idle sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/6ca1d955-49a0-414f-9c90-8b284b340fe0)
+
 The woman in her teenage form is incredibly energetic and creative. She loves life, nature and all the endless possibilities of this world. She is outdoors a lot and plays in the forest. Nevertheless, she is sometimes very sad and melancholic. Apparently things have happened in her life that have left their mark on her. However, she does not want to talk about it, the memories are too painful.
 
 **adult**
 
+![idle sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/de00800f-45f3-4b7c-a45c-4ebbf956c97d)
+
 The adult woman has overcome the melancholy of her childhood. She is ambitious, determined and successful. But success has its toll. Often the woman is stressed and doubts her own abilities.
 
 **old age**
+
+![idle sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/87f4aa30-8d6d-4fc1-8cb9-1b74d10daf52)
 
 In old age, the woman is content. She had a wonderful life and has no regrets. She enjoys the sunsets with her cat and the house she has earned. Sometimes she feels alone, but she is incredibly grateful for her little animal companion.
 
@@ -199,6 +205,15 @@ The player can watch/listen to the image and the music for as long as he or she 
 ![Start_Screen_switch_animation](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/c416a76f-c2fd-4254-aa74-6768ddc68987)
 
 ### 3.2.2 Intro
+
+![intro](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/629e1ad4-f501-41c6-a24e-286a507153a1)
+
+The intro serves as an introduction to the story, the emotional connection of the player with the theme and the legitimation of the mission. 
+
+In addition, with this very sad introduction, it already puts the player in the right mood to play the game and to be emotionally drawn into the story.
+
+More detailed information can be found under the chapter ["Intro"](https://github.com/infomediadesign/Paws_of_Memories/wiki/Art-Styleguide/_edit#intro-196-frames) in the style guide.
+
 ### 3.2.3 Start menu
 
 The transition animation from the start screen makes the start menu look as if it is hovering just above the house in the evening sky. The player gets the feeling of diving further into the night sky. This already introduces the theme of the night sky in the level.
@@ -277,6 +292,12 @@ Behind the doors are the story rooms of the different levels. In these, the play
 
 ### 3.2.11 Outro
 
+![outro](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/4c622de0-6a26-49ac-b708-ac224236ed0a)
+
+The outro concludes the story of the game. The cat has mastered the mission and the woman can die peacefully. Ideally, the game has touched the player that emotionally that he starts to cry at the outro, or at least feels melancoly mixed with peacefull happiness.
+
+More detailed information can be found under the chapter ["Outro"](https://github.com/infomediadesign/Paws_of_Memories/wiki/Art-Styleguide/_edit#outro-360-frames) in the style guide.
+
 # 4. Game elements and mechanics
 
 ## 4.1 Controls
@@ -320,7 +341,11 @@ A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) 
 
 ![NPC](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/adb22904-7fcf-496f-b64a-70ea29b4578e)
 
-### 4.3.1 Types and mechanics
+There are three different types of [NPCs](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#242-woman): **the old woman, the adult and the teenager**. 
+
+NPCs are located in the **story rooms** of the chapters. They sometimes speak to the player when he enters the room or wait until he interacts with them. They give the player useful hints about the gameplay and the [backstory](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#23-story).
+
+Before level 1, the NPC of the old woman also gives the player an **item** that he can use for navigation.
 
 ## 4.4 Enemies
 
@@ -428,7 +453,17 @@ A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) 
 
 ### 4.5.3 Walls
 
+![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/fc639807-1755-472b-a8ec-fee9d160de6d)
+
+Walls form impenetrable tiles to delimit the playing field, or the blocade in puzzles.
+
 ### 4.5.4 Clouds
+
+![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/fcc0777b-5e25-4631-9f49-2ebeba3f9cf3)
+
+Clouds form the degradable filling material in the level. They can only be mined by the player and block any objects in their existing state.
+
+![clouds](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/a42323f7-5633-45ec-9d88-9016452f1987)
 
 ## 4.6 Polaroids
 

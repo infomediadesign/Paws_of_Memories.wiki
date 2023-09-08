@@ -670,18 +670,46 @@ Colour mapping | cold sterile colors (life is   coming to an end) | bright colou
 
 ### 5.3.3 Placement in dramatugy
 ### 5.3.4 Level Progression
+
+![level 0 1 w](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/efa6f5c2-b98a-4dbf-aa04-ac3013699974)
+
 ### 5.3.5 Story
 ### 5.3.6 NPC directions
+### 5.3.7 Layout Design
+
+![level 0 1 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/522394ee-4204-4684-922c-65767888d582)
+
+![level 0 2 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/8c3367c2-abf7-4b06-ab55-e092fda2c580)
+
+![level 0 3 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/3a9e7fa0-d86f-47ec-a91b-9e6e58872735)
 
 ## 5.4 Level 1
 
 ### 5.4.1 Greyboxing and layout
 
+
+![level 1 1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/173e44a5-f4e3-477f-808f-be9915f693f1)
+
 ![level_1_1_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/36f4f741-5023-4558-9865-b1d25692de9e)
+
+![level_1_1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/14198484-ac80-4e56-a2c9-7abcee234467)
+
+
+
+![level 1 2](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/1e3a4e56-149b-4fa8-a15a-220e3200d214)
 
 ![level_1_2_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/aa742b03-2e2b-4d4a-b2e2-df18580e90e8)
 
+<img width="240" alt="level_1_2" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e12c7082-f7e7-46c8-885b-2cc0c6870ab8">
+
+
+
+![level 1 3](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/3d7c78ea-181d-4313-91d4-c0521868c7d6)
+
 ![level_1_3_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/08418220-a410-4e06-a9b1-32ec815731bb)
+
+![level_1_3](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/63005a02-fe7b-43b1-8850-23f9a46ad0c0)
+
 
 ### 5.4.2 Beatchart
 
@@ -789,17 +817,40 @@ Colour   mapping | cold sterile colors (life is   coming to an end) | warm, brig
 ### 5.4.4 Level Progression
 ### 5.4.5 Story
 ### 5.4.6 NPC directions
+### 5.4.7 Layout Design
 
+![level 1 1 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/ea0deacf-f6f5-4056-8c01-0765f10d0876)
+
+![level 1 2 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/2ffec454-9dd5-479d-85ac-f7986c3804b8)
+
+![level 1 3 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/47f72cdf-61f4-482f-8b44-e1b9da4aad92)
 
 ## 5.5 Level 2
 
 ### 5.5.1 Greyboxing and layout
 
+![level 2 1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/486ce2f7-1c03-43d1-86bf-2e15d6540495)
+
 <img width="240" alt="level_2_1_gb" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e37b9365-5194-4326-b2f6-2c04e40788e5">
+
+<img width="240" alt="level_2_1" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/945c4f7b-d0f1-4604-9a14-12caa1db18a0">
+
+
+
+![level 2 2](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/513f6640-1577-468a-a0f3-c05661dac961)
 
 <img width="240" alt="level_2_2_gb" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/c1ee84e8-e2be-4d90-bca8-47a9222f557f">
 
+<img width="240" alt="level_2_2" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/1ecb3198-4c03-481c-b02f-b9b5c67a0494">
+
+
+
+![level 2 3](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/9631f53b-2a70-4280-b80c-581a1b3dfe46)
+
 <img width="240" alt="level_2_3_gb" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/2df53da2-a09b-4ff9-a723-7e605f0287d3">
+
+<img width="240" alt="level_2_3" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/b6342db0-d9a4-460f-b2ff-70f4db784391">
+
 
 ### 5.5.2 Beatchart
 
@@ -907,17 +958,42 @@ Colour   mapping | warm, soothing colors (life is   at its peek, stress needs co
 ### 5.5.4 Level Progression
 ### 5.5.5 Story
 ### 5.5.6 NPC directions
+### 5.5.7 Layout design
 
+![level 2 1 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/2941660a-9495-4a18-9ab2-c0b877827c94)
+
+![level 2 2 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/b003c8d5-a45c-4f2b-ac85-50e7a7e1a4a9)
+
+![level 2 3 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/bfb04ea1-b8b8-4463-b13c-f92e22c87fb4)
 
 ## 5.6 Level 3
 
 ### 5.6.1 Greyboxing and layout
 
+![level 3 1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/491dfffe-16fe-4970-8d5c-7746cd7e57ca)
+
 <img width="240" alt="level_3_1_gb" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/9545d6ed-39a8-4d38-bd78-6b5c1584b116">
+
+<img width="240" alt="level_3_1" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/a4b7b4cc-618d-47e2-96bb-efa06b92da43">
+
+
+
+![level 3 2](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/75f2e206-9561-4edc-94ac-57aaaf9736ad)
 
 <img width="240" alt="level_3_2_gb" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e7980e5e-08a2-4944-9b91-d76f4d217c32">
 
+<img width="240" alt="level_3_2_" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/99efa314-75a6-433d-9905-33758eb77d49">
+
+
+
+![level 3 3](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/1580c9a2-04eb-40be-8e40-934642c7cf11)
+
 <img width="240" alt="level_3_3_gb" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f7be1492-ba47-4b3b-a071-cd568ae68a1a">
+
+<img width="240" alt="level_3_3" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/127de6d8-d033-47b4-aab0-2a952e622ce9">
+
+
+
 
 ### 5.6.2 Beatchart
 
@@ -1025,6 +1101,13 @@ Colour   mapping | wild mixture of bright colours   (life is colourfull and craz
 ### 5.6.4 Level Progression
 ### 5.6.5 Story
 ### 5.6.6 NPC directions
+### 5.6.7 Layout design
+
+![level 3 1 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f6e03f0e-91d4-4e66-9df0-1f6a2740391e)
+
+![level 3 2s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/0b5e06d0-c252-4605-8992-3c704b011a03)
+
+![level 3 3 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/6c64f673-a1f0-46d0-8d83-3c22b103fbcb)
 
 # 6. Assets and style guide
 

@@ -302,6 +302,8 @@ More detailed information can be found under the chapter ["Outro"](https://githu
 
 ## 4.1 Controls
 
+![Controlls](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/0456f48e-c3fd-436b-ae61-44b655ce2625)
+
 ## 4.2 Main character
 
 The player plays the little cat and companion of the woman. 

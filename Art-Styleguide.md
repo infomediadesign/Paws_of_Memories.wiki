@@ -487,6 +487,8 @@ The following chapter is for depositing tile-atlas and -set.
 
 **Tile-Atlas**
 
+Due to the fact that all story rooms have a different look and only appear once each, the rooms were completely pixelated instead of creating a tileset. Therefore, displaying these assets within a tile atlas is unfortunately somewhat unoptimized. The puzzle rooms are also divided into background and foreground.
+
 ![TileAtlas](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/3bc81f23-7d65-49ae-8bdd-319e2efbf6b3)
 
 **Tileset**

@@ -1410,7 +1410,7 @@ This level is also divided into 2 parts from right to left: The confrontation wi
 
 # 6. Assets and style guides
 
-The [Technical](https://github.com/infomediadesign/Paws_of_Memories/wiki/Technical-Styleguide) and ![https://github.com/infomediadesign/Paws_of_Memories/wiki/Art-Styleguide](Art Styleguides) are removed from the GDD and can be found under their own tabs.
+The [Technical](https://github.com/infomediadesign/Paws_of_Memories/wiki/Technical-Styleguide) and [Art Styleguides](https://github.com/infomediadesign/Paws_of_Memories/wiki/Art-Styleguide) are removed from the GDD and can be found under their own tabs.
 
 [Assetlist.xlsx](https://github.com/infomediadesign/Paws_of_Memories/files/12561931/Assetlist.xlsx)
 

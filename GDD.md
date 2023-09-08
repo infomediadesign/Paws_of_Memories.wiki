@@ -752,24 +752,31 @@ The path is also illustrated here with the bubbles, although it deviates from th
 
 ### 5.4.1 Greyboxing and layout
 
+The sketch shows the finished level in its raw form. Based on this, the greyboxing was created in Tiled. Only the colour palette was used as placeholder tiles. A [legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) for the greyboxing can be found in the annex. A [legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) for the sketches can be found in the annex.
 
-![level 1 1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/173e44a5-f4e3-477f-808f-be9915f693f1)
+**Level 1.0:**
+
+![raum1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/d219c4b1-4448-4468-bd35-c2d82fdee09a)
+
+**Level 1.1:**
+
+![level 1 1 new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/97da5718-3f6f-4d73-8414-2d142bfa0109)
 
 ![level_1_1_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/36f4f741-5023-4558-9865-b1d25692de9e)
 
 ![level_1_1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/14198484-ac80-4e56-a2c9-7abcee234467)
 
+**Level 1.2:**
 
-
-![level 1 2](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/1e3a4e56-149b-4fa8-a15a-220e3200d214)
+![level 1 2 new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/4823344b-4fd2-4d19-8df3-b848d2bac4d2)
 
 ![level_1_2_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/aa742b03-2e2b-4d4a-b2e2-df18580e90e8)
 
-<img width="240" alt="level_1_2" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e12c7082-f7e7-46c8-885b-2cc0c6870ab8">
+![level_1_2](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e12c7082-f7e7-46c8-885b-2cc0c6870ab8)
 
+**Level 1.3:**
 
-
-![level 1 3](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/3d7c78ea-181d-4313-91d4-c0521868c7d6)
+![level 1 3 new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/021d5694-be03-458d-bc0d-b9e0d5836bc3)
 
 ![level_1_3_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/08418220-a410-4e06-a9b1-32ec815731bb)
 

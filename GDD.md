@@ -551,7 +551,7 @@ There are 4 levels (level 0-3) with 3 connected rooms each. The rooms must be ma
 
 ![Hub new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/ef5fe676-89d3-4e06-9afd-9a8d5f135416)
 
-After the tutorial the Player always starts at the centre of the Game [Hub](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#3210-hub). There he can choose which door/ level he wants to enter (if the door is open). The introduction rooms of all levels are connected to the Hub and can be entered freely after completing a levle. They optain the relating NPC with which the player can talk. To start a levle the player has to go through the other door in the introduction rooms. 
+After the tutorial the Player always starts at the centre of the Game [Hub](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#3210-hub). There he can choose which door/ level he wants to enter (if the door is open). The introduction rooms of all levels are connected to the Hub and can be entered freely after completing a levle. They optain the relating [NPC](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#43-npcs) with which the player can talk. To start a levle the player has to go through the other door in the introduction rooms. 
 
 ![Start screen (2)](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/c3545238-a21e-4b18-8d6f-e6b9c7547b17)
 
@@ -559,28 +559,28 @@ When entering the Game the first time the player spawns in room 1.0 (old lady st
 
 _Note: The difficulty values are in relation to the other levels and only serve as a guideline for the level design._
 
-**Tutorial:**
+**[Tutorial:](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#53-level-0-tutorial)**
 - 0.1: bar introduction (easy) -> NPC: instructions on how to manipulate bars
 - 0.2: east bubble introduction (eazy)
 - 0.3: fusion of bars and east bubbles (easy - medium)
 
 After the player passes the last door of the tutorial, he gets teleported into the center of the Hub. Now he has the opportunity to explore the hub or start level I. When passing the door for level I, he finds himself inside room 1.0 yet again. But this time the tutorial door is locked and level I is open. Before entering the level he has a last smal conversation with the old lady for more narrative input. He optains a compas from her for later use.
 
-**Level 1:**
+**[Level 1:](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#54-level-1)**
 - 1.1: east and west bubble + 3 Polaroids (easy) -> NPC: hint about the connection between the compas and bubble colours
 - 1.2: all bubbles + 4 Polaroids (easy - medium)
 - 1.3: fusion of all learned obsticles + 2 Polaroids (medium)
 
 After completing level I the player gets to see the first memory he collected in that game. Before spawning in the hub a gallery animation is initiated in which the polaroid picture gets glued into a photo album. After that the player gets yet again automaticly teleported into the hub, where he can choose to start level II. Now the photo album on the desk is unlocked. In the story room of level II (2.0) the player meets the adult version of the NPC. This version is more concentrated and clear than the old lady. The player gets more story and character inside.
 
-**Level 2:**
+**[Level 2:](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#55-level-2)**
 - 2.1: bars + orange Enemy + 1 Polaroids (easy - medium) -> NPC: warning on the opponent's deadly tendencies
 - 2.2: bubbles + orange Enemy + 5 Polaroids (medium - hard)
 - 2.3: fusion of all learned obsticals + 4 Polaroids (medium - hard)
 
-The gallery sequence of level 2 is initiated and the player returns to the hub. entering the story room of level 3 he meets the teen version of the NPC, with which he has another conversation for narrativ input.
+The gallery sequence of level 2 is initiated and the player returns to the hub. Entering the story room of level 3 he meets the teen version of the NPC, with which he has another conversation for narrativ input.
 
-**Level 3:**
+**[Level 3:](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#56-level-3)**
 - 3.1: bubbles + bars + pink Enemy + 6 Polaroids (medium) -> NPC: Warning on the shape-shifting tendencies of the enemy
 - 3.2: bubbles + bars + pink Enemy + 4 Polaroids (medium - hard)
 - 3.3: everything together + 6 Polaroids (hard)
@@ -611,7 +611,7 @@ In addition, the general difficulty of the puzzles in the levels is shown with a
 
 The **green graph** is the average of the other two graphs and represents the course of challenge for the player. It describes a slightly fluctuating but steadily rising curve, which indicates a pleasant game experience; not too boring, but not too exciting either.
 
-independently of the green graph, the **red graph** shows the presence of the enemies and how difficult they are to defeat. It is noticeable that it increases the difficulty of the levels (yellow graph) despite decreasing learning effort (blue graph). Thus, in the later course of the game, it is no longer the learning of new mechanics that is decisive for the difficulty of the levels, but the number and type of enemies.
+Independently of the green graph, the **red graph** shows the presence of the enemies and how difficult they are to defeat. It is noticeable that it increases the difficulty of the levels (yellow graph) despite decreasing learning effort (blue graph). Thus, in the later course of the game, it is no longer the learning of new mechanics that is decisive for the difficulty of the levels, but the number and type of enemies.
 
 ![WhatsApp Image 2023-09-08 at 01 38 21](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/3935e577-339b-4a44-93bb-ed172e212792)
 
@@ -789,7 +789,7 @@ Thus, the level of difficulty per room increases, whereas the learning performan
 
 ### 5.3.4 Level Progression
 
-In this chapter, the ideal solution path for the rooms is discussed. The rooms can also be solved in a more complicated way, but these instructions guarantee a smooth passage.
+In this chapter, the ideal solution path for the rooms is discussed. The rooms can also be solved in a more complicated way, but these instructions guarantee a smooth passage. A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the annex.
 
 **Level 0.1:**
 
@@ -803,11 +803,11 @@ In this chapter, the ideal solution path for the rooms is discussed. The rooms c
 
 ![level 0 3 w](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f6ea327c-c07f-449c-b979-9a82cdd2b6f8)
 
-### 5.3.5 Story and narrativ
+### 5.3.5 Story and narrative
 
 Level 0 is all about **introductions and finding your way around**. In this level, the only story input is via the NPC in the story room and its directions ingame. 
 
-In the story room, the player **gets to know the old woman**, the **relationship** between her and the player character and the player's ** mission** a little. The old woman is very happy to see her friend, but she doesn't really know how to help the player, because she herself, due to her old age, can no longer find her way around in her mind. Despite her seemingly incoherent statements, she actually gives the player hints about upcoming mechanics.
+In the story room, the player **gets to know the old woman**, the **relationship** between her and the player character and the player's mission a little. The old woman is very happy to see her friend, but she doesn't really know how to help the player, because she herself, due to her old age, can no longer find her way around in her mind. Despite her seemingly incoherent statements, she actually gives the player hints about upcoming mechanics.
 
 In level 0.1, she speaks to the player out of her mind. She is not physically present. However, since this is her spirit, she is practically omnipresent and can communicate with the player at any time. In this case, she talks about seemingly trivial things, like memory clutter, which blocks the way and which she always pushes back and forth, but which does not go away. In this way, she indirectly **hints at the functioning of the bars** and their narrative basis.
 
@@ -815,7 +815,7 @@ Level 0.1 forms a special feature, because in it the final challenge with the **
 
 ### 5.3.6 Layout Design
 
-In the level design, attention was paid to various design elements. In particular, however, the **golden section, the spiral and the golden rectangle** were taken into account in connection with the perception of filled and empty areas. The design rules are marked by blue guide lines in the level sketches.
+In the level design, attention was paid to various design elements. In particular, however, the **golden section, the spiral and the golden rectangle** were taken into account in connection with the perception of filled and empty areas. The design rules are marked by **blue guide lines** in the level sketches.
 
 The path of almost all levels roughly follows the course of the spiral. The entrance is usually at the beginning of the spiral and the exit near the end. Especially in all 3rd rooms, the exit is exactly in the centre of the spiral. In addition, the rooms are usually divided into sections by the lines of the golden section.
 
@@ -998,7 +998,7 @@ The graphs illustrate nicely that the learning effort (blue graph) does not incr
 
 ### 5.4.4 Level Progression
 
-In this chapter, the ideal solution path for the rooms is discussed. The rooms can also be solved in a more complicated way, but these instructions guarantee a smooth passage.
+In this chapter, the ideal solution path for the rooms is discussed. The rooms can also be solved in a more complicated way, but these instructions guarantee a smooth passage. A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the annex.
 
 **Level 1.1:**
 
@@ -1012,7 +1012,7 @@ In this chapter, the ideal solution path for the rooms is discussed. The rooms c
 
 ![level 1 3 w](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/bfe4032e-d1aa-4083-90e4-3d623df0293d)
 
-### 5.4.5 Story
+### 5.4.5 Story and narrative
 
 Level 1 is all about getting a **deeper understanding**. The player gets story input via the NPC in the story room.
 
@@ -1206,7 +1206,7 @@ At the end of the level, all the learned mechanics appear again. There is no nee
 
 ### 5.5.4 Level Progression
 
-In this chapter, the ideal solution path for the rooms is discussed. The rooms can also be solved in a more complicated way, but these instructions guarantee a smooth passage.
+In this chapter, the ideal solution path for the rooms is discussed. The rooms can also be solved in a more complicated way, but these instructions guarantee a smooth passage. A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the annex.
 
 **Level 2.1:**
 
@@ -1220,7 +1220,7 @@ In this chapter, the ideal solution path for the rooms is discussed. The rooms c
 
 ![level 2 3 w](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/5b25a137-4a5c-43ec-b4dc-2c03ed6a5efc)
 
-### 5.5.5 Story
+### 5.5.5 Story and narrative
 
 Level 2 is all about **challenge**. The player gets story input via the NPC in the story room and its directions ingame.
 
@@ -1413,7 +1413,7 @@ The graphs illustrate this well. The learning curve (blue) decreases steadily af
 
 ### 5.6.4 Level Progression
 
-In this chapter, the ideal solution path for the rooms is discussed. The rooms can also be solved in a more complicated way, but these instructions guarantee a smooth passage.
+In this chapter, the ideal solution path for the rooms is discussed. The rooms can also be solved in a more complicated way, but these instructions guarantee a smooth passage. A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the annex.
 
 **Level 3.1:**
 
@@ -1427,7 +1427,7 @@ In this chapter, the ideal solution path for the rooms is discussed. The rooms c
 
 ![level 3 3 w](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/6caf45ca-a564-41d0-81c1-debcc414c796)
 
-### 5.6.5 Story
+### 5.6.5 Story and narrative
 
 Level 3 is all about the **final battle**. The player gets story input via the NPC in the story room and its directions ingame.
 

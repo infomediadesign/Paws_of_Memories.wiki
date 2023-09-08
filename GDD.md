@@ -130,17 +130,17 @@ Every phase of life has its ups and downs. There are beautiful and also bad memo
 
 Paws of Memories is set in a world that is close to reality. The only difference is the existence of mystical, spititual beings, such as the player character.
 
-Through their special abilities, the thought world of humans becomes an accessible environment that differs dramatically from reality.  This thought world takes on a different form depending on the person and is therefore very individual. Overall, however, it can be said that it always consists of a kind of centre, which is connected to the personality centre of the mind. Connected to this are the memory centres. The cat can move in this environment, but must play according to the rules of the person to whom the spirit belongs.
+Through their special abilities, the thought world of humans becomes an accessible environment that differs dramatically from reality.  This thought world takes on a different form depending on the person and is therefore very individual. Overall, however, it can be said that it always consists of a kind of **centre**, which is connected to the **personality centre** of the mind. Connected to this are the **memory centres**. The cat can move in this environment, but must play according to the rules of the person to whom the spirit belongs.
 
 Furthermore, the cat can only interact with memories that already exist or help the human to forget them. Major changes of the mind are not possible. These mystical beings are merely immortal, supportive companions.
 
 ## 2.1 Setting
 
-**Reality** is represented in the intro and outro and can be derived from the hub and the Polaroids. This is an idyllic world, but relatively similar to the real world. It takes place in a large country house in a picturesque landscape with meadows, forests and beautiful sunsets. The house is far away from other houses and therefore has a certain tranquillity. The interior of the house can also be seen ingame. It is a stately wooden house that is comfortably furnished. Since the woman is already old, her bedroom is relatively pragmatic, but still comfortably furnished. Due to the woman's poor health, there is medical equipment in the room.
+**Reality** is represented in the [intro](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#322-intro) and [outro](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#3211-outro) and can be derived from the hub and the Polaroids. This is an idyllic world, but relatively similar to the real world. It takes place in a large country house in a picturesque landscape with meadows, forests and beautiful sunsets. The house is far away from other houses and therefore has a certain tranquillity. The interior of the house can also be seen ingame. It is a stately wooden house that is comfortably furnished. Since the woman is already old, her bedroom is relatively pragmatic, but still comfortably furnished. Due to the woman's poor health, there is medical equipment in the room.
 
-**The hub** of the dream world is based on reality. However, it has some small differences. It represents the interior of the woman's country house, but it has more than just a bedroom. The dream world has a separate bedroom for each phase of a woman's life, which is furnished according to the characteristics of the respective phases.
+**[The hub](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#3210-hub)** of the dream world is based on reality. However, it has some small differences. It represents the interior of the woman's country house, but it has more than just a bedroom. The dream world has a separate bedroom for each phase of a woman's life phases, which is furnished according to the characteristics of the respective phases.
 
-The woman's **memory centre** is very different from reality. It can be described as a kind of cloud castle in the night sky, because the barriers of the different levels look like old stone walls. All the contents of this world are not quite tangible and somehow fleeting. Just as thoughts and the mind are. Inside the memory centre, the player feels as if he is gliding through the sparkling night sky on a cloud, watching the colourful play of soap bubbles. Even the enemies are small, glowing flames that look more cuddly than evil.
+The woman's **memory centre** is very different from reality. It can be described as a kind of [cloud castle](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#324-ingame-screen) in the night sky, because the barriers of the different levels look like old stone walls. All the contents of this world are not quite tangible and somehow fleeting. Just as thoughts and the mind are. Inside the memory centre, the player feels as if he is gliding through the sparkling night sky on a cloud, watching the colourful play of soap bubbles. Even the enemies are small, glowing flames that look more cuddly than evil.
 
 ## 2.3 Story
 
@@ -158,7 +158,9 @@ After completing her mission and gathering all the beautiful memories together, 
 
 ### 2.4.1 Cat
 
-The player character is a mystical, **spiritual cat** of unknown origin. In the world of _Paws of Memories_, she is by no means the only one of these beings, but she is the only one in the game. She is immortal, kind, caring and benevolent. You could describe the cat as a **loyal friend**. In addition, in keeping with her personality, she has the ability to enter people's minds and **manipulate their memories**. However, to the extent that she can remind humans of fond, forgotten memories, or help them work through bad memories.
+![sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/385c5337-c1d3-4a17-86ee-8a8f07366cb0)
+
+The [player character](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#42-main-character) is a mystical, **spiritual cat** of unknown origin. In the world of _Paws of Memories_, she is by no means the only one of these beings, but she is the only one in the game. She is immortal, kind, caring and benevolent. You could describe the cat as a **loyal friend**. In addition, in keeping with her personality, she has the ability to enter people's minds and **manipulate their memories**. However, to the extent that she can remind humans of fond, forgotten memories, or help them work through bad memories.
 
 She doesn't know too much about human life because she hasn't been in this world that long. In her time with the woman, she has learned so much about the beauty of human life that she is endlessly grateful to the woman for these memories. She stayed with her friend until the end and never left her alone.
 
@@ -170,19 +172,19 @@ There are 3 different phases of the woman, which also have different worries and
 
 **teen**
 
-![idle sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/6ca1d955-49a0-414f-9c90-8b284b340fe0)
+![CloseupTalking_Colorful](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/f15141a3-252b-476a-8d38-b804646b5446)
 
 The woman in her teenage form is incredibly energetic and creative. She loves life, nature and all the endless possibilities of this world. She is outdoors a lot and plays in the forest. Nevertheless, she is sometimes very sad and melancholic. Apparently things have happened in her life that have left their mark on her. However, she does not want to talk about it, the memories are too painful.
 
 **adult**
 
-![idle sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/de00800f-45f3-4b7c-a45c-4ebbf956c97d)
+![CloseupTalking_Colorful](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/11a2f5e6-3c0c-433c-b77f-88ce5cc1888b)
 
 The adult woman has overcome the melancholy of her childhood. She is ambitious, determined and successful. But success has its toll. Often the woman is stressed and doubts her own abilities.
 
 **old age**
 
-![idle sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/87f4aa30-8d6d-4fc1-8cb9-1b74d10daf52)
+![CloseupTalking_Colorful](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/1d18c6f0-8bfe-407a-b3b0-2f9054d38d09)
 
 In old age, the woman is content. She had a wonderful life and has no regrets. She enjoys the sunsets with her cat and the house she has earned. Sometimes she feels alone, but she is incredibly grateful for her little animal companion.
 
@@ -344,15 +346,19 @@ The player character can be killed by falling bubbles of any kind and contact wi
 
 ## 4.3 NPCs
 
-A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the Annex.
-
-![NPC](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/adb22904-7fcf-496f-b64a-70ea29b4578e)
+![idle sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/6ca1d955-49a0-414f-9c90-8b284b340fe0)
+![idle sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/de00800f-45f3-4b7c-a45c-4ebbf956c97d)
+![idle sprite](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/87f4aa30-8d6d-4fc1-8cb9-1b74d10daf52)
 
 There are three different types of [NPCs](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#242-woman): **the old woman, the adult and the teenager**. 
 
 NPCs are located in the **story rooms** of the chapters. They sometimes speak to the player when he enters the room or wait until he interacts with them. They give the player useful hints about the gameplay and the [backstory](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#23-story).
 
 Before level 1, the NPC of the old woman also gives the player an **item** that he can use for navigation.
+
+A [Legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) can be found in the Annex.
+
+![NPC](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/adb22904-7fcf-496f-b64a-70ea29b4578e)
 
 ## 4.4 Enemies
 

@@ -984,7 +984,7 @@ Level 2.2 contains all types of **bubbles, orange enemies and polaroids**.
 
 **Level 2.3:**
 
-Level 1.3 is a combination of all the mechanics learned: **bars, all bubbles, orange enemies and polaroids**.
+Level 2.3 is a combination of all the mechanics learned: **bars, all bubbles, orange enemies and polaroids**.
 
 ![level 2 3 new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/0385b00b-3b90-40c0-815f-305576dfe527)
 
@@ -1160,32 +1160,50 @@ Nevertheless, the level can be divided into two parts from right to left: The cr
 
 ### 5.6.1 Greyboxing and layout
 
-![level 3 1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/491dfffe-16fe-4970-8d5c-7746cd7e57ca)
+The sketch shows the finished level in its raw form. Based on this, the greyboxing was created in Tiled. Only the colour palette was used as placeholder tiles. A [legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) for the greyboxing can be found in the annex. A [legend](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#legend) for the sketches can be found in the annex.
 
-<img width="240" alt="level_3_1_gb" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/9545d6ed-39a8-4d38-bd78-6b5c1584b116">
+**Level 3.0:**
 
-<img width="240" alt="level_3_1" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/a4b7b4cc-618d-47e2-96bb-efa06b92da43">
+Level 3.0 is the story room. Here the player gets to meet the [teenage version](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#43-npcs) of the womans mind.
 
+![raum 3](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/7be1715e-3d66-4ea9-a616-76766405ff31)
 
+**Level 3.1:**
 
-![level 3 2](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/75f2e206-9561-4edc-94ac-57aaaf9736ad)
+Level 3.1 contains **bars, alle bubbles, pink enemies**, as well as **polaroids**.
 
-<img width="240" alt="level_3_2_gb" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e7980e5e-08a2-4944-9b91-d76f4d217c32">
+![level 3 1 new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/33a65ce5-b36d-4fdf-8ecd-aa12263975c2)
 
-<img width="240" alt="level_3_2_" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/99efa314-75a6-433d-9905-33758eb77d49">
+![level_3_1_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/9545d6ed-39a8-4d38-bd78-6b5c1584b116)
 
+![level_3_1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/a4b7b4cc-618d-47e2-96bb-efa06b92da43)
 
+**Level 3.2:**
 
-![level 3 3](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/1580c9a2-04eb-40be-8e40-934642c7cf11)
+Level 3.2 contains all types of **bubbles, bars, pink enemies and polaroids**.
 
-<img width="240" alt="level_3_3_gb" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f7be1492-ba47-4b3b-a071-cd568ae68a1a">
+![level 3 2 new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/dcb09bbe-d225-4113-88c3-9dc99c6b8eae)
 
-<img width="240" alt="level_3_3" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/127de6d8-d033-47b4-aab0-2a952e622ce9">
+![level_3_2_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e7980e5e-08a2-4944-9b91-d76f4d217c32)
+
+![level_3_2](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/99efa314-75a6-433d-9905-33758eb77d49)
+
+**Level 3.3:**
+
+Level 3.3 is a combination of **all the mechanics** learned: bars, all bubbles, pink enemies (orange enemies) and polaroids.
+
+![level 3 3 new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e7bb53e7-b6ca-4dd7-9cc8-99a990931e3f)
+
+![level_3_3_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f7be1492-ba47-4b3b-a071-cd568ae68a1a)
+
+![level_3_3](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/127de6d8-d033-47b4-aab0-2a952e622ce9)
 
 
 
 
 ### 5.6.2 Beatchart
+
+A beatchart is a good tool to get a quick overview of the most important things of a level. More detailed information about some of the topics can be found under the respective headings.
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -1268,16 +1286,16 @@ Element | 3.0 | 3.1. | 3.2. | 3.3.
 -- | -- | -- | -- | --
 Location | Children's room (Part of the   personality center of her mind) | night sky like, cloud castle,   part of memory center of woman's mind | night sky like, cloud castle,   part of memory center of woman's mind | night sky like, cloud castle,   deep part of memory center of woman's mind
 Gameplay | NPC interaction, walking | walking/ digging, moving bars,   dodging/ killing orange enemy, dodging pink enemies, collecting polaroids | walking/ digging, moving bars,   dodging/ killing orange enemy, dodging pink enemies, collecting polaroids | walking/ digging, moving bars,   dodging/ killing orange enemy, dodging pink enemies, collecting polaroids
-Objective | story and character input | pink enemy introduction   (importality, transformation to orange mortal enemy when consuming polaroids) | everything is included, now it   just gets harder | everything is included, now it   just gets harder
-Story   beat | In childhood, everything is so   much more colourful and crazy than in the rest of life. So the teenage woman   is much more energetic, but also much more sensitive. The smallest things can   be the most beautiful, but the more drastic are bad experiences. These wounds   may never heal properly again ... | Traumatic memories cannot be   overcome simply by distraction. It takes a little more than that. However, if   you deal with them and perhaps find a few good memories in them, even if it   is only the people who supported you, they may seem more bearable over time.   It is not easy, but the success of overcoming them is a beautiful memory that   is worth working for. | the old woman is on the edge of   dying and everything comes together. It get’s harder and harder to navigate   through her mind as she slowly begins to die. | Her life is comming to an end.   Her mind is falling a part. A lot of structure just disapears and only the   different memories remain. But they are vanising aswell. The cat doesn´t have   a lot time to collect the last memories. She hast to return back to reality   after collecting this last precious memory.
+[Objective](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#563-placement-in-dramatugy) | story and character input | pink enemy introduction   (importality, transformation to orange mortal enemy when consuming polaroids) | everything is included, now it   just gets harder | everything is included, now it   just gets harder
+[Story   beat](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#565-story) | In childhood, everything is so   much more colourful and crazy than in the rest of life. So the teenage woman   is much more energetic, but also much more sensitive. The smallest things can   be the most beautiful, but the more drastic are bad experiences. These wounds   may never heal properly again ... | Traumatic memories cannot be   overcome simply by distraction. It takes a little more than that. However, if   you deal with them and perhaps find a few good memories in them, even if it   is only the people who supported you, they may seem more bearable over time.   It is not easy, but the success of overcoming them is a beautiful memory that   is worth working for. | the old woman is on the edge of   dying and everything comes together. It get’s harder and harder to navigate   through her mind as she slowly begins to die. | Her life is comming to an end.   Her mind is falling a part. A lot of structure just disapears and only the   different memories remain. But they are vanising aswell. The cat doesn´t have   a lot time to collect the last memories. She hast to return back to reality   after collecting this last precious memory.
 Item | - | - | - | -
-Enemies | - | 2x pink | 1x pink | 2x pink
-Mechanics | NPC dialouge | removeble clouds,  collectible polaroids, walking pink enemies   who can kill on contact, cannot be killed and transform into mortal orange   enemies in contact with polartoids, movble bars, falling bubbles | removeble clouds, falling   bubbles, walking/killing orange enemies, collectible polaroids | moveble bars, removeble clouds,   falling bubbles, walking/ killing orange enemies, collectible polaroids
-NPC | teenage woman | - | - | -
-Amount of   Collectibles | - | 2 + 4 from enemies= 6 | 2 + 2 from enemies= 4 | 2 + 4 from enemy= 6
-Memory | input about mental state and   obsticals in live | - | - | The first time the cat and the   woman met in the middle of the forrest is the last memory the old woman sees   before she dies.
+[Enemies](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#44-enemies) | - | 2x pink | 1x pink | 2x pink
+[Mechanics](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#4-game-elements-and-mechanics) | NPC dialouge | removeble clouds,  collectible polaroids, walking pink enemies   who can kill on contact, cannot be killed and transform into mortal orange   enemies in contact with polartoids, movble bars, falling bubbles | removeble clouds, falling   bubbles, walking/killing orange enemies, collectible polaroids | moveble bars, removeble clouds,   falling bubbles, walking/ killing orange enemies, collectible polaroids
+[NPC](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#43-npcs) | teenage woman | - | - | -
+Amount of   [Collectibles](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#461-collectibles-ingame) | - | 2 + 4 from enemies= 6 | 2 + 2 from enemies= 4 | 2 + 4 from enemy= 6
+[Memory](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#462-gallery-pictures) | input about mental state and   obsticals in live | - | - | The first time the cat and the   woman met in the middle of the forrest is the last memory the old woman sees   before she dies.
 Stage of   Life | young age | young age | young age | young age
-Style | colourfull, untidy, childlike | relating to the life phase,   colourfull and chaotic, hard to keep the overview | more complicated, a little   confusing | clearer, no structure anymore
+[Style](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#567-layout-design) | colourfull, untidy, childlike | relating to the life phase,   colourfull and chaotic, hard to keep the overview | more complicated, a little   confusing | clearer, no structure anymore
 Colour   mapping | wild mixture of bright colours   (life is colourfull and crazy with the fantasy of a child) | bright colours infront of dark   voidlike background, vibrant pink (orange) for enemy (and bright colour for   polaroid) | bright colours infront of dark   voidlike background, vibrant pink (orange) for enemy (and bright colour for   polaroid) | bright colours infront of dark   voidlike background, vibrant pink (orange) for enemy (and bright colour for   polaroid)
 
 

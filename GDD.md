@@ -694,7 +694,7 @@ Colour mapping | cold sterile colors (life is   coming to an end) | bright colou
 
 ![dramatugy level 0](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/8a0272b2-2393-4321-902c-baff1c4631cd)
 
-This image is an excerpt from the Dramatuy section. It shows the graphs of learning effort (blue), tension (green) and difficulty (yellow).
+This image is an excerpt from the [Dramatuy](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#522-dramatugy) section. It shows the graphs of learning effort (blue), tension (green) and difficulty (yellow).
 
 Level 0, the tutorial, is designed to teach the player the basic mechanics of the bars and bubbles. The individual rooms are not really difficult yet and only one mechanic is taught at a time. At the end of the level, the player's skills are tested by connecting the two mechanics with each other, thus creating a different mode of operation. A transfer performance is required. 
 
@@ -716,7 +716,7 @@ In this chapter, the ideal solution path for the rooms is discussed. The rooms c
 
 Level 0 is all about **introductions and finding your way around**. In this level, the only story input is via the NPC in the story room and its directions ingame. 
 
-In the story room, the player **gets to know the old woman**, the **relationship** between her and the player character and the player's** mission** a little. The old woman is very happy to see her friend, but she doesn't really know how to help the player, because she herself, due to her old age, can no longer find her way around in her mind. Despite her seemingly incoherent statements, she actually gives the player hints about upcoming mechanics.
+In the story room, the player **gets to know the old woman**, the **relationship** between her and the player character and the player's ** mission** a little. The old woman is very happy to see her friend, but she doesn't really know how to help the player, because she herself, due to her old age, can no longer find her way around in her mind. Despite her seemingly incoherent statements, she actually gives the player hints about upcoming mechanics.
 
 In level 0.1, she speaks to the player out of her mind. She is not physically present. However, since this is her spirit, she is practically omnipresent and can communicate with the player at any time. In this case, she talks about seemingly trivial things, like memory clutter, which blocks the way and which she always pushes back and forth, but which does not go away. In this way, she indirectly **hints at the functioning of the bars** and their narrative basis.
 
@@ -756,9 +756,13 @@ The sketch shows the finished level in its raw form. Based on this, the greyboxi
 
 **Level 1.0:**
 
+Level 1.0 is again the story room. Here the player is given the **compass**.
+
 ![raum1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/d219c4b1-4448-4468-bd35-c2d82fdee09a)
 
 **Level 1.1:**
+
+Level 1.1 contains **east and north bubbles**, as well as **polaroids**.
 
 ![level 1 1 new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/97da5718-3f6f-4d73-8414-2d142bfa0109)
 
@@ -768,6 +772,8 @@ The sketch shows the finished level in its raw form. Based on this, the greyboxi
 
 **Level 1.2:**
 
+Level 1.2 contains all types of **bubbles and polaroids**.
+
 ![level 1 2 new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/4823344b-4fd2-4d19-8df3-b848d2bac4d2)
 
 ![level_1_2_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/aa742b03-2e2b-4d4a-b2e2-df18580e90e8)
@@ -775,6 +781,8 @@ The sketch shows the finished level in its raw form. Based on this, the greyboxi
 ![level_1_2](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e12c7082-f7e7-46c8-885b-2cc0c6870ab8)
 
 **Level 1.3:**
+
+Level 1.3 is a combination of all the mechanics learned: **bars, all bubbles and polaroids**.
 
 ![level 1 3 new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/021d5694-be03-458d-bc0d-b9e0d5836bc3)
 
@@ -784,6 +792,8 @@ The sketch shows the finished level in its raw form. Based on this, the greyboxi
 
 
 ### 5.4.2 Beatchart
+
+A beatchart is a good tool to get a quick overview of the most important things of a level. More detailed information about some of the topics can be found under the respective headings.
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -866,16 +876,16 @@ Element | 1.0 | 1.1. | 1.2. | 1.3.
 -- | -- | -- | -- | --
 Location | hospital like bedroom in   farmhouse (Part of the personality center of her mind) | night sky like, cloud castle,   part of memory center of woman's mind | night sky like, cloud castle,   part of memory center of woman's mind | night sky like, cloud castle,   deep part of memory center of woman's mind
 Gameplay | NPC interaction, walking | walking/ digging, doging/ using   bubbles (north, east), collecting polaroids | walking/ digging, doging/ using   east, south, west, north bubbles, collecting polaroids | walking/ digging, moving bars,   doging/ using bubbles
-Objective | story and character input; item   handover | north bubble and collectible   (polaroid) introduction | south and west bubble   introduction (combination of all bubble typs); introduction of polaroids, one   block away | merge of bars, all bubbles and   polaroids
-Story   beat | Old woman apologises for sending   the player to the wrong room. Tells them that she is having trouble finding   her way around and tells them about a trick to make it easier. She forgets   again at first, but then gives the compass for the directions of the bubbles. | The old woman was right. There   are more different, confusing memory bubbles in this area. But with the   compass and a bit of thinking, you can find your way around. There are also   important memories to collect here at last. | It is becoming more and more   difficult. Confusing thought bubbles fly in all directions and if you're not   careful, the mission is over sooner than you think. At the same time, the   yield of important memories is also higher here. (yellow Enemies are teased   here, but not interactible) | Deep inside the mind, the ratio   of important memories to dead weight and trivial memories decreases. It only   becomes more difficult and dangerous for the kitten. The haul of memory   pieces should be enough. It is time to go.
-Item | compas | - | - | -
-Enemies | - | - | - | -
-Mechanics | NPC dialouge | removeble clouds, north- and   eastwise falling bubbles, collectible polaroids | removeble clouds, bubbles for   all directions, collectible polaroids | moveble bars, removeble clouds,   falling bubbles, collectible polaroids
-NPC | old lady | - | - | -
-Amount of   Collectibles | - | 3 | 4 | 2
-Memory | input about mental state and   navigation through mind | - | - | The first great memory is one of   the newest. It shows the woman and the cat enjoying a sunset on the veranda   of their shared house. For the woman, this passage means a happy retirement.
+[Objective](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#543-placement-in-dramatugy) | story and character input; item   handover | north bubble and collectible   (polaroid) introduction | south and west bubble   introduction (combination of all bubble typs); introduction of polaroids, one   block away | merge of bars, all bubbles and   polaroids
+[Story beat](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#545-story) | Old woman apologises for sending   the player to the wrong room. Tells them that she is having trouble finding   her way around and tells them about a trick to make it easier. She forgets   again at first, but then gives the compass for the directions of the bubbles. | The old woman was right. There   are more different, confusing memory bubbles in this area. But with the   compass and a bit of thinking, you can find your way around. There are also   important memories to collect here at last. | It is becoming more and more   difficult. Confusing thought bubbles fly in all directions and if you're not   careful, the mission is over sooner than you think. At the same time, the   yield of important memories is also higher here. (yellow Enemies are teased   here, but not interactible) | Deep inside the mind, the ratio   of important memories to dead weight and trivial memories decreases. It only   becomes more difficult and dangerous for the kitten. The haul of memory   pieces should be enough. It is time to go.
+Item | [compas](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#451-bubbles) | - | - | -
+[Enemies](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#44-enemies) | - | - | - | -
+[Mechanics](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#4-game-elements-and-mechanics) | NPC dialouge | removeble clouds, north- and   eastwise falling bubbles, collectible polaroids | removeble clouds, bubbles for   all directions, collectible polaroids | moveble bars, removeble clouds,   falling bubbles, collectible polaroids
+[NPC](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#43-npcs) | old lady | - | - | -
+Amount of   [Collectibles](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#461-collectibles-ingame) | - | 3 | 4 | 2
+[Memory](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#462-gallery-pictures) | input about mental state and   navigation through mind | - | - | The first great memory is one of   the newest. It shows the woman and the cat enjoying a sunset on the veranda   of their shared house. For the woman, this passage means a happy retirement.
 Stage of   Life | old age | old age | old age | old age
-Style | sterile, hospital like, empty,   calm | some free space for better   overview, a lot bubbles but still not overwhelming | less bubbles but more different   typs -> more chaotic, but still not overwelming | a little stuffed, overwhelming   and confusing
+[Style](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#547-layout-design) | sterile, hospital like, empty,   calm | some free space for better   overview, a lot bubbles but still not overwhelming | less bubbles but more different   typs -> more chaotic, but still not overwelming | a little stuffed, overwhelming   and confusing
 Colour   mapping | cold sterile colors (life is   coming to an end) | warm, bright colours infront of   dark voidlike background -> cold tones for enviornment, warm for   interactibles | more variety of bright colours,   distinction between cold enviornment colours and bright interactible colours | Chaotic mixture of everything,   still some distinction between enviornment and interacibles
 
 
@@ -886,16 +896,59 @@ Colour   mapping | cold sterile colors (life is   coming to an end) | warm, brig
 
 
 ### 5.4.3 Placement in dramatugy
+
+![dramatuy level 1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e189b2ef-6b02-4053-98e9-0dbc200fe468)
+
+This image is an excerpt from the [Dramatuy](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#522-dramatugy) section. It shows the graphs of learning effort (blue), tension (green) and difficulty (yellow) of level 1.
+
+Level 1 is for the **deepening of the basic mechanics**. As a problem-free understanding of these is a prerequisite for mastering the next level, this level serves as preparation for the next level. Nevertheless, the level relies on a slow increase in the difficulty of the bubbles, as this mechanic can quickly seem overwhelming. Assistance is provided by the **compass**. In addition, the actual core mechanics of the game are introduced for the first time in this level: The ** Polaroids**. 
+
+The graphs illustrate nicely that the learning effort (blue graph) does not increase drastically, as all the mechanics are already known in principle. The difficulty therefore lies mainly in the puzzles and only to a small extent in learning the new bubble types. This explains the diverging graphs towards the end of the level.
+
 ### 5.4.4 Level Progression
+
+In this chapter, the ideal solution path for the rooms is discussed. The rooms can also be solved in a more complicated way, but these instructions guarantee a smooth passage.
+
+
+
+**Level 1.1:**
+
+
+**Level 1.2:**
+
+
+**Level 1.3:**
+
+
 ### 5.4.5 Story
-### 5.4.6 NPC directions
-### 5.4.7 Layout Design
+
+Level 1 is all about getting a **deeper understanding**. The player gets story input via the NPC in the story room and its directions ingame.
+
+In the story room, the old woman apologises for the choas in her head and for sending the player to the wrong room without memories. Now she actively tries to help and after a short time hands over the compass as a **navigation tool**. 
+
+In this level, the NPC no longer speaks in-game. The player is on his own to master the new challenges.
+
+In level 1.2 there is again a special feature with relatively quick effects. Once again, an enemy can be seen in a separate area. This time, however, it is an orange enemy. This is a **reference to level 2**, in which the first enemies appear.
+
+### 5.4.6 Layout Design
+
+In the level design, attention was paid to various design elements. In particular, however, the **golden section, the spiral and the golden rectangle** were taken into account in connection with the perception of filled and empty areas. The design rules are marked by **blue guide lines** in the level sketches.
+
+The path of almost all levels roughly follows the course of the spiral. The entrance is usually at the beginning of the spiral and the exit near the end. Especially in all 3rd rooms, the exit is exactly in the centre of the spiral. In addition, the rooms are usually divided into sections by the lines of the golden section.
 
 ![level 1 1 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/ea0deacf-f6f5-4056-8c01-0765f10d0876)
 
+Level 1.1 is more or less chaotic. There is an accumulation of bubbles towards the end of the spiral and fewer bubbles at the beginning, but it is not as clear as in other levels. This is mainly due to the fact that the solution path in the middle part deviates from the spiral.
+
 ![level 1 2 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/2ffec454-9dd5-479d-85ac-f7986c3804b8)
 
+In level 1.2, all the collectibles are in the spiral and the bubbles are also arranged along the spiral. The solution in this level does not deviate too much from the course of the spiral. 
+
+This level is also divided into 3 parts from right to left. There is a Polaroid in each section and they are separated from each other by the golden section. They are all divided into introduction, transition and trap.
+
 ![level 1 3 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/47f72cdf-61f4-482f-8b44-e1b9da4aad92)
+
+The line of sight in level 1.3 is mainly directed by filled and empty rooms. So the most clouds and bubbles are along the course of the spiral. The Polaroids are also located along this. Although the solution path deviates from the spiral in detail, it describes it very precisely. The end is in the centre of the spiral.
 
 ## 5.5 Level 2
 

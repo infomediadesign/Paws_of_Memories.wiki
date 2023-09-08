@@ -215,7 +215,7 @@ The player can watch/listen to the image and the music for as long as he or she 
 
 ![intro](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/629e1ad4-f501-41c6-a24e-286a507153a1)
 
-The intro serves as an introduction to the story, the emotional connection of the player with the theme and the legitimation of the mission. 
+When the player starts the game for the first time he gets to experience the intro. It serves as an introduction to the story, the emotional connection of the player with the theme and the legitimation of the mission. 
 
 In addition, with this very sad introduction, it already puts the player in the right mood to play the game and to be emotionally drawn into the story.
 
@@ -243,7 +243,7 @@ Here as an example [Level 1.1](https://github.com/infomediadesign/Paws_of_Memori
 
 <img width="673" alt="ingame" src="https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/853e11ec-a087-4ff1-a53e-1e4c87d3fca6">
 
-The **horbar** also consists of several parts. In the upper right-hand corner there is a display showing the number of Polaroids already collected and those still to be collected, which level you are in out of how many levels, and the room you are in. In the centre above the level overlay is the name of the game and in the left corner, from level 1.1 onwards, there is a compass for better understanding of the bubbles. (The FPS number as shown in the screenshot is not visible in the final level).
+The **hotbar** also consists of several parts. In the upper right-hand corner there is a display showing the number of Polaroids already collected and those still to be collected, which level you are in out of how many levels, and the room you are in. In the centre above the level overlay is the name of the game and in the left corner, from level 1.1 onwards, there is a compass for better understanding of the bubbles. (The FPS number as shown in the screenshot is not visible in the final level).
 
 ### 3.2.5 Pause menu
 
@@ -296,6 +296,8 @@ The hub represents the interior of the woman's country house and the story rooms
 Behind the doors are the story rooms of the different levels. In these, the player is told more about the story by [NPCs](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#43-npcs) from the various phases of the old woman's life. In addition, they can be used to enter the respective level.
 
 ![raum1](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/afc4bc85-6198-4974-aa7f-8587cd98d7e0)
+![raum2](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/c0fa1e2a-ba17-4c9f-bb57-14f6ba525922)
+![raum 3](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/be4d9935-8a67-4273-89bc-9ea9cf07673c)
 
 ### 3.2.11 Outro
 
@@ -549,7 +551,7 @@ There are 4 levels (level 0-3) with 3 connected rooms each. The rooms must be ma
 
 ![Hub new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/ef5fe676-89d3-4e06-9afd-9a8d5f135416)
 
-After the tutorial the Player always starts at the centre of the Game Hub. There he can choose which door/ level he wants to enter (if the door is open). The introduction rooms of all levels are connected to the Hub and can be entered freely after completing a levle. They optain the relating NPC with which the player can talk. To start a levle the player has to go through the other door in the introduction rooms. 
+After the tutorial the Player always starts at the centre of the Game [Hub](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#3210-hub). There he can choose which door/ level he wants to enter (if the door is open). The introduction rooms of all levels are connected to the Hub and can be entered freely after completing a levle. They optain the relating NPC with which the player can talk. To start a levle the player has to go through the other door in the introduction rooms. 
 
 ![Start screen (2)](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/c3545238-a21e-4b18-8d6f-e6b9c7547b17)
 
@@ -1076,7 +1078,8 @@ Level 2.2 contains all types of **bubbles, orange enemies and polaroids**.
 
 Level 2.3 is a combination of all the mechanics learned: **bars, all bubbles, orange enemies and polaroids**.
 
-![level 2 3 new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/0385b00b-3b90-40c0-815f-305576dfe527)
+
+![level 2 3 new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e6664c88-737c-4246-884c-58a3e80d9790)
 
 ![level_2_3_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/2df53da2-a09b-4ff9-a723-7e605f0287d3)
 

@@ -119,28 +119,61 @@ For **grieving people**, the focus is on the atmosphere as well as the story of 
 
 Every phase of life has its ups and downs. There are beautiful and also bad memories in life. The question is how you deal with them. In the end, it is the people you could rely on and the most beautiful memories you remember.
 
-# 2. World (???)
-
-## 2.1 Setting
-
-The game "Paws of Memories" takes place in a cloud-covered and sheltering dream world, which is supposed to represent the mind of a human. The player controls a mystical dream cat, which has made it its task to collect the most beautiful memories of this ghost and help him to remember them again. In addition to the dense clouds, through which the player must dig in order to progress, one encounters fragments of important memories of this spirit in this world, which must be collected and reassembled. However, there are also obstacles to be considered. For example, the player must avoid and push around incidental, confusing memories of the ghost and not be crushed or distracted by them when they fall on him. In addition, roving negative memories and traumas lurk as two different enemy types in the man's mind to thwart the player's mission. However, in doing so, the negative memorie
-(enemy type) are destructible by the movable trivial memories (equivalent to boulder), thereby exposing beautiful memories (equivalent to diamonds) hidden behind them.
+# 2. World
 
 ## 2.2 Lore
 
+Paws of Memories is set in a world that is close to reality. The only difference is the existence of mystical, spititual beings, such as the player character.
+
+Through their special abilities, the thought world of humans becomes an accessible environment that differs dramatically from reality.  This thought world takes on a different form depending on the person and is therefore very individual. Overall, however, it can be said that it always consists of a kind of centre, which is connected to the personality centre of the mind. Connected to this are the memory centres. The cat can move in this environment, but must play according to the rules of the person to whom the spirit belongs.
+
+Furthermore, the cat can only interact with memories that already exist or help the human to forget them. Major changes of the mind are not possible. These mystical beings are merely immortal, supportive companions.
+
+## 2.1 Setting
+
+**Reality** is represented in the intro and outro and can be derived from the hub and the Polaroids. This is an idyllic world, but relatively similar to the real world. It takes place in a large country house in a picturesque landscape with meadows, forests and beautiful sunsets. The house is far away from other houses and therefore has a certain tranquillity. The interior of the house can also be seen ingame. It is a stately wooden house that is comfortably furnished. Since the woman is already old, her bedroom is relatively pragmatic, but still comfortably furnished. Due to the woman's poor health, there is medical equipment in the room.
+
+**The hub** of the dream world is based on reality. However, it has some small differences. It represents the interior of the woman's country house, but it has more than just a bedroom. The dream world has a separate bedroom for each phase of a woman's life, which is furnished according to the characteristics of the respective phases.
+
+The woman's **memory centre** is very different from reality. It can be described as a kind of cloud castle in the night sky, because the barriers of the different levels look like old stone walls. All the contents of this world are not quite tangible and somehow fleeting. Just as thoughts and the mind are. Inside the memory centre, the player feels as if he is gliding through the sparkling night sky on a cloud, watching the colourful play of soap bubbles. Even the enemies are small, glowing flames that look more cuddly than evil.
+
 ## 2.3 Story
 
-The story of the game "Paws of Memories" is about the relationship and life of a dying old woman and a magical cat. One day, a kind-hearted, benevolent woman rescued a helpless, mysterious cat from a predicament and took it in. However, the cat was by no means a normal street cat, but rather an ancient, magical spirit creature with the ability to guide people's spirits and influence their memories. Full of gratitude, the cat stayed with the woman and accompanied her in the last years of her already advanced life. They shared many wonderful memories and took each other to their hearts. But as life would have it, the old woman's time was slowly coming to an end. When she was dying after a fulfilled life, the not-so-normal cat decided to help her old friend on the last metres to paradise and to remind her of all the beautiful things of her long life. Now arrived in the present of the game, the cat uses her abilities to enter the old woman's mind and uncover and piece together long-forgotten, beautiful memories. She navigates around trivial memories and avoids contact with negative and traumatic memories to remind her old friend only of the beauty of her life. After completing her mission and gathering all the beautiful memories together, the two old friends say goodbye and the woman embarks on her journey to the afterlife.
+The story of the game "Paws of Memories" is about the relationship and life of a dying old woman and a magical cat.
+
+One day, a kind-hearted, benevolent girl rescued a helpless, mysterious cat from the forest and took it in. However, the cat was by no means a normal street cat, but rather an ancient, magical spirit creature with the ability to guide people's spirits and influence their memories. Full of gratitude, the cat stayed with the woman and accompanied her. They shared many wonderful memories and took each other to their hearts. But as life would have it, the old woman's time was slowly coming to an end. When she was dying after a fulfilled life, the not-so-normal cat decided to help her old friend on the last metres to paradise and to remind her of all the beautiful things of her long life.
+
+Now arrived in the present of the game, the cat uses her abilities to enter the old woman's mind and uncover and piece together long-forgotten, beautiful memories. She navigates around trivial memories and avoids contact with negative and traumatic memories to remind her old friend only of the beauty of her life.
+
+On her mission, the cat meets the younger personalities of the woman, shares beautiful memories with them and learns a lot about human life with its ups and downs. The mystical creature learns how exhausting adulthood can be and how much ballast young people actually carry around with them. In addition to collecting the beautiful memories, she also manages to process many negative and even traumatic memories by listening to the woman's experiences and diligently applying her lessons.
+
+After completing her mission and gathering all the beautiful memories together, the two old friends say goodbye and the woman embarks on her journey to the afterlife.
 
 ## 2.4 Character
 
 ### 2.4.1 Cat
+
+The player character is a mystical, **spiritual cat** of unknown origin. In the world of _Paws of Memories_, she is by no means the only one of these beings, but she is the only one in the game. She is immortal, kind, caring and benevolent. You could describe the cat as a **loyal friend**. In addition, in keeping with her personality, she has the ability to enter people's minds and **manipulate their memories**. However, to the extent that she can remind humans of fond, forgotten memories, or help them work through bad memories.
+
+She doesn't know too much about human life because she hasn't been in this world that long. In her time with the woman, she has learned so much about the beauty of human life that she is endlessly grateful to the woman for these memories. She stayed with her friend until the end and never left her alone.
+
 ### 2.4.2 Woman
-**old age**
+
+The woman is an incredibly loving and righteous personality. She has always been very close to nature, fond of animals and fascinated by the mystical. Maybe that's why she found the little kitten in the forest. She lives a normal life, not particularly rich, not particularly poor, but she has never been able to find a partner. Nevertheless, she lived a full, long life with her little mystical companion as her best friend.
+
+There are 3 different phases of the woman, which also have different worries and problems:
+
+**teen**
+
+The woman in her teenage form is incredibly energetic and creative. She loves life, nature and all the endless possibilities of this world. She is outdoors a lot and plays in the forest. Nevertheless, she is sometimes very sad and melancholic. Apparently things have happened in her life that have left their mark on her. However, she does not want to talk about it, the memories are too painful.
 
 **adult**
 
-**teen**
+The adult woman has overcome the melancholy of her childhood. She is ambitious, determined and successful. But success has its toll. Often the woman is stressed and doubts her own abilities.
+
+**old age**
+
+In old age, the woman is content. She had a wonderful life and has no regrets. She enjoys the sunsets with her cat and the house she has earned. Sometimes she feels alone, but she is incredibly grateful for her little animal companion.
 
 # 3. Game states
 
@@ -714,6 +747,8 @@ In this chapter, the ideal solution path for the rooms is discussed. The rooms c
 
 **Level 0.2:**
 
+![level 0 2 w](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/752c013a-4774-48dd-b0f6-9b3cd6156e83)
+
 **Level 0.3:**
 
 ![level 0 3 w](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f6ea327c-c07f-449c-b979-9a82cdd2b6f8)
@@ -921,6 +956,7 @@ In this chapter, the ideal solution path for the rooms is discussed. The rooms c
 
 **Level 1.2:**
 
+![level 1 2 w](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/bcfab0e4-b7c6-4a20-8c91-ee2620d5cd43)
 
 **Level 1.3:**
 
@@ -1123,12 +1159,15 @@ In this chapter, the ideal solution path for the rooms is discussed. The rooms c
 
 **Level 2.1:**
 
+![level 2 1 w](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f61da350-ddc6-4c7c-b811-2d7ad9d3ac9b)
 
 **Level 2.2:**
 
+![level 2 2 w](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/11a55de3-b2b9-4dcf-bd90-275fc2e16c31)
 
 **Level 2.3:**
 
+![level 2 3 w](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/5b25a137-4a5c-43ec-b4dc-2c03ed6a5efc)
 
 ### 5.5.5 Story
 
@@ -1188,7 +1227,7 @@ Level 3.1 contains **bars, alle bubbles, pink enemies**, as well as **polaroids*
 
 Level 3.2 contains all types of **bubbles, bars, pink enemies and polaroids**.
 
-![level 3 2 new](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/dcb09bbe-d225-4113-88c3-9dc99c6b8eae)
+![level 3 2](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/c76a1a33-bb7d-410f-98a6-0cd2c830c6e2)
 
 ![level_3_2_gb](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e7980e5e-08a2-4944-9b91-d76f4d217c32)
 
@@ -1327,12 +1366,15 @@ In this chapter, the ideal solution path for the rooms is discussed. The rooms c
 
 **Level 3.1:**
 
+![level 3 1 w](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/230f93b0-040e-4fb4-92f4-13c2fa3cbc21)
 
 **Level 3.2:**
 
+![level 3 2 w](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f10e21ce-a510-497c-9aa2-d3469db9f684)
 
 **Level 3.3:**
 
+![level 3 3 w](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/6caf45ca-a564-41d0-81c1-debcc414c796)
 
 ### 5.6.5 Story
 

@@ -41,6 +41,7 @@ All mechanics that are not present in Boulder Dash are written in _italics_.
 ## 1.5 Rules
 
 - in order to complete a room all polaroids must be collected
+- a level is completed after its 3. room
 - a room or level has to be completed before progressing to the next one
 - The player cannot go beyond the [demarcated area](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#324-ingame-screen)
 - if stuck or killed the player has the oportunity to restart the room

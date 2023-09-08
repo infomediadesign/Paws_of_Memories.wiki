@@ -475,7 +475,23 @@ Shown below are the fonts and words used, pixelated. They are all used in UI Des
 
 ***
 
-# 7. Advertising
+# 7. Tile-Atlas & -set
+
+The following chapter is for depositing tile-atlas and -set.
+
+**Tile-Atlas**
+
+![TileAtlas](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/3bc81f23-7d65-49ae-8bdd-319e2efbf6b3)
+
+**Tileset**
+
+![Tileset-export](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/6759e64c-15f3-4469-b436-b526b7032037)
+
+
+
+***
+
+# 8. Advertising
 
 The following products were created for potential marketability.
 
@@ -494,7 +510,7 @@ The Art Bible shows what a potential Art Book could look like, giving insight in
 
 ***
 
- # 8. Art Pipeline
+ # 9. Art Pipeline
 
 The graphic below displays the art pipeline and shows, how the art-department worked on the project. In addition to the reasons shown, assets can also be adjusted for reasons such as a change in game design etc.
 

@@ -1,6 +1,8 @@
+![Logo_Cloud_Stars](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e1ab89f3-70ce-4ef1-bc79-695ba7ea25a1)
+
 # **Paws of Memories**
 
-Welcome to the Game Deisgn Document of our game "Paws of Memories". It is a reinterpretation of the classic arcade game Boulder Dash and deals with the theme of "remembering" and "memories".
+Welcome to the Game Deisgn Document of our game _Paws of Memories_. It is a reinterpretation of the classic arcade game Boulder Dash and deals with the theme of "remembering" and "memories".
 
 **Project Members:**
 
@@ -9,7 +11,7 @@ Welcome to the Game Deisgn Document of our game "Paws of Memories". It is a rein
 * Tabea Lunze: Lead Game Design, Management & Art
 * Nicole Schaffner: Programming & Art
 * Szabolcs Szilagyi: Art, Programming & Sound
-* Till Reske: Programming, Game Design
+* Till Reske: Programming & Game Design
 
 # 1. Gerneal Information
 
@@ -17,7 +19,7 @@ Skillfully navigating past moving thought bubbles and negative memory ghosts, a 
 
 ## 1.1 Vision Statement
 
-Paws of Memories is a comfort game in the top to bottom view. As a mystical cat, the player's goal is to search the ghost of an old, dying woman for her most beautiful life memories and solve various riddles in the process. The music, artwork and topic create a melancholic, touching atmosphere and build up an emotional connection between the player and the story and the characters.
+Paws of Memories is a comfort game in side view. As a mystical cat, the player's goal is to search the ghost of an old, dying woman for her most beautiful life memories and solve various riddles in the process. The music, artwork and topic create a melancholic, touching atmosphere and build up an emotional connection between the player, the story and the characters.
 ## 1.2 Core Mechanics
 
 general:
@@ -55,7 +57,9 @@ The game is about a woman and her Mystic Cat who have spent their lives together
 
 ## 1.4 Setting
 
-The game takes place in a cloud-covered dream world, which is supposed to represent the woman's memory centre. In addition, there is the general mind of the woman in the form of a country house and various areas of the personality centre, which are represented as bedrooms. In addition to the mind of the old woman, there is also reality, which takes place in the woman's real home.
+The game takes place in a cloud-covered dream world, which is supposed to represent the woman's memory centre. In addition, there is the general mind of the woman in the form of a country house and various areas of the personality centre, which are represented as bedrooms.
+
+In addition to the mind of the old woman, there is also reality, which takes place in the woman's real home.
 
 ## 1.6 Game Flow
 
@@ -84,35 +88,36 @@ Enemies:
 - systematic movement on unoccupied tiles (counter-clockwise), if not blocked
 - no decision-making power over movement or interaction
 - no interaction with objects (except polaroids)
+
 More detailed information in [4.4 Enemies](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#44-enemies).
 
 [Bubbles](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#451-bubbles):
 - "fall" in one of the 4 cardinal directions (depending on the type) if not blocked
 - no possibility of interaction
 
-Accordingly, _Paw of Memories_ is at best an asymmetrical game. However, since all actions of the opponents have to be triggered by the player and they do not actively react to the player's actions, but at best passively kill him, one **cannot really speak of an asymmetrical game**.
+Accordingly, _Paw of Memories_ has aspacts of an asymmetrical game. However, since all actions of the opponents have to be triggered by the player and they do not actively react to the player's actions, but at best passively kill him, one **cannot really speak of an asymmetrical game** at all.
 
 ## 1.7 Player information
 
 ### 1.7.1 Target groups
 
-As our game "Paws of Memories" is a comfort game with a rather calm and slow gamepla but compex puzzles. Our game focuses on emotional support and the rediscovery of feelings of happiness and the joy of life. However, our main target groups can be limited to the following: **young adults, comfort gamers and grieving people**. A little playtesting revealed that the game is very difficult for puzzle novices. Therefore, we limit our target group to **experienced puzzle players**. Puzzle newcomers can also play the game, but they must have fun solving difficult problems.
+_"Paws of Memories"_ is a comfort game with a calm and slow gameplay but rather complex puzzles. Our game focuses on emotional support and the rediscovery of feelings of happiness and the joy of life. However, our main target groups can be limited to the following: **young adults, comfort gamers and grieving people**. A little playtesting revealed that the game is very difficult for puzzle novices. Therefore, we limit our target group to **experienced puzzle players**. Puzzle newcomers can also play the game, but they must have fun solving difficult problems.
 
-Nowadays, many** young adults** have a lot of stress due to school, university, job, being self-employed and more, which mixed with other social experiences can make for tense nerves. In this context, our game is meant to help people relax and help them remember the enjoyable experiences in their lives.
+Nowadays, many ** young adults** have a lot of stress due to school, university, job, being self-employed and more, which mixed with other social experiences can make for tense nerves. In this context, our game is meant to help people relax and help them remember the enjoyable experiences in their lives.
 
 For **Comfort Gamers**, the rationale is similar. Our game is a comfort game, which naturally appeals to comfort gamers. In addition, the gameplay is rather slow and there is no game-over condition. Through the music, the artwork and the theme, the game is more about puzzling out riddles and exploring the story than it is about showing off one's skills.
 
-For **grieving people**, the focus is on the atmosphere as well as the story of the game. The game is about recovering beautiful core memories, which appeals to grieving people. While the setting is rather dark and melancholic, which is consistent with the current mood of grieving people, it is also meant to be symbolic. Because even in a dark mind, there are beautiful parts that everyone has inside of us. We want to use simple game mechanics to ensure that everyone can experience these feelings.
+For **grieving people**, the focus is on the atmosphere as well as the story of the game. The game is about recovering beautiful core memories, which appeals to grieving people. While the setting is rather dark and melancholic, which is consistent with the current mood of grieving people, it is also meant to be symbolic.
 
 ### 1.7.2 Intended goals and scope
 
 **scope:**
 
-- 4 Levels with 3 Rooms (12 Level in overall)
+- 4 Levels with 3 Rooms (12 Level in total)
 - a Hub which connects all levels and serves as a safe space
 - 3 polished Artworks of the backstory of the game (gallery pictures)
 - a gallery in which the artworks can be seen
-- one intro and autro for storytelling and emotional deepness of the game
+- one intro and outro for storytelling and emotional deepness of the game
 - iconic ingame and menu music
 
 **Intended impact:**

@@ -385,11 +385,13 @@ Plays if the player turns the pages in the gallery via the arrows. As there are 
 ![pageturn backward](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/f9e5c1a5-4a7f-4443-af72-8821eb8ce819)
 
 
-### Intro
+### Intro (196 Frames)
 
-![intro](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/e5085772-3f8c-4093-8382-15357b54d520)
+The intro is an important element in introducing the player to the story and preparing them for the game. The player first encounters a dark screen and the beeping of a heart monitor, which already gives them a first idea for the setting. The following scene shows an old lady to whom the device is connected. This induces that her state of health is declining. The player is given enough time to look at the scene and to dwell about it before the camera pans to the cat, which also shifts the focus to said cat. It is seen waking up and placing its paw on the woman's hand. Following, the cat closes its eyes, and its tail begins to shimmer before the screen goes dark and the transfer animation plays. This conveys to the player that the cat has special abilities and that the game is taking place in another realm. Since the focus in the scene is to be placed on the two characters and the woman’s poor health, little of the room is shown. The close-up shot also creates an emotional closeness to the player.
 
-### Outro
+![intro](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/629e1ad4-f501-41c6-a24e-286a507153a1)
+
+### Outro (360 Frames)
 
 ![outro](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/4c622de0-6a26-49ac-b708-ac224236ed0a)
 

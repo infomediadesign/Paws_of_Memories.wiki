@@ -712,6 +712,8 @@ In this chapter, the ideal solution path for the rooms is discussed. The rooms c
 
 **Level 0.3:**
 
+![level 0 3 w](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f6ea327c-c07f-449c-b979-9a82cdd2b6f8)
+
 ### 5.3.5 Story and narrativ
 
 Level 0 is all about **introductions and finding your way around**. In this level, the only story input is via the NPC in the story room and its directions ingame. 
@@ -909,16 +911,16 @@ The graphs illustrate nicely that the learning effort (blue graph) does not incr
 
 In this chapter, the ideal solution path for the rooms is discussed. The rooms can also be solved in a more complicated way, but these instructions guarantee a smooth passage.
 
-
-
 **Level 1.1:**
 
+![level 1 1 w](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/da58d196-661b-477b-ac8f-fa21c1edb2cd)
 
 **Level 1.2:**
 
 
 **Level 1.3:**
 
+![level 1 3 w](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/bfe4032e-d1aa-4083-90e4-3d623df0293d)
 
 ### 5.4.5 Story
 
@@ -1306,10 +1308,33 @@ Colour   mapping | wild mixture of bright colours   (life is colourfull and craz
 
 
 ### 5.6.3 Placement in dramatugy
+
+![dramatugy level 3](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/e0dc1849-8ae9-4095-9750-e8c705b70602)
+
+This image is an excerpt from the [Dramatuy](https://github.com/infomediadesign/Paws_of_Memories/wiki/GDD#522-dramatugy) section. It shows the graphs of learning effort (blue), tension (green) and difficulty (yellow) of level 3.
+
 ### 5.6.4 Level Progression
+
+In this chapter, the ideal solution path for the rooms is discussed. The rooms can also be solved in a more complicated way, but these instructions guarantee a smooth passage.
+
+**Level 3.1:**
+
+
+**Level 3.2:**
+
+
+**Level 3.3:**
+
+
 ### 5.6.5 Story
-### 5.6.6 NPC directions
-### 5.6.7 Layout design
+
+
+
+### 5.6.6 Layout design
+
+In the level design, attention was paid to various design elements. In particular, however, the **golden section, the spiral and the golden rectangle** were taken into account in connection with the perception of filled and empty areas. The design rules are marked by **blue guide lines** in the level sketches.
+
+The path of almost all levels roughly follows the course of the spiral. The entrance is usually at the beginning of the spiral and the exit near the end. Especially in all 3rd rooms, the exit is exactly in the centre of the spiral. In addition, the rooms are usually divided into sections by the lines of the golden section.
 
 ![level 3 1 s](https://github.com/infomediadesign/Paws_of_Memories/assets/126561183/f6e03f0e-91d4-4e66-9df0-1f6a2740391e)
 

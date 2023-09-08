@@ -506,6 +506,10 @@ The graphic below displays the art pipeline and shows, how the art-department wo
 
 # Notes
 
+- Almost all graphics shown in this styleguide are either upscaled or downscaled and do not match their true size. The main reason for this is to have a better visual representation.
+
+- Some sprite-sheets are displayed in one row, others are arranged in several rows. This is due to the technicality that larger animations in a single row are more difficult to implement in the game, so these same animations were split up at a certain point in development.
+
 **Moodboard Sources (From Left to Right, Top to Bottom)**
 
 -	https://www.pxfuel.com/en/desktop-wallpaper-epzob
@@ -520,6 +524,3 @@ The graphic below displays the art pipeline and shows, how the art-department wo
 * First Star Software, Mirrorsoft: “_Boulder Dash_”, Available for: Android, iOS, Acorn Electron, Atari Home Computer and 16 MORE; First Publication: 1984
 * ConcernedApe, Chucklefish: “_Stardew Valley_”, Available for: Android, iOS, Linux, macOS and 5 MORE; First Publication: 2016
 * Lasseter, J. (Guggenheim , R., Arnold, B.) (1995): "_Toy Story_", USA: Pixar Animation Studios
-
-
-Almost all graphics shown in this styleguide are either upscaled or downscaled and do not match their true size. The main reason for this is to have a better visual representation.

@@ -1,6 +1,6 @@
 # **Paws of Memories**
 
-Welcome to the Game Deisgn Document of our game "Paws of Memories". It is a reinterpretation of the classic arcade game Boulder Dash and deals with the theme of "remembering" and "memories". (TO BE CHANGED)
+Welcome to the Game Deisgn Document of our game "Paws of Memories". It is a reinterpretation of the classic arcade game Boulder Dash and deals with the theme of "remembering" and "memories".
 
 **Project Members:**
 
@@ -13,7 +13,10 @@ Welcome to the Game Deisgn Document of our game "Paws of Memories". It is a rein
 
 # 1. Gerneal Information
 
-## 1.1 Vision Statement
+## 1.1 Conflict discription
+
+Skillfully navigating past moving thought bubbles and negative memory ghosts, a mystical cat traverses the confused mind of her dying friend. Haunted by unprocessed, traumatic memories, her mission is to collect precious memories to remind the old woman one last time of only the most beautiful moments of her life.
+
 The aim of the game is to touch the player emotionally. As a spirit cat, the player roams the forgetful mind of his dying owner, trying to show him the most important memories once again before his journey to the afterlife and help him make peace with the bad ones. The ghost cat gathers up the most important memories while avoiding irrelevant ones and fighting off memory-eating parasites to make all the memories accessible to the dying person once more before saying goodbye.
 
 ## 1.2 Core Mechanics

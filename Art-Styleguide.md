@@ -393,6 +393,8 @@ The intro is an important element in introducing the player to the story and pre
 
 ### Outro (360 Frames)
 
+The game's outro brings the story together and provides an enhanced experience through a well-rounded conclusion to the game. The outro starts with a similar scene to the intro, before a night sky appears and all the collected memories are shown a final time. This has two functions; on the one hand, it is a visualization of the beautiful memories that the grandmother sees in her inner eye. On the other hand, it shows the player the progress they have made. The memory that was collected first is shown at the end. This allows the player to review the game backwards in their mind. In addition, this memory is played last, as the scene is also picked up in the [start screen](https://github.com/infomediadesign/Paws_of_Memories/wiki/Art-Styleguide#start-screen), which makes the game seem more complete. In the next scene, we see the grandmother again, wearing a smile on her lips for the last time before the heart monitor shows her passing away. The camera pans upwards, you see a starry sky and the cat's final words of thanks. Finally, the screen goes black, and the game is over.
+
 ![outro](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/4c622de0-6a26-49ac-b708-ac224236ed0a)
 
 

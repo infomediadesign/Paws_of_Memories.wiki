@@ -478,6 +478,10 @@ Shown below are the fonts and words used, pixelated. They are all used in UI Des
 
 ![font](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/fc8b59c6-581c-49bf-ade5-3cd257417e98)
 
+For ingame text, the font "Cloude" was used, as it is easy to read and the rounded characters fit the game.
+
+![fontingame](https://github.com/infomediadesign/Paws_of_Memories/assets/126563793/4e057397-9681-4de7-851c-dfbd0096b030)
+
 
 ***
 

@@ -1408,7 +1408,9 @@ Level 3.3, on the other hand, is a somewhat better example. Due to the decay of 
 
 This level is also divided into 2 parts from right to left: The confrontation with one enemy and the other.
 
-# 6. Assets and style guide
+# 6. Assets and style guides
+
+The [Technical](https://github.com/infomediadesign/Paws_of_Memories/wiki/Technical-Styleguide) and ![https://github.com/infomediadesign/Paws_of_Memories/wiki/Art-Styleguide](Art Styleguides) are removed from the GDD and can be found under their own tabs.
 
 [Assetlist.xlsx](https://github.com/infomediadesign/Paws_of_Memories/files/12561931/Assetlist.xlsx)
 

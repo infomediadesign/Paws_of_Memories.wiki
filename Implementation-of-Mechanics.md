@@ -148,25 +148,16 @@ In this process, the function checks for all door objects whether their collisio
 ### Gallery
 ---
 
-Inside the Gallery, the galControls() function handles the player Input and sets a galCounter. The currentFrame is set to 0 upon input, so the flipping pages animation can be played with every input.
+Inside the Gallery, the galControls() function handles the player Input and sets a galCounter. The currentFrame is set to 0 upon input, so the flipping pages animation can be played with every input. Flags galForw and galBackw communicate which Animation should be played. Also Frames are reset on input because otherwhise things get buggy.
 
-![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/964a8bfa-0a99-4caf-b81b-7a0367729c1e)
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/6a193070-b4a2-4cd2-b71e-d0040f9f9f66)
 
-The drawGallery() function then displays a corresponding Animation depending on the galCounter. The function also checks if a Core Memory has been unlocked. If not, the image is not displayed.
+The drawGallery() function then displays a corresponding Animation depending on the galCounter. The function also checks if a Core Memory has been unlocked and which direction to flip the page. If not, the image is not displayed.
 
-![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/ccd06ca5-3b40-4980-833f-652de32b53ee)
+![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/de9a9ba1-90e4-4378-aa6b-2f1f2eb7da26)
 
-Example:
 
-Case 0, unlocked Memory
-
-![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/70709281-339f-445d-86ea-e206ae513d37)
-
-Case 1, not unlocked Memory
-
-![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/3e55e001-05a9-4cda-8380-7226442654b4)
-
-The Code for Case 1 looks a little different, as the spritesheet is spread into 6 columns. This means that the position of the frame has to be claculated differently (last two lines).
+Some Animation Code looks a little different, as the spritesheet is spread into 6 columns. This means that the position of the frame has to be claculated differently (last two lines).
 
 ![image](https://github.com/infomediadesign/Paws_of_Memories/assets/126558391/8b676d16-050e-40b9-a695-c2231c9e996e)
 
